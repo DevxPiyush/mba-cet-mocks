@@ -1265,7 +1265,8 @@
       if (!response.ok) {
         box.textContent =
           {
-            503: "Set GROQ_API_KEY in the project .env file and retry.",
+            404: "Analysis endpoint missing. Deploy /api/coach with the app.",
+            503: "Configure GROQ_API_KEY on the server or in Vercel and redeploy.",
             401: "Key rejected. Check your Groq key.",
             429: "Rate limit reached. Try again later.",
             413: "Mock too large. Try a shorter question or prompt.",

@@ -8,3 +8,7 @@ For AI analysis, set GROQ_API_KEY in the root .env file. Run `node server.mjs` w
 
 After editing dist/data JSON files, regenerate papers.js with `node scripts/bundle.cjs`.
 # mba-cet-mocks
+
+## Vercel
+
+Deploy the repository root with the Other preset. Set GROQ_API_KEY in Vercel project environment variables for Production and redeploy. The build copies only browser files and figures into public. The serverless function handles POST /api/coach. Configure rate limits or deployment protection before sharing access to your Groq quota.

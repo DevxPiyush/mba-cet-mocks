@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node scripts/build-static.mjs",
+  "outputDirectory": "public",
+  "functions": { "api/coach.js": { "maxDuration": 60 } }
+}
