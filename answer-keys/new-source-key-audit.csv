@@ -1,0 +1,196 @@
+id,answer,method,source,source_slot,source_q,similarity,overlap
+mba-cet-2023-slot-4-partial-memory-based-q53,C,Published coaching-source match,https://cetking.com/cet2023/slot4/logic/,4,120,0.704,5
+mba-cet-2023-slot-4-partial-memory-based-q37,B,Published coaching-source match,https://cetking.com/cet2023/slot4/logic/,4,77,0.818,4
+mba-cet-2023-slot-2-partial-memory-based-q156,B,Published coaching-source match,https://cetking.com/cet2023/slot2/quant/,2,94,0.673,5
+mba-cet-2023-slot-2-partial-memory-based-q157,A,Published coaching-source match,https://cetking.com/cet2023/slot2/quant/,2,95,0.651,5
+mba-cet-2023-slot-4-partial-memory-based-q16,A,Published coaching-source match,https://cetking.com/cet2023/slot4/logic/,4,32,0.76,5
+mba-cet-2023-slot-2-partial-memory-based-q102,D,Published coaching-source match,https://cetking.com/cet2023/slot1/logic/,1,54,0.783,4
+mba-cet-2023-slot-2-partial-memory-based-q129,C,Published coaching-source match,https://cetking.com/cet2023/slot2/quant/,2,38,0.685,5
+mba-cet-2023-slot-2-partial-memory-based-q130,B,Published coaching-source match,https://cetking.com/cet2023/slot2/quant/,2,39,0.664,5
+mba-cet-2023-slot-2-partial-memory-based-q132,C,Published coaching-source match,https://cetking.com/cet2023/slot2/quant/,2,41,0.65,5
+mba-cet-2023-slot-2-partial-memory-based-q143,C,Published coaching-source match,https://cetking.com/cet2023/slot2/quant/,2,57,0.687,5
+mba-cet-2023-slot-4-partial-memory-based-q187,B,Published coaching-source match,https://cetking.com/cet2023/slot4/verbal/,4,159,0.805,5
+mba-cet-2023-slot-4-partial-memory-based-q193,D,Published coaching-source match,https://cetking.com/cet2023/slot4/verbal/,4,169,0.793,5
+mba-cet-2023-slot-4-partial-memory-based-q129,D,Published coaching-source match,https://cetking.com/cet2023/slot4/quant/,4,96,0.7,5
+mba-cet-2024-extract-c-includes-memory-based-q18,D,Published coaching-source match,https://cetking.com/cet2024/slot5/logic/,5,1,0.654,5
+mba-cet-2024-extract-a-includes-memory-based-q145,A,Published coaching-source match,https://cetking.com/cet2024/slot2/quant/,2,145,0.634,5
+mba-cet-2024-extract-a-includes-memory-based-q106,A,Published coaching-source match,https://cetking.com/cet2024/slot2/quant/,2,106,0.67,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q108,E,Published coaching-source match,https://cetking.com/cet2024/slot4/quant/,4,109,0.695,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q117,A,Published coaching-source match,https://cetking.com/cet2024/slot4/quant/,4,118,0.719,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q145,A,Published coaching-source match,https://cetking.com/cet2024/slot4/quant/,4,146,0.679,5
+mba-cet-2024-extract-c-includes-memory-based-q57,E,Published coaching-source match,https://cetking.com/cet2024/slot5/logic/,5,57,0.627,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q105,B,Published coaching-source match,https://cetking.com/cet2024/slot4/quant/,4,106,0.629,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q113,B,Published coaching-source match,https://cetking.com/cet2025/slot4/quant/,4,113,1.0,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q130,B,Published coaching-source match,https://cetking.com/cet2025/slot4/quant/,4,130,1.0,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q115,B,Published coaching-source match,https://cetking.com/cet2025/slot4/quant/,4,115,1.0,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q119,B,Published coaching-source match,https://cetking.com/cet2025/slot4/quant/,4,119,1.0,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q188,C,Published coaching-source match,https://cetking.com/cet2025/slot4/verbal/,4,188,1.0,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q163,C,Published coaching-source match,https://cetking.com/cet2025/slot4/verbal/,4,163,1.0,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q109,B,Published coaching-source match,https://cetking.com/cet2025/slot4/quant/,4,109,1.0,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q101,C,Published coaching-source match,https://cetking.com/cet2025/slot4/quant/,4,101,1.0,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q174,A,Published coaching-source match,https://cetking.com/cet2025/slot4/verbal/,4,174,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q59,E,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,59,1.0,5
+mba-cet-2026-apr-7-shift-1-memory-based-q51,D,Published coaching-source match,https://cetking.com/cet2026/slot3/logic/,3,51,0.721,5
+mba-cet-2026-apr-6-shift-2-q74,D,Published coaching-source match,https://cetking.com/cet2026/slot2/logic/,2,74,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q29,A,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,29,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q116,B,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,116,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q102,B,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,102,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q124,C,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,124,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q183,B,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,183,1.0,3
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q176,D,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,176,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q185,C,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,185,0.902,5
+mba-cet-2026-apr-6-shift-1-includes-memory-based-q18,A,Published coaching-source match,https://cetking.com/cet2026/slot1/logic/,1,18,1.0,5
+mba-cet-2026-apr-6-shift-2-q15,D,Published coaching-source match,https://cetking.com/cet2026/slot2/logic/,2,15,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q32,A,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,32,0.909,5
+mba-cet-2026-apr-7-shift-2-q73,D,Published coaching-source match,https://cetking.com/cet2026/slot4/logic/,4,73,1.0,4
+mba-cet-2026-apr-6-shift-2-q30,E,Published coaching-source match,https://cetking.com/cet2026/slot2/logic/,2,30,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q50,A,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,50,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q61,E,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,61,1.0,5
+mba-cet-2026-apr-7-shift-2-q60,C,Published coaching-source match,https://cetking.com/cet2026/slot4/logic/,4,60,1.0,5
+mba-cet-2026-may-9-shift-2-memory-based-q22,B,Published coaching-source match,https://cetking.com/cet2026/slot7/logic/,7,22,0.76,5
+mba-cet-2026-apr-6-shift-1-includes-memory-based-q52,B,Published coaching-source match,https://cetking.com/cet2026/slot1/logic/,1,52,0.987,5
+mba-cet-2026-apr-6-shift-2-q126,B,Published coaching-source match,https://cetking.com/cet2026/slot2/quant/,2,126,1.0,5
+mba-cet-2026-apr-6-shift-1-includes-memory-based-q140,B,Published coaching-source match,https://cetking.com/cet2026/slot1/quant/,1,140,0.893,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q101,B,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,101,1.0,5
+mba-cet-2026-apr-7-shift-2-q185,B,Published coaching-source match,https://cetking.com/cet2026/slot4/verbal/,4,185,0.729,5
+mba-cet-2026-apr-6-shift-1-includes-memory-based-q158,A,Published coaching-source match,https://cetking.com/cet2026/slot1/verbal/,1,158,0.966,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q175,B,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,175,1.0,5
+mba-cet-2026-apr-6-shift-2-q17,B,Published coaching-source match,https://cetking.com/cet2026/slot2/logic/,2,17,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q57,D,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,57,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q67,E,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,67,1.0,3
+mba-cet-2026-apr-7-shift-2-q75,B,Published coaching-source match,https://cetking.com/cet2026/slot4/logic/,4,75,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q126,C,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,126,1.0,5
+mba-cet-2026-apr-6-shift-2-q133,D,Published coaching-source match,https://cetking.com/cet2026/slot2/quant/,2,133,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q117,B,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,117,1.0,5
+mba-cet-2026-apr-6-shift-2-q125,A,Published coaching-source match,https://cetking.com/cet2026/slot2/quant/,2,125,1.0,5
+mba-cet-2026-apr-7-shift-2-q132,E,Published coaching-source match,https://cetking.com/cet2026/slot4/quant/,4,132,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q171,C,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,171,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q180,B,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,180,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q193,E,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,193,0.926,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q173,C,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,173,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q181,C,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,181,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q184,A,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,184,1.0,5
+mba-cet-2026-apr-6-shift-2-q37,C,Published coaching-source match,https://cetking.com/cet2026/slot2/logic/,2,37,1.0,5
+mba-cet-2026-apr-6-shift-1-includes-memory-based-q20,A,Published coaching-source match,https://cetking.com/cet2026/slot1/logic/,1,20,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q49,C,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,49,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q109,C,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,109,1.0,5
+mba-cet-2026-apr-6-shift-2-q135,A,Published coaching-source match,https://cetking.com/cet2026/slot2/quant/,2,135,1.0,5
+mba-cet-2026-may-9-shift-1-memory-based-q139,B,Published coaching-source match,https://cetking.com/cet2026/slot6/quant/,6,139,0.706,5
+mba-cet-2026-apr-6-shift-2-q118,A,Published coaching-source match,https://cetking.com/cet2026/slot2/quant/,2,118,1.0,5
+mba-cet-2026-apr-6-shift-1-includes-memory-based-q129,B,Published coaching-source match,https://cetking.com/cet2026/slot1/quant/,1,129,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q123,B,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,123,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q131,D,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,131,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q130,C,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,130,1.0,5
+mba-cet-2026-apr-6-shift-2-q130,C,Published coaching-source match,https://cetking.com/cet2026/slot2/quant/,2,130,1.0,5
+mba-cet-2026-apr-6-shift-2-q110,B,Published coaching-source match,https://cetking.com/cet2026/slot2/quant/,2,110,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q178,A,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,178,1.0,5
+mba-cet-2026-apr-6-shift-2-q123,B,Published coaching-source match,https://cetking.com/cet2026/slot2/quant/,2,123,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q198,C,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,198,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q177,E,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,177,1.0,5
+mba-cet-2026-apr-6-shift-1-includes-memory-based-q154,B,Published coaching-source match,https://cetking.com/cet2026/slot1/verbal/,1,154,0.969,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q174,C,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,174,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q34,A,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,34,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q31,D,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,31,1.0,5
+mba-cet-2026-apr-6-shift-2-q8,B,Published coaching-source match,https://cetking.com/cet2026/slot2/logic/,2,8,1.0,3
+mba-cet-2026-apr-6-shift-2-q52,E,Published coaching-source match,https://cetking.com/cet2026/slot2/logic/,2,52,1.0,5
+mba-cet-2026-may-9-shift-2-memory-based-q70,C,Published coaching-source match,https://cetking.com/cet2026/slot7/logic/,7,70,0.665,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q33,D,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,33,1.0,5
+mba-cet-2026-apr-6-shift-1-includes-memory-based-q67,E,Published coaching-source match,https://cetking.com/cet2026/slot1/logic/,1,67,1.0,4
+mba-cet-2026-apr-6-shift-1-includes-memory-based-q53,C,Published coaching-source match,https://cetking.com/cet2026/slot1/logic/,1,53,1.0,5
+mba-cet-2026-may-9-shift-2-memory-based-q59,B,Published coaching-source match,https://cetking.com/cet2026/slot7/logic/,7,59,0.667,5
+mba-cet-2026-may-9-shift-1-memory-based-q101,B,Published coaching-source match,https://cetking.com/cet2026/slot6/quant/,6,101,0.826,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q122,C,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,122,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q104,B,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,104,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q172,C,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,172,1.0,5
+mba-cet-2026-apr-7-shift-2-q195,B,Published coaching-source match,https://cetking.com/cet2026/slot4/verbal/,4,195,0.726,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q182,A,Published coaching-source match,https://cetking.com/cet2026/slot5/verbal/,5,182,1.0,5
+mba-cet-2026-may-9-shift-2-memory-based-q69,B,Published coaching-source match,https://cetking.com/cet2026/slot7/logic/,7,69,0.648,5
+mba-cet-2026-may-9-shift-2-memory-based-q40,C,Published coaching-source match,https://cetking.com/cet2026/slot7/logic/,7,40,0.625,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q3,B,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,3,1.0,5
+mba-cet-2026-apr-7-shift-2-q72,E,Published coaching-source match,https://cetking.com/cet2026/slot4/logic/,4,72,1.0,5
+mba-cet-2026-apr-6-shift-2-q29,C,Published coaching-source match,https://cetking.com/cet2026/slot2/logic/,2,29,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q35,B,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,35,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q23,A,Published coaching-source match,https://cetking.com/cet2026/slot5/logic/,5,23,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q112,B,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,112,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q110,A,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,110,1.0,5
+mba-cet-2026-may-9-shift-2-memory-based-q113,C,Published coaching-source match,https://cetking.com/cet2026/slot7/quant/,7,113,0.741,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q121,C,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,121,1.0,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q103,C,Published coaching-source match,https://cetking.com/cet2026/slot5/quant/,5,103,1.0,5
+mba-cet-2026-apr-6-shift-2-q168,C,Published coaching-source match,https://cetking.com/cet2026/slot2/verbal/,2,168,0.798,5
+mba-cet-2026-apr-7-shift-2-q14,E,Independently solved · source-checked,https://cetking.com/cet2026/slot4/logic/,4,14,1.0,5
+mba-cet-2023-slot-4-partial-memory-based-q171,D,Independently solved · source-checked,https://cetking.com/cet2023/slot4/verbal/,4,111,0.854,5
+mba-cet-2023-slot-4-partial-memory-based-q74,A,Independently solved · source-checked,https://cetking.com/cet2023/slot4/logic/,4,179,0.683,5
+mba-cet-2023-slot-4-partial-memory-based-q9,A,Independently solved · source-checked,https://cetking.com/cet2023/slot4/logic/,4,14,0.666,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q1,E,Independently solved · source-checked,https://cetking.com/cet2026/slot5/logic/,5,1,0.666,5
+mba-cet-2023-slot-2-partial-memory-based-q159,C,Independently solved · source-checked,https://cetking.com/cet2023/slot2/quant/,2,116,0.629,5
+mba-cet-2023-slot-4-partial-memory-based-q147,C,Independently solved · source-checked,https://cetking.com/cet2023/slot4/quant/,4,146,0.622,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q168,A,Independently solved · source-checked,https://cetking.com/cet2024/slot4/verbal/,4,169,0.618,5
+mba-cet-2023-slot-4-partial-memory-based-q36,C,Independently solved · source-checked,https://cetking.com/cet2023/slot4/logic/,4,76,0.616,5
+mba-cet-2026-may-9-shift-2-memory-based-q106,B,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,106,0.616,5
+mba-cet-2023-slot-2-partial-memory-based-q160,B,Independently solved · source-checked,https://cetking.com/cet2023/slot2/quant/,2,117,0.608,5
+mba-cet-2023-slot-2-partial-memory-based-q131,E,Independently solved · source-checked,https://cetking.com/cet2023/slot2/quant/,2,40,0.597,5
+mba-cet-2023-slot-2-partial-memory-based-q146,C,Independently solved · source-checked,https://cetking.com/cet2023/slot2/quant/,2,60,0.597,5
+mba-cet-2026-may-9-shift-2-memory-based-q139,A,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,139,0.596,5
+mba-cet-2024-extract-c-includes-memory-based-q42,A,Independently solved · source-checked,https://cetking.com/cet2024/slot5/logic/,5,34,0.59,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q104,A,Independently solved · source-checked,https://cetking.com/cet2024/slot4/quant/,4,105,0.583,5
+mba-cet-2026-may-9-shift-2-memory-based-q107,C,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,107,0.58,5
+mba-cet-2023-slot-4-partial-memory-based-q143,B,Independently solved · source-checked,https://cetking.com/cet2023/slot4/quant/,4,140,0.579,5
+mba-cet-2023-slot-2-partial-memory-based-q93,B,Independently solved · source-checked,https://cetking.com/cet2023/slot2/quant/,2,2,0.577,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q22,D,Independently solved · source-checked,https://cetking.com/cet2024/slot4/logic/,4,9,0.572,5
+mba-cet-2024-extract-c-includes-memory-based-q43,D,Independently solved · source-checked,https://cetking.com/cet2024/slot5/logic/,5,36,0.569,5
+mba-cet-2026-may-9-shift-2-memory-based-q102,B,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,102,0.567,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q2,E,Independently solved · source-checked,https://cetking.com/cet2026/slot5/logic/,5,2,0.564,5
+mba-cet-2026-apr-7-shift-1-memory-based-q2,B,Independently solved · source-checked,https://cetking.com/cet2026/slot3/logic/,3,2,0.563,5
+mba-cet-2026-may-9-shift-1-memory-based-q141,C,Independently solved · source-checked,https://cetking.com/cet2026/slot6/quant/,6,141,0.559,5
+mba-cet-2023-slot-2-partial-memory-based-q158,C,Independently solved · source-checked,https://cetking.com/cet2023/slot2/quant/,2,96,0.558,5
+mba-cet-2023-slot-4-partial-memory-based-q58,E,Independently solved · source-checked,https://cetking.com/cet2023/slot4/logic/,4,127,0.555,5
+mba-cet-2023-slot-4-partial-memory-based-q34,B,Independently solved · source-checked,https://cetking.com/cet2023/slot4/logic/,4,63,0.553,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q144,C,Independently solved · source-checked,https://cetking.com/cet2025/slot4/quant/,4,144,0.551,5
+mba-cet-2026-may-9-shift-2-memory-based-q126,A,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,126,0.549,5
+mba-cet-2026-may-9-shift-2-memory-based-q123,C,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,123,0.547,5
+mba-cet-2026-may-9-shift-2-memory-based-q140,C,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,140,0.544,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q108,D,Independently solved · source-checked,https://cetking.com/cet2025/slot4/quant/,4,108,0.532,5
+mba-cet-2023-slot-4-partial-memory-based-q137,D,Independently solved · source-checked,https://cetking.com/cet2023/slot4/quant/,4,107,0.526,5
+mba-cet-2026-may-9-shift-2-memory-based-q134,A,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,134,0.526,5
+mba-cet-2024-extract-c-includes-memory-based-q51,B,Independently solved · source-checked,https://cetking.com/cet2024/slot5/logic/,5,50,0.525,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q109,C,Independently solved · source-checked,https://cetking.com/cet2024/slot4/quant/,4,110,0.521,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q103,B,Independently solved · source-checked,https://cetking.com/cet2025/slot4/quant/,4,103,0.519,5
+mba-cet-2026-apr-8-shift-1-includes-memory-based-q189,B,Independently solved · source-checked,https://cetking.com/cet2026/slot5/verbal/,5,189,0.518,5
+mba-cet-2026-may-9-shift-2-memory-based-q142,D,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,142,0.518,5
+mba-cet-2023-slot-4-partial-memory-based-q155,B,Independently solved · source-checked,https://cetking.com/cet2023/slot4/quant/,4,195,0.516,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q128,B,Independently solved · source-checked,https://cetking.com/cet2025/slot4/quant/,4,128,0.514,5
+mba-cet-2026-may-9-shift-1-memory-based-q111,C,Independently solved · source-checked,https://cetking.com/cet2026/slot6/quant/,6,111,0.511,5
+mba-cet-2026-may-9-shift-2-memory-based-q103,D,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,103,0.502,5
+mba-cet-2023-slot-1-memory-based-q61,C,Independently solved · source-checked,https://cetking.com/cet2023/slot1/logic/,1,61,0.5,5
+mba-cet-2023-slot-2-partial-memory-based-q68,B,Independently solved · source-checked,https://cetking.com/cet2023/slot2/abstract/,2,188,0.498,5
+mba-cet-2026-may-9-shift-1-memory-based-q106,A,Independently solved · source-checked,https://cetking.com/cet2026/slot6/quant/,6,106,0.495,5
+mba-cet-2023-slot-4-partial-memory-based-q7,A,Independently solved · source-checked,https://cetking.com/cet2023/slot4/logic/,4,12,0.488,5
+mba-cet-2024-extract-a-includes-memory-based-q68,A,Independently solved · source-checked,https://cetking.com/cet2024/slot2/logic/,2,68,0.487,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q137,A,Independently solved · source-checked,https://cetking.com/cet2024/slot4/quant/,4,138,0.487,5
+mba-cet-2023-slot-1-memory-based-q63,B,Independently solved · source-checked,https://cetking.com/cet2023/slot1/logic/,1,63,0.482,5
+mba-cet-2024-extract-a-includes-memory-based-q113,C,Independently solved · source-checked,https://cetking.com/cet2024/slot2/quant/,2,113,0.481,5
+mba-cet-2023-slot-4-partial-memory-based-q6,B,Independently solved · source-checked,https://cetking.com/cet2023/slot4/logic/,4,11,0.478,5
+mba-cet-2023-slot-4-partial-memory-based-q57,D,Independently solved · source-checked,https://cetking.com/cet2023/slot4/quant/,4,126,0.472,5
+mba-cet-2023-slot-2-partial-memory-based-q148,A,Independently solved · source-checked,https://cetking.com/cet2023/slot2/quant/,2,62,0.468,5
+mba-cet-2023-slot-3-partial-memory-based-q116,C,Independently solved · source-checked,https://cetking.com/cet2023/slot1/quant/,1,128,0.468,5
+mba-cet-2023-slot-2-partial-memory-based-q106,A,Independently solved · source-checked,https://cetking.com/cet2023/slot2/quant/,2,15,0.467,5
+mba-cet-2023-slot-4-partial-memory-based-q114,A,Independently solved · source-checked,https://cetking.com/cet2023/slot4/quant/,4,21,0.466,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q127,B,Independently solved · source-checked,https://cetking.com/cet2024/slot4/quant/,4,128,0.465,5
+mba-cet-2023-slot-1-memory-based-q64,B,Independently solved · source-checked,https://cetking.com/cet2023/slot1/logic/,1,64,0.464,5
+mba-cet-2023-slot-3-partial-memory-based-q114,B,Independently solved · source-checked,https://cetking.com/cet2023/slot1/quant/,1,126,0.464,5
+mba-cet-2023-slot-4-partial-memory-based-q131,A,Independently solved · source-checked,https://cetking.com/cet2023/slot4/quant/,4,98,0.461,5
+mba-cet-2023-slot-1-memory-based-q65,D,Independently solved · source-checked,https://cetking.com/cet2023/slot1/logic/,1,65,0.454,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q54,D,Independently solved · source-checked,https://cetking.com/cet2024/slot4/logic/,4,54,0.447,5
+mba-cet-2023-slot-1-memory-based-q13,D,Independently solved · source-checked,https://cetking.com/cet2023/slot1/logic/,1,13,0.446,5
+mba-cet-2023-slot-3-partial-memory-based-q138,A,Independently solved · source-checked,https://static.collegedekho.com/media/uploads/2025/01/07/processed2-year-2023-slot-3_7_rwGT51l.pdf,3,159,0.445,5
+mba-cet-2023-slot-2-partial-memory-based-q65,C,Independently solved · source-checked,https://cetking.com/cet2023/slot2/abstract/,2,185,0.441,5
+mba-cet-2023-slot-4-partial-memory-based-q149,A,Independently solved · source-checked,https://cetking.com/cet2023/slot4/quant/,4,153,0.438,5
+mba-cet-2023-slot-1-memory-based-q59,A,Independently solved · source-checked,https://cetking.com/cet2023/slot1/logic/,1,59,0.438,5
+mba-cet-2025-apr-2-shift-2-includes-memory-based-q122,C,Independently solved · source-checked,https://cetking.com/cet2025/slot4/quant/,4,122,0.437,5
+mba-cet-2026-may-9-shift-1-memory-based-q134,A,Independently solved · source-checked,https://cetking.com/cet2026/slot6/quant/,6,134,0.434,5
+mba-cet-2026-may-9-shift-2-memory-based-q109,B,Independently solved · source-checked,https://cetking.com/cet2026/slot7/quant/,7,109,0.433,5
+mba-cet-2026-may-9-shift-1-memory-based-q183,A,Independently solved · source-checked,https://cetking.com/cet2026/slot6/verbal/,6,183,0.427,5
+mba-cet-2024-extract-c-includes-memory-based-q108,A,Independently solved · source-checked,https://cetking.com/cet2024/slot5/quant/,5,108,0.424,5
+mba-cet-2023-slot-4-partial-memory-based-q111,B,Independently solved · source-checked,https://cetking.com/cet2023/slot4/quant/,4,3,0.423,5
+mba-cet-2024-extract-a-includes-memory-based-q125,C,Independently solved · source-checked,https://cetking.com/cet2024/slot2/quant/,2,125,0.422,5
+mba-cet-2024-extract-b-partial-includes-memory-based-q174,D,Independently solved · source-checked,https://cetking.com/cet2024/slot4/verbal/,4,175,0.421,5

@@ -1,0 +1,5371 @@
+{
+  "total": 4350,
+  "keyed": 2624,
+  "pending": 1726,
+  "fullyKeyedMocks": 12,
+  "newKeys": 522,
+  "newCoachingKeys": 513,
+  "independentlySolved": 9,
+  "newCoachingExplanations": 374,
+  "skipped": [
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q114",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-a-includes-memory-based-q91",
+      "figure not verified"
+    ],
+    [
+      "mba-cet-2024-extract-a-includes-memory-based-q84",
+      "figure not verified"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q174",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-c-includes-memory-based-q100",
+      "figure not verified"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q109",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q170",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q149",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q105",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q178",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q134",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q142",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q104",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q116",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q108",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2024-extract-b-partial-includes-memory-based-q127",
+      "source explanation not matched"
+    ],
+    [
+      "mba-cet-2026-apr-6-shift-1-includes-memory-based-q76",
+      "figure not verified"
+    ],
+    [
+      "mba-cet-2026-apr-6-shift-2-q97",
+      "figure not verified"
+    ]
+  ],
+  "sourceCoverage": [
+    {
+      "file": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 82,
+      "matchedNewKeys": 22
+    },
+    {
+      "file": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 187,
+      "matchedNewKeys": 44
+    },
+    {
+      "file": "MBA CET 2024 Slot 1 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 142,
+      "matchedNewKeys": 0
+    },
+    {
+      "file": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 75,
+      "matchedNewKeys": 22
+    },
+    {
+      "file": "MBA CET 2024 Slot 3 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 162,
+      "matchedNewKeys": 0
+    },
+    {
+      "file": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 158,
+      "matchedNewKeys": 9
+    },
+    {
+      "file": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 184,
+      "matchedNewKeys": 44
+    },
+    {
+      "file": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 191,
+      "matchedNewKeys": 28
+    },
+    {
+      "file": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 193,
+      "matchedNewKeys": 36
+    },
+    {
+      "file": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 195,
+      "matchedNewKeys": 28
+    },
+    {
+      "file": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 162,
+      "matchedNewKeys": 22
+    },
+    {
+      "file": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 52,
+      "matchedNewKeys": 31
+    },
+    {
+      "file": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 152,
+      "matchedNewKeys": 69
+    },
+    {
+      "file": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf",
+      "extractedKeyCandidates": 198,
+      "matchedNewKeys": 37
+    },
+    {
+      "file": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf",
+      "extractedKeyCandidates": 136,
+      "matchedNewKeys": 31
+    },
+    {
+      "file": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf",
+      "extractedKeyCandidates": 144,
+      "matchedNewKeys": 47
+    },
+    {
+      "file": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf",
+      "extractedKeyCandidates": 119,
+      "matchedNewKeys": 28
+    },
+    {
+      "file": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf",
+      "extractedKeyCandidates": 74,
+      "matchedNewKeys": 15
+    }
+  ],
+  "newAnswerAudit": [
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q12",
+      "answer": "B",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q12 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "P",
+      "matchScore": 0.666,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q182",
+      "answer": "B",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q33 · VA",
+      "sourceAnswer": "B",
+      "sourceChoice": "has already begun",
+      "matchScore": 0.659,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q34",
+      "answer": "A",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q34 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "One",
+      "matchScore": 0.58,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q37",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q37 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "3, 5",
+      "matchScore": 0.605,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q145",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q46 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "Rs. 5,760",
+      "matchScore": 0.687,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q142",
+      "answer": "B",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q43 · QA",
+      "sourceAnswer": "B",
+      "sourceChoice": "21.6 days",
+      "matchScore": 0.658,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q58",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q58 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "found",
+      "matchScore": 0.637,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q59",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q59 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "energy light south",
+      "matchScore": 0.611,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q60",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q60 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "da su mo ye",
+      "matchScore": 0.696,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q2",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q2 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "Step V",
+      "matchScore": 0.842,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q4",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q4 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "60",
+      "matchScore": 0.6,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q115",
+      "answer": "D",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q16 · QA",
+      "sourceAnswer": "D",
+      "sourceChoice": "60%",
+      "matchScore": 0.539,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q118",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q19 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "1025",
+      "matchScore": 0.681,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q119",
+      "answer": "A",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q20 · QA",
+      "sourceAnswer": "A",
+      "sourceChoice": "1272",
+      "matchScore": 0.724,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q39",
+      "answer": "E",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q39 · LR",
+      "sourceAnswer": "E",
+      "sourceChoice": "None of these",
+      "matchScore": 0.613,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q45",
+      "answer": "A",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q45 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "two",
+      "matchScore": 0.65,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q173",
+      "answer": "B",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q24 · VA",
+      "sourceAnswer": "B",
+      "sourceChoice": "negotiated, peace, implications",
+      "matchScore": 0.656,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q110",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q11 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "15",
+      "matchScore": 0.581,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q185",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q36 · VA",
+      "sourceAnswer": "C",
+      "sourceChoice": "I find that for the first time",
+      "matchScore": 0.754,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q65",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q65 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "3",
+      "matchScore": 0.675,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q66",
+      "answer": "B",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q66 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "7",
+      "matchScore": 0.964,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q67",
+      "answer": "C",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q67 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "36",
+      "matchScore": 0.64,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q61",
+      "answer": "D",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q61 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "I",
+      "matchScore": 0.555,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q186",
+      "answer": "B",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q37 · VA",
+      "sourceAnswer": "B",
+      "sourceChoice": "restricts the number of visitors",
+      "matchScore": 0.798,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q124",
+      "answer": "D",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q25 · QA",
+      "sourceAnswer": "D",
+      "sourceChoice": "400",
+      "matchScore": 0.775,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q183",
+      "answer": "D",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q34 · VA",
+      "sourceAnswer": "D",
+      "sourceChoice": "but mere thinking cannot give",
+      "matchScore": 0.612,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q23",
+      "answer": "D",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q23 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "40",
+      "matchScore": 0.861,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q26",
+      "answer": "A",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q26 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "1",
+      "matchScore": 0.839,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q166",
+      "answer": "D",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q17 · VA",
+      "sourceAnswer": "D",
+      "sourceChoice": "Head over heels",
+      "matchScore": 0.733,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q43",
+      "answer": "D",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q43 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "Four",
+      "matchScore": 0.674,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2020-recall-partial-memory-based-q144",
+      "answer": "A",
+      "source": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf · Q45 · QA",
+      "sourceAnswer": "A",
+      "sourceChoice": "168%",
+      "matchScore": 0.735,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q29",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q63",
+      "sourceAnswer": "B",
+      "sourceChoice": "33",
+      "matchScore": 0.734,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q134",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q134",
+      "sourceAnswer": "B",
+      "sourceChoice": "1 : 1",
+      "matchScore": 0.781,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q128",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q87",
+      "sourceAnswer": "B",
+      "sourceChoice": "30 days",
+      "matchScore": 0.642,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q53",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q103",
+      "sourceAnswer": "C",
+      "sourceChoice": "1424910156",
+      "matchScore": 0.703,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q10",
+      "answer": "E",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q22",
+      "sourceAnswer": "E",
+      "sourceChoice": "PATIENT",
+      "matchScore": 0.648,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q142",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q170",
+      "sourceAnswer": "A",
+      "sourceChoice": "110",
+      "matchScore": 0.988,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q127",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q47",
+      "sourceAnswer": "B",
+      "sourceChoice": "24.76%",
+      "matchScore": 0.763,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q177",
+      "answer": "D",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q106",
+      "sourceAnswer": "D",
+      "sourceChoice": "BCAD",
+      "matchScore": 0.652,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q1",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q1",
+      "sourceAnswer": "A",
+      "sourceChoice": "95",
+      "matchScore": 0.611,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q82",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q173",
+      "sourceAnswer": "B",
+      "sourceChoice": "Niece",
+      "matchScore": 0.915,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q140",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q167",
+      "sourceAnswer": "A",
+      "sourceChoice": "400",
+      "matchScore": 0.626,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q57",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q110",
+      "sourceAnswer": "A",
+      "sourceChoice": "Son",
+      "matchScore": 0.646,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q7",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q19",
+      "sourceAnswer": "B",
+      "sourceChoice": "37",
+      "matchScore": 0.636,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q4",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q6",
+      "sourceAnswer": "C",
+      "sourceChoice": "NOISY",
+      "matchScore": 0.657,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q162",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q50",
+      "sourceAnswer": "C",
+      "sourceChoice": "at",
+      "matchScore": 0.64,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q61",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q126",
+      "sourceAnswer": "A",
+      "sourceChoice": "O",
+      "matchScore": 0.763,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q60",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q125",
+      "sourceAnswer": "A",
+      "sourceChoice": "DECAB",
+      "matchScore": 0.58,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q171",
+      "answer": "D",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q68",
+      "sourceAnswer": "D",
+      "sourceChoice": "far",
+      "matchScore": 0.669,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q58",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q111",
+      "sourceAnswer": "C",
+      "sourceChoice": "33",
+      "matchScore": 0.719,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q5",
+      "answer": "D",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q7",
+      "sourceAnswer": "D",
+      "sourceChoice": "SDNLVR",
+      "matchScore": 0.572,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q76",
+      "answer": "D",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q148",
+      "sourceAnswer": "D",
+      "sourceChoice": "Sister",
+      "matchScore": 0.633,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q8",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q20",
+      "sourceAnswer": "C",
+      "sourceChoice": "Wife",
+      "matchScore": 0.545,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q118",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q12",
+      "sourceAnswer": "C",
+      "sourceChoice": "540",
+      "matchScore": 0.651,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q136",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q140",
+      "sourceAnswer": "C",
+      "sourceChoice": "3 : 1",
+      "matchScore": 0.663,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q175",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q75",
+      "sourceAnswer": "C",
+      "sourceChoice": "Proficient",
+      "matchScore": 0.668,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q123",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q25",
+      "sourceAnswer": "B",
+      "sourceChoice": "201",
+      "matchScore": 0.721,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q124",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q33",
+      "sourceAnswer": "C",
+      "sourceChoice": "Cannot be determined",
+      "matchScore": 0.778,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q178",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q107",
+      "sourceAnswer": "B",
+      "sourceChoice": "CDAB",
+      "matchScore": 0.66,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q169",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q62",
+      "sourceAnswer": "B",
+      "sourceChoice": "Contempt",
+      "matchScore": 0.568,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q12",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q27",
+      "sourceAnswer": "B",
+      "sourceChoice": "Cn gn fn",
+      "matchScore": 0.645,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q81",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q166",
+      "sourceAnswer": "B",
+      "sourceChoice": "FSC",
+      "matchScore": 0.807,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q19",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q39",
+      "sourceAnswer": "B",
+      "sourceChoice": "YYYOYYY",
+      "matchScore": 0.774,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q131",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q91",
+      "sourceAnswer": "B",
+      "sourceChoice": "39 : 31",
+      "matchScore": 0.621,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q132",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q92",
+      "sourceAnswer": "A",
+      "sourceChoice": "11.9%",
+      "matchScore": 0.61,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q152",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q191",
+      "sourceAnswer": "B",
+      "sourceChoice": "250",
+      "matchScore": 0.78,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q17",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q37",
+      "sourceAnswer": "C",
+      "sourceChoice": "99",
+      "matchScore": 0.866,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q115",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q4",
+      "sourceAnswer": "A",
+      "sourceChoice": "99/5",
+      "matchScore": 0.762,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q170",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q66",
+      "sourceAnswer": "A",
+      "sourceChoice": "was surprised",
+      "matchScore": 0.626,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q69",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q139",
+      "sourceAnswer": "A",
+      "sourceChoice": "P/AF",
+      "matchScore": 0.598,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q160",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q46",
+      "sourceAnswer": "B",
+      "sourceChoice": "an hour",
+      "matchScore": 0.646,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q22",
+      "answer": "D",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q44",
+      "sourceAnswer": "D",
+      "sourceChoice": "Mother",
+      "matchScore": 0.881,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q43",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q83",
+      "sourceAnswer": "B",
+      "sourceChoice": "342",
+      "matchScore": 0.621,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q126",
+      "answer": "A",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q42",
+      "sourceAnswer": "A",
+      "sourceChoice": "125%",
+      "matchScore": 0.743,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q125",
+      "answer": "C",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q41",
+      "sourceAnswer": "C",
+      "sourceChoice": "39",
+      "matchScore": 0.828,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q176",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q98",
+      "sourceAnswer": "B",
+      "sourceChoice": "a unanimous",
+      "matchScore": 0.655,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q37",
+      "answer": "B",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q77",
+      "sourceAnswer": "B",
+      "sourceChoice": "41",
+      "matchScore": 0.819,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2021-recall-partial-memory-based-q156",
+      "answer": "D",
+      "source": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf · Q14",
+      "sourceAnswer": "D",
+      "sourceChoice": "up",
+      "matchScore": 0.538,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q33",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q60",
+      "sourceAnswer": "C",
+      "sourceChoice": "Friday",
+      "matchScore": 0.622,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q25",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q42",
+      "sourceAnswer": "D",
+      "sourceChoice": "16",
+      "matchScore": 0.656,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q68",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q156",
+      "sourceAnswer": "D",
+      "sourceChoice": "MNPO",
+      "matchScore": 0.643,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q105",
+      "answer": "A",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q14",
+      "sourceAnswer": "A",
+      "sourceChoice": "25200",
+      "matchScore": 0.677,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q54",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q54",
+      "sourceAnswer": "B",
+      "sourceChoice": "511",
+      "matchScore": 0.815,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q42",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q84",
+      "sourceAnswer": "D",
+      "sourceChoice": "Mother",
+      "matchScore": 0.6,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q49",
+      "answer": "E",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q132",
+      "sourceAnswer": "E",
+      "sourceChoice": "72",
+      "matchScore": 0.741,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q122",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q145",
+      "sourceAnswer": "C",
+      "sourceChoice": "20",
+      "matchScore": 0.637,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q146",
+      "answer": "E",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q169",
+      "sourceAnswer": "E",
+      "sourceChoice": "More than one year",
+      "matchScore": 0.614,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q184",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q94",
+      "sourceAnswer": "C",
+      "sourceChoice": "3",
+      "matchScore": 0.805,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q3",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q3",
+      "sourceAnswer": "C",
+      "sourceChoice": "Three",
+      "matchScore": 0.572,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q87",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q193",
+      "sourceAnswer": "C",
+      "sourceChoice": "Three",
+      "matchScore": 0.635,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q50",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q114",
+      "sourceAnswer": "B",
+      "sourceChoice": "10 7",
+      "matchScore": 0.731,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q185",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q95",
+      "sourceAnswer": "B",
+      "sourceChoice": "2",
+      "matchScore": 0.834,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q56",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q123",
+      "sourceAnswer": "A",
+      "sourceChoice": "19 33",
+      "matchScore": 0.604,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q41",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q83",
+      "sourceAnswer": "D",
+      "sourceChoice": "South-West",
+      "matchScore": 0.656,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q67",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q155",
+      "sourceAnswer": "B",
+      "sourceChoice": "U and R",
+      "matchScore": 0.786,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q27",
+      "answer": "E",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q147",
+      "sourceAnswer": "E",
+      "sourceChoice": "Either A or C",
+      "matchScore": 0.726,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q100",
+      "answer": "A",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q9",
+      "sourceAnswer": "A",
+      "sourceChoice": "100%",
+      "matchScore": 0.766,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q107",
+      "answer": "E",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q130",
+      "sourceAnswer": "E",
+      "sourceChoice": "60 days",
+      "matchScore": 0.654,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q183",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q93",
+      "sourceAnswer": "D",
+      "sourceChoice": "4",
+      "matchScore": 0.862,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q194",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q171",
+      "sourceAnswer": "A",
+      "sourceChoice": "To reveal the secret carelessly or by mistake",
+      "matchScore": 0.76,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q42",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q125",
+      "sourceAnswer": "B",
+      "sourceChoice": "North-east",
+      "matchScore": 0.724,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q51",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q115",
+      "sourceAnswer": "A",
+      "sourceChoice": "P and A are cousins",
+      "matchScore": 0.617,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q107",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q16",
+      "sourceAnswer": "B",
+      "sourceChoice": "5%",
+      "matchScore": 0.795,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q95",
+      "answer": "E",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q18",
+      "sourceAnswer": "E",
+      "sourceChoice": "95%",
+      "matchScore": 0.653,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q155",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q185",
+      "sourceAnswer": "C",
+      "sourceChoice": "4π cm2",
+      "matchScore": 0.767,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q111",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q20",
+      "sourceAnswer": "C",
+      "sourceChoice": "427",
+      "matchScore": 0.81,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q148",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q178",
+      "sourceAnswer": "A",
+      "sourceChoice": "77.5%",
+      "matchScore": 0.707,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q48",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q95",
+      "sourceAnswer": "B",
+      "sourceChoice": "Saturday",
+      "matchScore": 0.75,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q37",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q157",
+      "sourceAnswer": "B",
+      "sourceChoice": "Four",
+      "matchScore": 0.755,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q38",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q158",
+      "sourceAnswer": "B",
+      "sourceChoice": "12",
+      "matchScore": 0.812,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q39",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q159",
+      "sourceAnswer": "B",
+      "sourceChoice": "5",
+      "matchScore": 0.778,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q40",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q160",
+      "sourceAnswer": "B",
+      "sourceChoice": "241",
+      "matchScore": 0.67,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q41",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q161",
+      "sourceAnswer": "B",
+      "sourceChoice": "645",
+      "matchScore": 0.59,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q32",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q59",
+      "sourceAnswer": "C",
+      "sourceChoice": "44",
+      "matchScore": 0.608,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q135",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q156",
+      "sourceAnswer": "A",
+      "sourceChoice": "20 litres",
+      "matchScore": 0.779,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q98",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q7",
+      "sourceAnswer": "C",
+      "sourceChoice": "9/20",
+      "matchScore": 0.736,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q140",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q163",
+      "sourceAnswer": "C",
+      "sourceChoice": "68.18",
+      "matchScore": 0.616,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q142",
+      "answer": "D",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q165",
+      "sourceAnswer": "D",
+      "sourceChoice": "193",
+      "matchScore": 0.561,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q53",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q173",
+      "sourceAnswer": "C",
+      "sourceChoice": "47",
+      "matchScore": 0.758,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q70",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q166",
+      "sourceAnswer": "D",
+      "sourceChoice": "Ansh",
+      "matchScore": 0.943,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q109",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q1",
+      "sourceAnswer": "B",
+      "sourceChoice": "Rs. 400",
+      "matchScore": 0.585,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q50",
+      "answer": "A",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q50",
+      "sourceAnswer": "A",
+      "sourceChoice": "171",
+      "matchScore": 0.71,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q75",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q180",
+      "sourceAnswer": "C",
+      "sourceChoice": "81",
+      "matchScore": 0.643,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q186",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q96",
+      "sourceAnswer": "C",
+      "sourceChoice": "3",
+      "matchScore": 0.759,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q72",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q173",
+      "sourceAnswer": "B",
+      "sourceChoice": "TUVW",
+      "matchScore": 0.771,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q35",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q20",
+      "sourceAnswer": "C",
+      "sourceChoice": "427",
+      "matchScore": 0.683,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q29",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q55",
+      "sourceAnswer": "B",
+      "sourceChoice": "X",
+      "matchScore": 0.581,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q22",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q38",
+      "sourceAnswer": "D",
+      "sourceChoice": "Pintu",
+      "matchScore": 0.623,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q56",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q56",
+      "sourceAnswer": "C",
+      "sourceChoice": "336",
+      "matchScore": 0.77,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q20",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q36",
+      "sourceAnswer": "C",
+      "sourceChoice": "North",
+      "matchScore": 0.681,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q148",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q171",
+      "sourceAnswer": "B",
+      "sourceChoice": "6%",
+      "matchScore": 0.587,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q150",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q173",
+      "sourceAnswer": "C",
+      "sourceChoice": "50 million tonnes of coal",
+      "matchScore": 0.839,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q152",
+      "answer": "E",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q175",
+      "sourceAnswer": "E",
+      "sourceChoice": "None of these",
+      "matchScore": 0.578,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q163",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q71",
+      "sourceAnswer": "D",
+      "sourceChoice": "Obese",
+      "matchScore": 0.629,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q161",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q69",
+      "sourceAnswer": "D",
+      "sourceChoice": "Terminated",
+      "matchScore": 0.56,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q11",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q25",
+      "sourceAnswer": "D",
+      "sourceChoice": "Neither I nor II follows",
+      "matchScore": 0.752,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q46",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q89",
+      "sourceAnswer": "C",
+      "sourceChoice": "Niece",
+      "matchScore": 0.782,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q82",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q188",
+      "sourceAnswer": "C",
+      "sourceChoice": "IDOVH",
+      "matchScore": 0.688,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q127",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q150",
+      "sourceAnswer": "B",
+      "sourceChoice": "3 : 1",
+      "matchScore": 0.754,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q120",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q143",
+      "sourceAnswer": "C",
+      "sourceChoice": "12:23",
+      "matchScore": 0.726,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q126",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q147",
+      "sourceAnswer": "D",
+      "sourceChoice": "1750",
+      "matchScore": 0.862,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q129",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q150",
+      "sourceAnswer": "C",
+      "sourceChoice": "108",
+      "matchScore": 0.795,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q94",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q3",
+      "sourceAnswer": "C",
+      "sourceChoice": "200, 360,160",
+      "matchScore": 0.622,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q57",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q140",
+      "sourceAnswer": "B",
+      "sourceChoice": "34",
+      "matchScore": 0.61,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q126",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q75",
+      "sourceAnswer": "D",
+      "sourceChoice": "12",
+      "matchScore": 0.76,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q19",
+      "answer": "E",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q19",
+      "sourceAnswer": "E",
+      "sourceChoice": "Can't be determined",
+      "matchScore": 0.762,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q20",
+      "answer": "A",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q20",
+      "sourceAnswer": "A",
+      "sourceChoice": "Husband",
+      "matchScore": 0.807,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q138",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q108",
+      "sourceAnswer": "A",
+      "sourceChoice": "23 years",
+      "matchScore": 0.802,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q149",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q179",
+      "sourceAnswer": "B",
+      "sourceChoice": "30.3%",
+      "matchScore": 0.627,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q141",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q138",
+      "sourceAnswer": "B",
+      "sourceChoice": "9400",
+      "matchScore": 0.769,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q128",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q94",
+      "sourceAnswer": "C",
+      "sourceChoice": "36",
+      "matchScore": 0.757,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q12",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q28",
+      "sourceAnswer": "D",
+      "sourceChoice": "Father",
+      "matchScore": 0.714,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q81",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q187",
+      "sourceAnswer": "D",
+      "sourceChoice": "INVERTIBARTE",
+      "matchScore": 0.755,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q120",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q56",
+      "sourceAnswer": "B",
+      "sourceChoice": "Rs.2500",
+      "matchScore": 0.656,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q117",
+      "answer": "E",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q130",
+      "sourceAnswer": "E",
+      "sourceChoice": "60 days",
+      "matchScore": 0.734,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q96",
+      "answer": "E",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q19",
+      "sourceAnswer": "E",
+      "sourceChoice": "25%",
+      "matchScore": 0.57,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q97",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q20",
+      "sourceAnswer": "A",
+      "sourceChoice": "95.74%",
+      "matchScore": 0.549,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q98",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q21",
+      "sourceAnswer": "C",
+      "sourceChoice": "31",
+      "matchScore": 0.567,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q100",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q23",
+      "sourceAnswer": "D",
+      "sourceChoice": "-0.94%",
+      "matchScore": 0.57,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q103",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q126",
+      "sourceAnswer": "B",
+      "sourceChoice": "15 days",
+      "matchScore": 0.641,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q185",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q109",
+      "sourceAnswer": "B",
+      "sourceChoice": "Polygamy",
+      "matchScore": 0.61,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q169",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q104",
+      "sourceAnswer": "B",
+      "sourceChoice": "Rash",
+      "matchScore": 0.641,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q71",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q167",
+      "sourceAnswer": "B",
+      "sourceChoice": "Sister",
+      "matchScore": 0.788,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q45",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q128",
+      "sourceAnswer": "D",
+      "sourceChoice": "45 metres East",
+      "matchScore": 0.612,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q46",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q129",
+      "sourceAnswer": "A",
+      "sourceChoice": "North-east",
+      "matchScore": 0.73,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q42",
+      "answer": "D",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q42",
+      "sourceAnswer": "D",
+      "sourceChoice": "Fatima, Gagan, Dimple",
+      "matchScore": 0.662,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q105",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q128",
+      "sourceAnswer": "C",
+      "sourceChoice": "16 days",
+      "matchScore": 0.59,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-3-partial-memory-based-q110",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf · Q61",
+      "sourceAnswer": "A",
+      "sourceChoice": "300",
+      "matchScore": 0.803,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q166",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q82",
+      "sourceAnswer": "D",
+      "sourceChoice": "restaurant",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q187",
+      "answer": "A",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q111",
+      "sourceAnswer": "A",
+      "sourceChoice": "Judge in him",
+      "matchScore": 0.881,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q190",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q114",
+      "sourceAnswer": "B",
+      "sourceChoice": "Aimed to bring about",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q193",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q118",
+      "sourceAnswer": "B",
+      "sourceChoice": "Decide on your next",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q51",
+      "answer": "B",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q51",
+      "sourceAnswer": "B",
+      "sourceChoice": "20",
+      "matchScore": 0.849,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q31",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q58",
+      "sourceAnswer": "B",
+      "sourceChoice": "10°",
+      "matchScore": 0.614,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-2-partial-memory-based-q73",
+      "answer": "A",
+      "source": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf · Q193",
+      "sourceAnswer": "A",
+      "sourceChoice": "blue",
+      "matchScore": 0.685,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q49",
+      "answer": "A",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q49",
+      "sourceAnswer": "A",
+      "sourceChoice": "276",
+      "matchScore": 0.68,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q26",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q26",
+      "sourceAnswer": "C",
+      "sourceChoice": "22",
+      "matchScore": 0.57,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q144",
+      "answer": "D",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q141",
+      "sourceAnswer": "D",
+      "sourceChoice": "200",
+      "matchScore": 0.626,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q116",
+      "answer": "B",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q23",
+      "sourceAnswer": "B",
+      "sourceChoice": "70%",
+      "matchScore": 0.708,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q136",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q106",
+      "sourceAnswer": "A",
+      "sourceChoice": "14 years",
+      "matchScore": 0.62,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q152",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q170",
+      "sourceAnswer": "A",
+      "sourceChoice": "62.5 Loss",
+      "matchScore": 0.637,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-1-memory-based-q47",
+      "answer": "C",
+      "source": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf · Q47",
+      "sourceAnswer": "C",
+      "sourceChoice": "141",
+      "matchScore": 0.858,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q39",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q80",
+      "sourceAnswer": "A",
+      "sourceChoice": "layer : tier",
+      "matchScore": 0.594,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q28",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q52",
+      "sourceAnswer": "C",
+      "sourceChoice": "Russia",
+      "matchScore": 0.557,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q38",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q78",
+      "sourceAnswer": "A",
+      "sourceChoice": "634",
+      "matchScore": 0.889,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q54",
+      "answer": "A",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q121",
+      "sourceAnswer": "A",
+      "sourceChoice": "Sister",
+      "matchScore": 0.661,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2023-slot-4-partial-memory-based-q45",
+      "answer": "C",
+      "source": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf · Q88",
+      "sourceAnswer": "C",
+      "sourceChoice": "10 km",
+      "matchScore": 0.69,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q30",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q22",
+      "sourceAnswer": "B",
+      "sourceChoice": "GLQZ",
+      "matchScore": 0.709,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q71",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf · Q72",
+      "sourceAnswer": "E",
+      "sourceChoice": "32",
+      "matchScore": 0.863,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q110",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q110",
+      "sourceAnswer": "B",
+      "sourceChoice": "34",
+      "matchScore": 0.77,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q153",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q153",
+      "sourceAnswer": "C",
+      "sourceChoice": "DIDTHEY",
+      "matchScore": 0.633,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q48",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q44",
+      "sourceAnswer": "A",
+      "sourceChoice": "FRIDAY",
+      "matchScore": 0.589,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q25",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q11",
+      "sourceAnswer": "A",
+      "sourceChoice": "Saucer",
+      "matchScore": 0.645,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q147",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf · Q148",
+      "sourceAnswer": "B",
+      "sourceChoice": "240",
+      "matchScore": 0.708,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q174",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q174",
+      "sourceAnswer": "D",
+      "sourceChoice": "confuse",
+      "matchScore": 0.55,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q161",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q161",
+      "sourceAnswer": "C",
+      "sourceChoice": "by",
+      "matchScore": 0.633,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q26",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf · Q17",
+      "sourceAnswer": "A",
+      "sourceChoice": "150 minutes",
+      "matchScore": 0.746,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q19",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q1",
+      "sourceAnswer": "D",
+      "sourceChoice": "NITKHCMF",
+      "matchScore": 0.721,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q65",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q65",
+      "sourceAnswer": "E",
+      "sourceChoice": "Aman",
+      "matchScore": 0.756,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q132",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q132",
+      "sourceAnswer": "B",
+      "sourceChoice": "3625216",
+      "matchScore": 0.848,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q131",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf · Q132",
+      "sourceAnswer": "D",
+      "sourceChoice": "72/11 days",
+      "matchScore": 0.623,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q117",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q117",
+      "sourceAnswer": "E",
+      "sourceChoice": "10.25AM",
+      "matchScore": 0.63,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q54",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q54",
+      "sourceAnswer": "C",
+      "sourceChoice": "Amit",
+      "matchScore": 0.716,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q55",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q55",
+      "sourceAnswer": "B",
+      "sourceChoice": "Juhi",
+      "matchScore": 0.81,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q57",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q57",
+      "sourceAnswer": "E",
+      "sourceChoice": "32 days",
+      "matchScore": 0.626,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q27",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q14",
+      "sourceAnswer": "E",
+      "sourceChoice": "GLADIOLA",
+      "matchScore": 0.802,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q49",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q45",
+      "sourceAnswer": "D",
+      "sourceChoice": "FOURTH",
+      "matchScore": 0.946,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q43",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q43",
+      "sourceAnswer": "E",
+      "sourceChoice": "Rohan-Geetika",
+      "matchScore": 0.536,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q45",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q45",
+      "sourceAnswer": "C",
+      "sourceChoice": "Manish",
+      "matchScore": 0.536,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q38",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q52",
+      "sourceAnswer": "A",
+      "sourceChoice": "242",
+      "matchScore": 0.939,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q39",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q39",
+      "sourceAnswer": "D",
+      "sourceChoice": "21",
+      "matchScore": 0.898,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q40",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q40",
+      "sourceAnswer": "D",
+      "sourceChoice": "135",
+      "matchScore": 0.841,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q115",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q115",
+      "sourceAnswer": "A",
+      "sourceChoice": "6%",
+      "matchScore": 0.522,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q20",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q2",
+      "sourceAnswer": "C",
+      "sourceChoice": "wilkozwet",
+      "matchScore": 0.912,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q152",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q152",
+      "sourceAnswer": "C",
+      "sourceChoice": "IN;WITH",
+      "matchScore": 0.57,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q175",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q175",
+      "sourceAnswer": "A",
+      "sourceChoice": "mutiny",
+      "matchScore": 0.63,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q39",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q31",
+      "sourceAnswer": "D",
+      "sourceChoice": "INVERTIBRATE",
+      "matchScore": 0.696,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q136",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q136",
+      "sourceAnswer": "A",
+      "sourceChoice": "8KM",
+      "matchScore": 0.782,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q113",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q113",
+      "sourceAnswer": "D",
+      "sourceChoice": "13/102",
+      "matchScore": 0.86,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q160",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q160",
+      "sourceAnswer": "B",
+      "sourceChoice": "cultivated",
+      "matchScore": 0.583,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q52",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q51",
+      "sourceAnswer": "A",
+      "sourceChoice": "U",
+      "matchScore": 0.637,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q46",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q46",
+      "sourceAnswer": "C",
+      "sourceChoice": "Cricket",
+      "matchScore": 0.632,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q23",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q7",
+      "sourceAnswer": "B",
+      "sourceChoice": "7 km West",
+      "matchScore": 0.661,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q32",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q25",
+      "sourceAnswer": "C",
+      "sourceChoice": "45389",
+      "matchScore": 0.675,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q105",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q105",
+      "sourceAnswer": "D",
+      "sourceChoice": "84",
+      "matchScore": 0.751,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q143",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf · Q144",
+      "sourceAnswer": "A",
+      "sourceChoice": "6 hours",
+      "matchScore": 0.717,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q36",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q27",
+      "sourceAnswer": "B",
+      "sourceChoice": "JIGZ",
+      "matchScore": 0.656,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q34",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q28",
+      "sourceAnswer": "A",
+      "sourceChoice": "Rs. 8",
+      "matchScore": 0.68,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q116",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q116",
+      "sourceAnswer": "B",
+      "sourceChoice": "10.80",
+      "matchScore": 0.633,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q158",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q158",
+      "sourceAnswer": "B",
+      "sourceChoice": "Liberate",
+      "matchScore": 0.563,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q55",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf · Q55",
+      "sourceAnswer": "A",
+      "sourceChoice": "20",
+      "matchScore": 0.689,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q57",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf · Q57",
+      "sourceAnswer": "D",
+      "sourceChoice": "73",
+      "matchScore": 0.782,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q70",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q70",
+      "sourceAnswer": "A",
+      "sourceChoice": "III",
+      "matchScore": 0.728,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q46",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q42",
+      "sourceAnswer": "C",
+      "sourceChoice": "60",
+      "matchScore": 0.792,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q63",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q63",
+      "sourceAnswer": "A",
+      "sourceChoice": "3",
+      "matchScore": 0.604,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q19",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q2",
+      "sourceAnswer": "E",
+      "sourceChoice": "55",
+      "matchScore": 0.696,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q30",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q18",
+      "sourceAnswer": "A",
+      "sourceChoice": "8",
+      "matchScore": 0.769,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q50",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q50",
+      "sourceAnswer": "A",
+      "sourceChoice": "1/3",
+      "matchScore": 0.655,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q53",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q53",
+      "sourceAnswer": "B",
+      "sourceChoice": "2/27",
+      "matchScore": 0.719,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q109",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q109",
+      "sourceAnswer": "A",
+      "sourceChoice": "75",
+      "matchScore": 0.594,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q32",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q20",
+      "sourceAnswer": "D",
+      "sourceChoice": "20",
+      "matchScore": 0.772,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q37",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q37",
+      "sourceAnswer": "A",
+      "sourceChoice": "Snail",
+      "matchScore": 0.583,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q149",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q149",
+      "sourceAnswer": "E",
+      "sourceChoice": "2005AND2011",
+      "matchScore": 0.556,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q150",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q150",
+      "sourceAnswer": "B",
+      "sourceChoice": "25%",
+      "matchScore": 0.614,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q111",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q111",
+      "sourceAnswer": "E",
+      "sourceChoice": "85",
+      "matchScore": 0.73,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q133",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q133",
+      "sourceAnswer": "A",
+      "sourceChoice": "35.3%",
+      "matchScore": 0.71,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q143",
+      "answer": "A",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q143",
+      "sourceAnswer": "A",
+      "sourceChoice": "0.38",
+      "matchScore": 0.598,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q137",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q137",
+      "sourceAnswer": "C",
+      "sourceChoice": "1",
+      "matchScore": 0.636,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q156",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q156",
+      "sourceAnswer": "C",
+      "sourceChoice": "DO i",
+      "matchScore": 0.754,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q75",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q75",
+      "sourceAnswer": "B",
+      "sourceChoice": "3",
+      "matchScore": 0.509,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q28",
+      "answer": "E",
+      "source": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf · Q22",
+      "sourceAnswer": "E",
+      "sourceChoice": "214\n\n.",
+      "matchScore": 0.665,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q27",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf · Q21",
+      "sourceAnswer": "C",
+      "sourceChoice": "Harry",
+      "matchScore": 0.732,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q141",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q141",
+      "sourceAnswer": "B",
+      "sourceChoice": "500",
+      "matchScore": 0.686,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q127",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q127",
+      "sourceAnswer": "D",
+      "sourceChoice": "114345",
+      "matchScore": 0.891,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q102",
+      "answer": "D",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q102",
+      "sourceAnswer": "D",
+      "sourceChoice": "12",
+      "matchScore": 0.773,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q41",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q33",
+      "sourceAnswer": "C",
+      "sourceChoice": "GUN",
+      "matchScore": 0.571,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q28",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q15",
+      "sourceAnswer": "B",
+      "sourceChoice": "358",
+      "matchScore": 0.672,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q173",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q173",
+      "sourceAnswer": "C",
+      "sourceChoice": "serenade",
+      "matchScore": 0.602,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q135",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q135",
+      "sourceAnswer": "C",
+      "sourceChoice": "8DAYS",
+      "matchScore": 0.846,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q33",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q22",
+      "sourceAnswer": "B",
+      "sourceChoice": "RS360",
+      "matchScore": 0.76,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q60",
+      "answer": "B",
+      "source": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf · Q60",
+      "sourceAnswer": "B",
+      "sourceChoice": "Daughter",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2024-extract-c-includes-memory-based-q178",
+      "answer": "C",
+      "source": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf · Q178",
+      "sourceAnswer": "C",
+      "sourceChoice": "at",
+      "matchScore": 0.788,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q24",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q24 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Mother",
+      "matchScore": 0.757,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q47",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q47 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "C",
+      "matchScore": 0.68,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q61",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q61 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "9",
+      "matchScore": 0.711,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q8",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q8 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "232",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q48",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q48 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "3840",
+      "matchScore": 0.955,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q21",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q21 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "D",
+      "matchScore": 0.673,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q128",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q138",
+      "sourceAnswer": "A",
+      "sourceChoice": "250 m",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q146",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q146",
+      "sourceAnswer": "C",
+      "sourceChoice": "4 : 2 : 5 : 2 : 4",
+      "matchScore": 0.955,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q147",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q147",
+      "sourceAnswer": "B",
+      "sourceChoice": "22.22%",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q148",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q148",
+      "sourceAnswer": "C",
+      "sourceChoice": "23 : 18",
+      "matchScore": 1.027,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q149",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q149",
+      "sourceAnswer": "D",
+      "sourceChoice": "166.67%",
+      "matchScore": 0.915,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q119",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q119",
+      "sourceAnswer": "A",
+      "sourceChoice": "1/2",
+      "matchScore": 1.005,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q113",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q13 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "8 hours",
+      "matchScore": 0.603,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q135",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q125",
+      "sourceAnswer": "C",
+      "sourceChoice": "471.24 m³",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q133",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q33 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "12.50%\n●",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q105",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q105",
+      "sourceAnswer": "D",
+      "sourceChoice": "135, 105",
+      "matchScore": 0.56,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q179",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q178",
+      "sourceAnswer": "B",
+      "sourceChoice": "B",
+      "matchScore": 0.644,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q175",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q25 · VA",
+      "sourceAnswer": "B",
+      "sourceChoice": "would",
+      "matchScore": 0.562,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q177",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q27 · VA",
+      "sourceAnswer": "A",
+      "sourceChoice": "Gave up",
+      "matchScore": 0.645,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q192",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q193",
+      "sourceAnswer": "A",
+      "sourceChoice": "administration",
+      "matchScore": 0.687,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q2",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q2 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "Maternal Grandmother",
+      "matchScore": 0.755,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q51",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q51",
+      "sourceAnswer": "C",
+      "sourceChoice": "9 : 68",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q5",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q6",
+      "sourceAnswer": "D",
+      "sourceChoice": "Crown",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q4",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q4 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "L11T",
+      "matchScore": 0.623,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q42",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q42 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "Uncle",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q111",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q111",
+      "sourceAnswer": "B",
+      "sourceChoice": "60",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q133",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q123",
+      "sourceAnswer": "A",
+      "sourceChoice": "₹0.52",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q138",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q36 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "41",
+      "matchScore": 0.59,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q179",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q172",
+      "sourceAnswer": "E",
+      "sourceChoice": "Weaken",
+      "matchScore": 0.935,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q178",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q178",
+      "sourceAnswer": "B",
+      "sourceChoice": "B",
+      "matchScore": 0.905,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q56",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q56 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "77",
+      "matchScore": 0.628,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q5",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q5 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "5016",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q74",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q74",
+      "sourceAnswer": "A",
+      "sourceChoice": "4",
+      "matchScore": 0.692,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q6",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q9",
+      "sourceAnswer": "D",
+      "sourceChoice": "GDIH",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q51",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q51 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "14th",
+      "matchScore": 0.735,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q75",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q75 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "1",
+      "matchScore": 0.955,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q139",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q39 · QA",
+      "sourceAnswer": "E",
+      "sourceChoice": "2/9",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q113",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q113",
+      "sourceAnswer": "D",
+      "sourceChoice": "77.5%",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q136",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q126",
+      "sourceAnswer": "A",
+      "sourceChoice": "Sunday",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q126",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q24 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "64",
+      "matchScore": 0.704,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q128",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q26 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "5",
+      "matchScore": 0.74,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q189",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q161",
+      "sourceAnswer": "B",
+      "sourceChoice": "Some buildings that were destroyed or heavily damaged in the earthquake last year, had been constructed in\nviolation of the city’s building code.",
+      "matchScore": 0.955,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q194",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q195",
+      "sourceAnswer": "B",
+      "sourceChoice": "adored",
+      "matchScore": 0.804,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q175",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q25 · VA",
+      "sourceAnswer": "C",
+      "sourceChoice": "Moderate",
+      "matchScore": 0.623,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q43",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q43 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Mother-in-law",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q33",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q33 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "East",
+      "matchScore": 0.796,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q2",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q2 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "129",
+      "matchScore": 0.685,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q47",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q47 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "12",
+      "matchScore": 0.955,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q34",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q34 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "V50",
+      "matchScore": 0.778,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q143",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q143",
+      "sourceAnswer": "B",
+      "sourceChoice": "38.18%",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q145",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q45 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "₹10,080",
+      "matchScore": 0.693,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q146",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q150",
+      "sourceAnswer": "C",
+      "sourceChoice": "Rice, Wheat and Barley",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q147",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q149",
+      "sourceAnswer": "A",
+      "sourceChoice": "6",
+      "matchScore": 0.955,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q148",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q148",
+      "sourceAnswer": "B",
+      "sourceChoice": "3 : 1",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q149",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q147",
+      "sourceAnswer": "B",
+      "sourceChoice": "33.33%",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q150",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q146",
+      "sourceAnswer": "B",
+      "sourceChoice": "76.8°",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q122",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q20 · QA",
+      "sourceAnswer": "D",
+      "sourceChoice": "Sunday",
+      "matchScore": 0.801,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q130",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q140",
+      "sourceAnswer": "D",
+      "sourceChoice": "11 : 1",
+      "matchScore": 0.955,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q144",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q44 · QA",
+      "sourceAnswer": "A",
+      "sourceChoice": "184",
+      "matchScore": 0.673,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q155",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q196",
+      "sourceAnswer": "B",
+      "sourceChoice": "Sarcasm makes a statement sound less critical.",
+      "matchScore": 0.888,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q191",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q192",
+      "sourceAnswer": "C",
+      "sourceChoice": "slur",
+      "matchScore": 0.613,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q48",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q48 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "8 KM",
+      "matchScore": 0.789,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q54",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q54 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "48J23",
+      "matchScore": 0.827,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q5",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q5 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Sister",
+      "matchScore": 0.679,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q57",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q57 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "0",
+      "matchScore": 0.585,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q13",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q13 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "190",
+      "matchScore": 0.692,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q20",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q20 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Island",
+      "matchScore": 0.905,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q10",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q10 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "L-12, N-14",
+      "matchScore": 0.732,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q120",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q120",
+      "sourceAnswer": "B",
+      "sourceChoice": "16.4%",
+      "matchScore": 0.671,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q122",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q22 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "6:10:5\n●",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q110",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q110",
+      "sourceAnswer": "A",
+      "sourceChoice": "4/11",
+      "matchScore": 0.821,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q113",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q113",
+      "sourceAnswer": "C",
+      "sourceChoice": "12%",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q193",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q194",
+      "sourceAnswer": "C",
+      "sourceChoice": "management",
+      "matchScore": 0.76,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q60",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q60",
+      "sourceAnswer": "A",
+      "sourceChoice": "M",
+      "matchScore": 0.807,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q55",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q55 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "P2QU",
+      "matchScore": 0.727,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q68",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q68 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Sunshine",
+      "matchScore": 0.925,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q7",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q7 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "947",
+      "matchScore": 0.576,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q67",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q67 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "E",
+      "matchScore": 0.507,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q22",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q22 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "Father",
+      "matchScore": 0.66,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q39",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q39 · LR",
+      "sourceAnswer": "E",
+      "sourceChoice": "F",
+      "matchScore": 0.812,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q4",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q4 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "21",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q63",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q63 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "60",
+      "matchScore": 0.779,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q9",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q7",
+      "sourceAnswer": "A",
+      "sourceChoice": "3727",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q41",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q41 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "2",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q64",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q64 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Statement II alone is sufficient to answer the question",
+      "matchScore": 1.005,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q142",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q142",
+      "sourceAnswer": "B",
+      "sourceChoice": "22%",
+      "matchScore": 0.673,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q144",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q144",
+      "sourceAnswer": "B",
+      "sourceChoice": "3 : 1",
+      "matchScore": 0.639,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q126",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q136",
+      "sourceAnswer": "C",
+      "sourceChoice": "₹1200",
+      "matchScore": 1.031,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q131",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q121",
+      "sourceAnswer": "C",
+      "sourceChoice": "₹190 per kg",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q196",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q155",
+      "sourceAnswer": "E",
+      "sourceChoice": "All correct",
+      "matchScore": 1.029,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q156",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q195",
+      "sourceAnswer": "D",
+      "sourceChoice": "A majority of Indians prefer shopping online as compared to other online activities",
+      "matchScore": 0.83,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q192",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q42 · VA",
+      "sourceAnswer": "A",
+      "sourceChoice": "SPQR",
+      "matchScore": 0.614,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q193",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q157",
+      "sourceAnswer": "B",
+      "sourceChoice": "appreciated the method adopted",
+      "matchScore": 1.022,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q72",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q72",
+      "sourceAnswer": "C",
+      "sourceChoice": "two",
+      "matchScore": 0.663,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q47",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q47 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "Three",
+      "matchScore": 0.754,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q12",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q12 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "3",
+      "matchScore": 0.637,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q3",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q5",
+      "sourceAnswer": "B",
+      "sourceChoice": "729",
+      "matchScore": 0.915,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q16",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q16 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "NHCGGU",
+      "matchScore": 0.594,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q14",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q14 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "1",
+      "matchScore": 0.705,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q54",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q54 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "130 km",
+      "matchScore": 0.99,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q49",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q49",
+      "sourceAnswer": "E",
+      "sourceChoice": "dusk",
+      "matchScore": 0.666,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q53",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q53 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "1564",
+      "matchScore": 0.613,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q56",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q56 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "bja",
+      "matchScore": 0.719,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q60",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q60 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "Shashi",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q36",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q36 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "42",
+      "matchScore": 0.784,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q111",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q111",
+      "sourceAnswer": "D",
+      "sourceChoice": "37.304",
+      "matchScore": 0.831,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q132",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q30 · QA",
+      "sourceAnswer": "D",
+      "sourceChoice": "7",
+      "matchScore": 0.925,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q138",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q128",
+      "sourceAnswer": "C",
+      "sourceChoice": "180°",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q103",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q3 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "9",
+      "matchScore": 0.583,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q147",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q47 · QA",
+      "sourceAnswer": "B",
+      "sourceChoice": "40%",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q148",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q48 · QA",
+      "sourceAnswer": "D",
+      "sourceChoice": "126 degrees",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q149",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q49 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "20%\n●",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q150",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q50 · QA",
+      "sourceAnswer": "B",
+      "sourceChoice": "1:1\n●",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q123",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q123",
+      "sourceAnswer": "C",
+      "sourceChoice": "rs 520",
+      "matchScore": 0.599,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q177",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q174",
+      "sourceAnswer": "C",
+      "sourceChoice": "Healing",
+      "matchScore": 0.937,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q186",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q187",
+      "sourceAnswer": "D",
+      "sourceChoice": "requirement",
+      "matchScore": 0.645,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q164",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q187",
+      "sourceAnswer": "D",
+      "sourceChoice": "People listened to the voice not only on account of its form, but also for the matter that it delivered",
+      "matchScore": 0.849,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q17",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q17 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "22",
+      "matchScore": 0.767,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q24",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q24 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "32 30 09 25 16 17 18 06",
+      "matchScore": 0.997,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q35",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q35 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Tuesday",
+      "matchScore": 0.783,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q32",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q32 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "South-west",
+      "matchScore": 0.737,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q36",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q36",
+      "sourceAnswer": "D",
+      "sourceChoice": "115",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q22",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q22 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Step III",
+      "matchScore": 1.025,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q52",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q52 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "North-East",
+      "matchScore": 1.009,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q129",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q27 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "12,450",
+      "matchScore": 0.58,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q143",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q43 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "77.78%\n●",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q144",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q44 · QA",
+      "sourceAnswer": "B",
+      "sourceChoice": "15:16",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q199",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q152",
+      "sourceAnswer": "E",
+      "sourceChoice": "To overcome social awkwardness",
+      "matchScore": 1.024,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q198",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q153",
+      "sourceAnswer": "B",
+      "sourceChoice": "To accept defeat",
+      "matchScore": 1.025,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q181",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q31 · VA",
+      "sourceAnswer": "D",
+      "sourceChoice": "I, II and III",
+      "matchScore": 0.617,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q178",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q173",
+      "sourceAnswer": "D",
+      "sourceChoice": "Boisterous",
+      "matchScore": 0.939,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q66",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q66 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "A",
+      "matchScore": 0.611,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q41",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q41 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "S",
+      "matchScore": 0.83,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q42",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q42 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "T",
+      "matchScore": 0.745,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q43",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q43 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "1/2",
+      "matchScore": 0.759,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q8",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q8 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "B3J4",
+      "matchScore": 0.687,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q23",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q23 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "9",
+      "matchScore": 0.809,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q42",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q42 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "60 Years",
+      "matchScore": 0.743,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q45",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q45 · LR",
+      "sourceAnswer": "E",
+      "sourceChoice": "Daughter-in-law",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q139",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q129",
+      "sourceAnswer": "E",
+      "sourceChoice": "120°",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q139",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q140",
+      "sourceAnswer": "C",
+      "sourceChoice": "5/12",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q116",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q116",
+      "sourceAnswer": "E",
+      "sourceChoice": "₹1781.25",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q122",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q132",
+      "sourceAnswer": "A",
+      "sourceChoice": "10 : 7",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q193",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q193",
+      "sourceAnswer": "C",
+      "sourceChoice": "arbitrary",
+      "matchScore": 0.521,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q197",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q154",
+      "sourceAnswer": "E",
+      "sourceChoice": "Oxymoron",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q160",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q160",
+      "sourceAnswer": "C",
+      "sourceChoice": "earth",
+      "matchScore": 0.526,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q75",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q75 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Sister",
+      "matchScore": 0.925,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q58",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q58 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "42",
+      "matchScore": 0.94,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q59",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q59 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "152",
+      "matchScore": 0.855,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q60",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q60 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "203",
+      "matchScore": 0.935,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q61",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q61 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "61",
+      "matchScore": 0.832,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q62",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q62 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "390",
+      "matchScore": 0.763,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q16",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q16 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Gaurav",
+      "matchScore": 0.739,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q50",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q50 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "Father",
+      "matchScore": 0.798,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q19",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q19 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "11",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q65",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q65 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "Stem",
+      "matchScore": 0.516,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q31",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q31 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "10 km",
+      "matchScore": 0.715,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q23",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q23 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "Brother",
+      "matchScore": 0.589,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q118",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q18 · QA",
+      "sourceAnswer": "A",
+      "sourceChoice": "8%",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q143",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q41 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "Reflex Angle",
+      "matchScore": 0.543,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q136",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q136",
+      "sourceAnswer": "D",
+      "sourceChoice": "5 : 7",
+      "matchScore": 0.905,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q125",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q23 · QA",
+      "sourceAnswer": "D",
+      "sourceChoice": "200",
+      "matchScore": 0.768,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q173",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q23 · VA",
+      "sourceAnswer": "B",
+      "sourceChoice": "ENTRY",
+      "matchScore": 0.648,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q56",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q56 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "NIK",
+      "matchScore": 0.71,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q74",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q74 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Friday",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q43",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q43 · LR",
+      "sourceAnswer": "E",
+      "sourceChoice": "2",
+      "matchScore": 0.586,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q41",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q41",
+      "sourceAnswer": "C",
+      "sourceChoice": "21",
+      "matchScore": 0.665,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q1",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q1 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "96542",
+      "matchScore": 0.792,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q64",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q64 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "Idiot",
+      "matchScore": 0.558,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q20",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q20 · LR",
+      "sourceAnswer": "E",
+      "sourceChoice": "6",
+      "matchScore": 0.895,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q129",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q29 · QA",
+      "sourceAnswer": "D",
+      "sourceChoice": "82 km/hr\n\n\n\n\n\n●",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q117",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q15 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "42.2%",
+      "matchScore": 0.699,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q118",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q16 · QA",
+      "sourceAnswer": "A",
+      "sourceChoice": "4,876",
+      "matchScore": 0.817,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q120",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q18 · QA",
+      "sourceAnswer": "B",
+      "sourceChoice": "7,020",
+      "matchScore": 0.726,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q176",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q26 · VA",
+      "sourceAnswer": "B",
+      "sourceChoice": "Both I and III",
+      "matchScore": 0.772,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q65",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q65 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Statement II alone is sufficient to answer the question",
+      "matchScore": 0.993,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q45",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q45",
+      "sourceAnswer": "D",
+      "sourceChoice": "L",
+      "matchScore": 0.765,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q63",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q26",
+      "sourceAnswer": "D",
+      "sourceChoice": "the data in both the statements i and ii is not sufficient to answer the question.",
+      "matchScore": 0.657,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q4",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q8",
+      "sourceAnswer": "E",
+      "sourceChoice": "42 : 51 : 24",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q37",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q37 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "4",
+      "matchScore": 0.678,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q149",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q49 · QA",
+      "sourceAnswer": "B",
+      "sourceChoice": "Rs. 11441",
+      "matchScore": 0.786,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q150",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q50 · QA",
+      "sourceAnswer": "A",
+      "sourceChoice": "1346",
+      "matchScore": 0.661,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q125",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q135",
+      "sourceAnswer": "C",
+      "sourceChoice": "135°",
+      "matchScore": 1.022,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q123",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q21 · QA",
+      "sourceAnswer": "B",
+      "sourceChoice": "20 years",
+      "matchScore": 0.7,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q172",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q22 · VA",
+      "sourceAnswer": "E",
+      "sourceChoice": "Huge",
+      "matchScore": 0.641,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q62",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q62 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "Data in only Statement II & III is sufficient",
+      "matchScore": 0.982,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q71",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q71 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "20",
+      "matchScore": 0.744,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q37",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q37 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "28",
+      "matchScore": 0.764,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q7",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q7 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "105",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q49",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q49 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "D",
+      "matchScore": 0.831,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q65",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q65",
+      "sourceAnswer": "A",
+      "sourceChoice": "52",
+      "matchScore": 0.625,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q52",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q52 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "8.45 am",
+      "matchScore": 0.846,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q25",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q25 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "Grandson",
+      "matchScore": 0.858,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q124",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q134",
+      "sourceAnswer": "E",
+      "sourceChoice": "₹10,588.24",
+      "matchScore": 0.982,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q137",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q134",
+      "sourceAnswer": "B",
+      "sourceChoice": "720",
+      "matchScore": 0.966,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q146",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q146",
+      "sourceAnswer": "A",
+      "sourceChoice": "36%",
+      "matchScore": 0.776,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q181",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q170",
+      "sourceAnswer": "E",
+      "sourceChoice": "Rigid",
+      "matchScore": 0.932,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q187",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q188",
+      "sourceAnswer": "B",
+      "sourceChoice": "articulate",
+      "matchScore": 0.557,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q185",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q186",
+      "sourceAnswer": "B",
+      "sourceChoice": "when the passengers started boarding",
+      "matchScore": 0.824,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q159",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q159",
+      "sourceAnswer": "D",
+      "sourceChoice": "mind and behavior",
+      "matchScore": 0.519,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q9",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q9 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "9692",
+      "matchScore": 0.995,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q60",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q60 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "ITMFKD",
+      "matchScore": 0.651,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q33",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q33 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "MQNRO",
+      "matchScore": 0.879,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q8",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q8 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "4610",
+      "matchScore": 0.562,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q28",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q28 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "E",
+      "matchScore": 0.91,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q58",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q58 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "28",
+      "matchScore": 1.004,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q29",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q29 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "V",
+      "matchScore": 0.615,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q46",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q46 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "45",
+      "matchScore": 0.915,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q19",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q19 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "Star",
+      "matchScore": 0.809,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q57",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q57 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "BC₃D",
+      "matchScore": 0.728,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q28",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q28 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "JAK",
+      "matchScore": 0.681,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q48",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q48 · LR",
+      "sourceAnswer": "E",
+      "sourceChoice": "5",
+      "matchScore": 0.59,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q142",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q40 · QA",
+      "sourceAnswer": "A",
+      "sourceChoice": "370 cm³ to 380 cm³",
+      "matchScore": 0.667,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q112",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q12 · QA",
+      "sourceAnswer": "D",
+      "sourceChoice": "45 Seconds",
+      "matchScore": 0.689,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q108",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q8 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "43,750",
+      "matchScore": 0.735,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q132",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q122",
+      "sourceAnswer": "A",
+      "sourceChoice": "16 : 9",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q192",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q158",
+      "sourceAnswer": "B",
+      "sourceChoice": "to the letter",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q174",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q24 · VA",
+      "sourceAnswer": "C",
+      "sourceChoice": "Rigid",
+      "matchScore": 0.6,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q3",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q3 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "OLC",
+      "matchScore": 0.647,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q63",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q63 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "Statement I alone is sufficient to answer the question",
+      "matchScore": 0.973,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q6",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q6 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "South",
+      "matchScore": 0.809,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q53",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q53 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "North-East",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q118",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q118",
+      "sourceAnswer": "B",
+      "sourceChoice": "26%",
+      "matchScore": 0.686,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q141",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q145",
+      "sourceAnswer": "E",
+      "sourceChoice": "40%",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q142",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q144",
+      "sourceAnswer": "D",
+      "sourceChoice": "13 : 11",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q144",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q142",
+      "sourceAnswer": "B",
+      "sourceChoice": "20",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q176",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q175",
+      "sourceAnswer": "C",
+      "sourceChoice": "passing the buck",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q182",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q32 · VA",
+      "sourceAnswer": "C",
+      "sourceChoice": "Only I and II",
+      "matchScore": 0.601,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q195",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q196",
+      "sourceAnswer": "A",
+      "sourceChoice": "adorned",
+      "matchScore": 0.832,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q171",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q21 · VA",
+      "sourceAnswer": "D",
+      "sourceChoice": "Nurturing",
+      "matchScore": 0.657,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q25",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q25 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "6",
+      "matchScore": 0.8,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q43",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q43 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "D and Y",
+      "matchScore": 0.631,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q44",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q44 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "P",
+      "matchScore": 0.629,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": false
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q44",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q44 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "Father",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q7",
+      "answer": "E",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q3",
+      "sourceAnswer": "E",
+      "sourceChoice": "Acre",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-2-memory-based-q58",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf · Q58 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "14",
+      "matchScore": 0.737,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q27",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q27 · LR",
+      "sourceAnswer": "C",
+      "sourceChoice": "140",
+      "matchScore": 0.828,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q33",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q33",
+      "sourceAnswer": "B",
+      "sourceChoice": "E",
+      "matchScore": 0.986,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q27",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q27 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "C",
+      "matchScore": 0.838,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q133",
+      "answer": "C",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q31 · QA",
+      "sourceAnswer": "C",
+      "sourceChoice": "2/13",
+      "matchScore": 0.588,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q109",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q9 · QA",
+      "sourceAnswer": "B",
+      "sourceChoice": "226",
+      "matchScore": 0.77,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-2-q117",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf · Q17 · QA",
+      "sourceAnswer": "B",
+      "sourceChoice": "16.66%",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q55",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q55 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "North-West",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q21",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q21 · LR",
+      "sourceAnswer": "D",
+      "sourceChoice": "Niece",
+      "matchScore": 0.775,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q17",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q17 · LR",
+      "sourceAnswer": "B",
+      "sourceChoice": "4",
+      "matchScore": 0.841,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q51",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf · Q51 · LR",
+      "sourceAnswer": "A",
+      "sourceChoice": "32 m",
+      "matchScore": 1.025,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q117",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf · Q117",
+      "sourceAnswer": "D",
+      "sourceChoice": "19.7%",
+      "matchScore": 0.987,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-may-9-shift-1-memory-based-q130",
+      "answer": "D",
+      "source": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf · Q28 · QA",
+      "sourceAnswer": "D",
+      "sourceChoice": "76/79 > 97/101 > 48/50 > 89/93",
+      "matchScore": 0.618,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q195",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q156",
+      "sourceAnswer": "A",
+      "sourceChoice": "The wind whispered secrets through the rustling leaves.",
+      "matchScore": 1.035,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q188",
+      "answer": "A",
+      "source": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf · Q189",
+      "sourceAnswer": "A",
+      "sourceChoice": "accused",
+      "matchScore": 0.634,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-6-shift-2-q180",
+      "answer": "B",
+      "source": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf · Q171",
+      "sourceAnswer": "B",
+      "sourceChoice": "Cheerful",
+      "matchScore": 0.93,
+      "matchMethod": "prompt and normalized choice text",
+      "explanationIncluded": true
+    },
+    {
+      "id": "Actual-MH-CET-2016-q96",
+      "answer": "D",
+      "source": "Original uploaded paper; independently solved",
+      "matchMethod": "independent reasoning",
+      "explanationIncluded": true
+    },
+    {
+      "id": "Actual-MH-CET-2018-q112",
+      "answer": "A",
+      "source": "Original uploaded paper; independently solved",
+      "matchMethod": "independent reasoning",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-slot-1-q88",
+      "answer": "A",
+      "source": "Original uploaded paper; independently solved",
+      "matchMethod": "independent reasoning",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-slot-1-q96",
+      "answer": "E",
+      "source": "Original uploaded paper; independently solved",
+      "matchMethod": "independent reasoning",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2025-apr-1-shift-1-includes-memory-based-q200",
+      "answer": "D",
+      "source": "Original uploaded paper; independently solved",
+      "matchMethod": "independent reasoning",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q140",
+      "answer": "B",
+      "source": "Original uploaded paper; independently solved",
+      "matchMethod": "independent reasoning",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q123",
+      "answer": "B",
+      "source": "Original uploaded paper; independently solved",
+      "matchMethod": "independent reasoning",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2026-apr-7-shift-1-memory-based-q114",
+      "answer": "A",
+      "source": "Original uploaded paper; independently solved",
+      "matchMethod": "independent reasoning",
+      "explanationIncluded": true
+    },
+    {
+      "id": "mba-cet-2024-extract-a-includes-memory-based-q35",
+      "answer": "D",
+      "source": "Original uploaded paper; independently solved",
+      "matchMethod": "independent reasoning",
+      "explanationIncluded": true
+    }
+  ]
+}

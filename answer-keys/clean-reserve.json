@@ -1,0 +1,5773 @@
+[
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q145",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 145,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "87f8ffa3f1567adb9c6ecc1c0fb8ab90b5d0c292f099425052e7c426e2732906",
+    "page": 49,
+    "group": "mba-cet-2026-apr-7-shift-1-memory-based-141-145",
+    "prompt": "Pulses output falls by 20% and sugarcane output rises by 20%. Total output stays unchanged.\nThe other three crops share the necessary reduction, with none of them increasing. Which\nstatement holds?",
+    "choiceTexts": {
+      "A": "Pulses have the least output.",
+      "B": "Sugarcane must exceed wheat.",
+      "C": "Sugarcane equals rice.",
+      "D": "Pulses exceed maize.",
+      "E": "Rice falls out of first place."
+    },
+    "contextText": "Use the initial figures for each question.",
+    "table": {
+      "headers": [
+        "Crop",
+        "Angle"
+      ],
+      "rows": [
+        [
+          "Rice",
+          "108°"
+        ],
+        [
+          "Wheat",
+          "90°"
+        ],
+        [
+          "Maize",
+          "54°"
+        ],
+        [
+          "Pulses",
+          "36°"
+        ],
+        [
+          "Sugarcane",
+          "72°"
+        ]
+      ],
+      "caption": "Agricultural output (pie-chart angles)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q148",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 148,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6ec970c33ec38b9ff2c941a392db02f32ecfe05c42c99b78e3442dd84c4d7c2c",
+    "page": 50,
+    "group": "mba-cet-2026-apr-7-shift-1-memory-based-146-150",
+    "prompt": "In which year did the company spend the most in total?",
+    "choiceTexts": {
+      "A": "2021",
+      "B": "2022",
+      "C": "2023",
+      "D": "2024",
+      "E": "2025"
+    },
+    "table": {
+      "headers": [
+        "Year",
+        "Salaries",
+        "Training",
+        "Overhead",
+        "Promotion",
+        "Other"
+      ],
+      "rows": [
+        [
+          "2021",
+          "20",
+          "5",
+          "5",
+          "10",
+          "5"
+        ],
+        [
+          "2022",
+          "30",
+          "10",
+          "5",
+          "15",
+          "15"
+        ],
+        [
+          "2023",
+          "30",
+          "15",
+          "5",
+          "5",
+          "10"
+        ],
+        [
+          "2024",
+          "15",
+          "5",
+          "5",
+          "5",
+          "10"
+        ],
+        [
+          "2025",
+          "30",
+          "10",
+          "10",
+          "10",
+          "5"
+        ]
+      ],
+      "caption": "Annual spending (₹ lakh)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q150",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 150,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c9c40a459d7fd3efa0814a42122cdb93118b4de33e441dbbfa5e855c58d34d22",
+    "page": 51,
+    "group": "mba-cet-2026-apr-7-shift-1-memory-based-146-150",
+    "prompt": "Add the overheads for all years in which training expenditure exceeded promotion expenditure\nby at least ₹10 lakh.",
+    "choiceTexts": {
+      "A": "₹20 lakh",
+      "B": "₹10 lakh",
+      "C": "₹5 lakh",
+      "D": "₹15 lakh",
+      "E": "₹25 lakh"
+    },
+    "table": {
+      "headers": [
+        "Year",
+        "Salaries",
+        "Training",
+        "Overhead",
+        "Promotion",
+        "Other"
+      ],
+      "rows": [
+        [
+          "2021",
+          "20",
+          "5",
+          "5",
+          "10",
+          "5"
+        ],
+        [
+          "2022",
+          "30",
+          "10",
+          "5",
+          "15",
+          "15"
+        ],
+        [
+          "2023",
+          "30",
+          "15",
+          "5",
+          "5",
+          "10"
+        ],
+        [
+          "2024",
+          "15",
+          "5",
+          "5",
+          "5",
+          "10"
+        ],
+        [
+          "2025",
+          "30",
+          "10",
+          "10",
+          "10",
+          "5"
+        ]
+      ],
+      "caption": "Annual spending (₹ lakh)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q116",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 116,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "b015329f8af42ab4d8a9e5dac7a9dfaf6cc43dd81e46c3abd226d9fde715b229",
+    "page": 38,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-116-120",
+    "prompt": "Which product group accounts for close to 12% of the total shown?",
+    "choiceTexts": {
+      "A": "Engineering Goods",
+      "B": "Petroleum Products",
+      "C": "Electronic Goods",
+      "D": "Gems & Jewellery",
+      "E": "Drugs & Pharmaceuticals"
+    },
+    "table": {
+      "headers": [
+        "Commodity",
+        "Exports (million US dollars)"
+      ],
+      "rows": [
+        [
+          "Engineering goods",
+          "67426"
+        ],
+        [
+          "Petroleum products",
+          "39068"
+        ],
+        [
+          "Electronic goods",
+          "19068"
+        ],
+        [
+          "Gems and jewellery",
+          "17160"
+        ],
+        [
+          "Drugs and pharmaceuticals",
+          "17032"
+        ]
+      ],
+      "caption": "Exports from India, April–October 2024–25"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q119",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 119,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "9aee65a21f7e2adb08598dda33fa9ac280e08e74287a09b6a44b9666f138028d",
+    "page": 38,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-116-120",
+    "prompt": "Petroleum exports fall 8% and gems and jewellery exports rise 12%. The other values stay the\nsame. How does the total change, to the nearest million US dollars?",
+    "choiceTexts": {
+      "A": "Decrease of 1,058",
+      "B": "Decrease of 1,066",
+      "C": "Increase of 1,196",
+      "D": "Decrease of 1,248",
+      "E": "Increase of 1,058"
+    },
+    "table": {
+      "headers": [
+        "Commodity",
+        "Exports (million US dollars)"
+      ],
+      "rows": [
+        [
+          "Engineering goods",
+          "67426"
+        ],
+        [
+          "Petroleum products",
+          "39068"
+        ],
+        [
+          "Electronic goods",
+          "19068"
+        ],
+        [
+          "Gems and jewellery",
+          "17160"
+        ],
+        [
+          "Drugs and pharmaceuticals",
+          "17032"
+        ]
+      ],
+      "caption": "Exports from India, April–October 2024–25"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q146",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 146,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "8df01f5c50a9ae357f758a37f38a4a0efbee7dd7878a4f413623c41e2f1c81ce",
+    "page": 44,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-146-150",
+    "prompt": "How much does the family pay each month in rent?",
+    "choiceTexts": {
+      "A": "₹6,000",
+      "B": "₹6,152",
+      "C": "₹6,057",
+      "D": "₹6,048",
+      "E": "₹7,740"
+    },
+    "contextText": "A family divides its monthly income of ₹33,650 as shown.",
+    "table": {
+      "headers": [
+        "Category",
+        "Share"
+      ],
+      "rows": [
+        [
+          "Food",
+          "25%"
+        ],
+        [
+          "Rent",
+          "18%"
+        ],
+        [
+          "Entertainment",
+          "9%"
+        ],
+        [
+          "Education",
+          "23%"
+        ],
+        [
+          "Medical expenses",
+          "13%"
+        ],
+        [
+          "Provident fund",
+          "12%"
+        ]
+      ],
+      "caption": "Monthly income allocation"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q147",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 147,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "71f91196f5be68216c66e7ab4505f9ce901114476836e5d149de59c8406f67f0",
+    "page": 44,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-146-150",
+    "prompt": "If the figures stay the same, how much goes into the provident fund in a year?",
+    "choiceTexts": {
+      "A": "₹48,456",
+      "B": "₹48,540",
+      "C": "₹44,856",
+      "D": "₹45,480",
+      "E": "₹46,480"
+    },
+    "contextText": "A family divides its monthly income of ₹33,650 as shown.",
+    "table": {
+      "headers": [
+        "Category",
+        "Share"
+      ],
+      "rows": [
+        [
+          "Food",
+          "25%"
+        ],
+        [
+          "Rent",
+          "18%"
+        ],
+        [
+          "Entertainment",
+          "9%"
+        ],
+        [
+          "Education",
+          "23%"
+        ],
+        [
+          "Medical expenses",
+          "13%"
+        ],
+        [
+          "Provident fund",
+          "12%"
+        ]
+      ],
+      "caption": "Monthly income allocation"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q148",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 148,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "af2e27c11f9385d26ca9b4598f5c8acc61d9077889c70a1930e7e081af0b6d00",
+    "page": 44,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-146-150",
+    "prompt": "How much is left each month after the provident fund contribution and rent?",
+    "choiceTexts": {
+      "A": "₹23,545",
+      "B": "₹24,435",
+      "C": "₹23,555",
+      "D": "₹25,355",
+      "E": "₹26,355"
+    },
+    "contextText": "A family divides its monthly income of ₹33,650 as shown.",
+    "table": {
+      "headers": [
+        "Category",
+        "Share"
+      ],
+      "rows": [
+        [
+          "Food",
+          "25%"
+        ],
+        [
+          "Rent",
+          "18%"
+        ],
+        [
+          "Entertainment",
+          "9%"
+        ],
+        [
+          "Education",
+          "23%"
+        ],
+        [
+          "Medical expenses",
+          "13%"
+        ],
+        [
+          "Provident fund",
+          "12%"
+        ]
+      ],
+      "caption": "Monthly income allocation"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2024-extract-c-includes-memory-based-q148",
+    "file": "mba-cet-2024-extract-c-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 148,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "597ac2f2ab2f08a1e3a71cad24a4fe7edf2a2fcaf4a6c9ded7fe00dab079a10e",
+    "page": 50,
+    "group": "mba-cet-2024-extract-c-includes-memory-based-148-150",
+    "prompt": "For how many years did output exceed the average for the period?",
+    "choiceTexts": {
+      "A": "2",
+      "B": "3",
+      "C": "1",
+      "D": "4",
+      "E": "5"
+    },
+    "table": {
+      "headers": [
+        "Year",
+        "Production"
+      ],
+      "rows": [
+        [
+          "2005",
+          "25"
+        ],
+        [
+          "2006",
+          "40"
+        ],
+        [
+          "2007",
+          "60"
+        ],
+        [
+          "2008",
+          "45"
+        ],
+        [
+          "2009",
+          "65"
+        ],
+        [
+          "2010",
+          "50"
+        ],
+        [
+          "2011",
+          "75"
+        ],
+        [
+          "2012",
+          "80"
+        ]
+      ],
+      "caption": "Fertiliser production (10,000 tonnes)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q138",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 138,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "65589157831845a60162ca424df93469e076c59d56a8f501fd852b25c9f607ab",
+    "page": 40,
+    "group": "mba-cet-2023-slot-1-memory-based-138-142",
+    "prompt": "For how many companies is the ratio of minimum to maximum output exactly 2 ∶ 3?",
+    "choiceTexts": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "Can’t be determined",
+      "E": "None of these"
+    },
+    "table": {
+      "headers": [
+        "Company",
+        "2000",
+        "2001",
+        "2002"
+      ],
+      "rows": [
+        [
+          "A",
+          "50",
+          "60",
+          "40"
+        ],
+        [
+          "B",
+          "40",
+          "60",
+          "70"
+        ],
+        [
+          "C",
+          "30",
+          "40",
+          "35"
+        ],
+        [
+          "D",
+          "40",
+          "80",
+          "70"
+        ],
+        [
+          "E",
+          "80",
+          "50",
+          "90"
+        ],
+        [
+          "F",
+          "30",
+          "40",
+          "45"
+        ]
+      ],
+      "caption": "Steel output (lakh tonnes)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q139",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 139,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "7d10562b817d36bf6158bfd48fd6088afcce598525b480c738e3a7693e5e4b58",
+    "page": 41,
+    "group": "mba-cet-2023-slot-1-memory-based-138-142",
+    "prompt": "To one decimal place, how much higher was mean production per company in 2002 than in\n2001, in lakh tonnes?",
+    "choiceTexts": {
+      "A": "2",
+      "B": "3.3",
+      "C": "4.5",
+      "D": "5",
+      "E": "None of these"
+    },
+    "table": {
+      "headers": [
+        "Company",
+        "2000",
+        "2001",
+        "2002"
+      ],
+      "rows": [
+        [
+          "A",
+          "50",
+          "60",
+          "40"
+        ],
+        [
+          "B",
+          "40",
+          "60",
+          "70"
+        ],
+        [
+          "C",
+          "30",
+          "40",
+          "35"
+        ],
+        [
+          "D",
+          "40",
+          "80",
+          "70"
+        ],
+        [
+          "E",
+          "80",
+          "50",
+          "90"
+        ],
+        [
+          "F",
+          "30",
+          "40",
+          "45"
+        ]
+      ],
+      "caption": "Steel output (lakh tonnes)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q141",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 141,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "844e3eb2ff8c3074270cc96209624f4dc5010f451b9206d58a28e4a546137bb6",
+    "page": 41,
+    "group": "mba-cet-2023-slot-1-memory-based-138-142",
+    "prompt": "Using the three-year totals, express the average for A, D and E as a percentage of the average\nfor B, C and F. Round to the nearest whole per cent.",
+    "choiceTexts": {
+      "A": "121%",
+      "B": "144%",
+      "C": "134%",
+      "D": "164.3%",
+      "E": "None of these"
+    },
+    "table": {
+      "headers": [
+        "Company",
+        "2000",
+        "2001",
+        "2002"
+      ],
+      "rows": [
+        [
+          "A",
+          "50",
+          "60",
+          "40"
+        ],
+        [
+          "B",
+          "40",
+          "60",
+          "70"
+        ],
+        [
+          "C",
+          "30",
+          "40",
+          "35"
+        ],
+        [
+          "D",
+          "40",
+          "80",
+          "70"
+        ],
+        [
+          "E",
+          "80",
+          "50",
+          "90"
+        ],
+        [
+          "F",
+          "30",
+          "40",
+          "45"
+        ]
+      ],
+      "caption": "Steel output (lakh tonnes)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q143",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 143,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6bc6ee629699b25b3ef4bc41693fde1bac035abab6779110272e4e47e8b29a65",
+    "page": 42,
+    "group": "mba-cet-2023-slot-1-memory-based-143-147",
+    "prompt": "Express 1996 exports as a percentage of the average imports in 1994, 1995 and 1997.",
+    "choiceTexts": {
+      "A": "200%",
+      "B": "100%",
+      "C": "300%",
+      "D": "150%",
+      "E": "None of these"
+    },
+    "table": {
+      "headers": [
+        "Year",
+        "Imports",
+        "Exports"
+      ],
+      "rows": [
+        [
+          "1992",
+          "75",
+          "150"
+        ],
+        [
+          "1993",
+          "150",
+          "200"
+        ],
+        [
+          "1994",
+          "250",
+          "350"
+        ],
+        [
+          "1995",
+          "225",
+          "325"
+        ],
+        [
+          "1996",
+          "350",
+          "450"
+        ],
+        [
+          "1997",
+          "275",
+          "350"
+        ]
+      ],
+      "caption": "Trade values (₹ crore)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q144",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 144,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "819b9bf6723bca30854daf6d6069327cabb0be3daa3bdb9858691b9b3644f783",
+    "page": 42,
+    "group": "mba-cet-2023-slot-1-memory-based-143-147",
+    "prompt": "In 1994, exports were what percentage of imports?",
+    "choiceTexts": {
+      "A": "125%",
+      "B": "160%",
+      "C": "200%",
+      "D": "75%",
+      "E": "None of these"
+    },
+    "table": {
+      "headers": [
+        "Year",
+        "Imports",
+        "Exports"
+      ],
+      "rows": [
+        [
+          "1992",
+          "75",
+          "150"
+        ],
+        [
+          "1993",
+          "150",
+          "200"
+        ],
+        [
+          "1994",
+          "250",
+          "350"
+        ],
+        [
+          "1995",
+          "225",
+          "325"
+        ],
+        [
+          "1996",
+          "350",
+          "450"
+        ],
+        [
+          "1997",
+          "275",
+          "350"
+        ]
+      ],
+      "caption": "Trade values (₹ crore)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q145",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 145,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6f77b986c12c79fc4083940167181bb41104847ee0e08cb7b0ee6b5b42926bef",
+    "page": 42,
+    "group": "mba-cet-2023-slot-1-memory-based-143-147",
+    "prompt": "Which amount is closest to the difference between average annual exports and average\nannual imports?",
+    "choiceTexts": {
+      "A": "₹85 crore",
+      "B": "₹100 crore",
+      "C": "₹75 crore",
+      "D": "₹90 crore",
+      "E": "₹80 crore"
+    },
+    "table": {
+      "headers": [
+        "Year",
+        "Imports",
+        "Exports"
+      ],
+      "rows": [
+        [
+          "1992",
+          "75",
+          "150"
+        ],
+        [
+          "1993",
+          "150",
+          "200"
+        ],
+        [
+          "1994",
+          "250",
+          "350"
+        ],
+        [
+          "1995",
+          "225",
+          "325"
+        ],
+        [
+          "1996",
+          "350",
+          "450"
+        ],
+        [
+          "1997",
+          "275",
+          "350"
+        ]
+      ],
+      "caption": "Trade values (₹ crore)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q147",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 147,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "8a82c5f1888ada5e76d21884a4b16fcee20aaa7110782fa9602b5c8ca726de86",
+    "page": 43,
+    "group": "mba-cet-2023-slot-1-memory-based-143-147",
+    "prompt": "By what percentage did exports rise between 1995 and 1996?",
+    "choiceTexts": {
+      "A": "150%",
+      "B": "100%",
+      "C": "75%",
+      "D": "50%",
+      "E": "None of these"
+    },
+    "table": {
+      "headers": [
+        "Year",
+        "Imports",
+        "Exports"
+      ],
+      "rows": [
+        [
+          "1992",
+          "75",
+          "150"
+        ],
+        [
+          "1993",
+          "150",
+          "200"
+        ],
+        [
+          "1994",
+          "250",
+          "350"
+        ],
+        [
+          "1995",
+          "225",
+          "325"
+        ],
+        [
+          "1996",
+          "350",
+          "450"
+        ],
+        [
+          "1997",
+          "275",
+          "350"
+        ]
+      ],
+      "caption": "Trade values (₹ crore)"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q149",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 149,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "d542e8e0b8109a52b48c4577bb7b3385c9bee64e8453363739a03caf92fd128e",
+    "page": 44,
+    "group": "mba-cet-2023-slot-1-memory-based-148-152",
+    "prompt": "How much greater was domestic consumption than consumption under “Other”?",
+    "choiceTexts": {
+      "A": "35.33 million tonnes of coal",
+      "B": "41.67 million tonnes of coal",
+      "C": "52.75 million tonnes of coal",
+      "D": "Can’t be determined",
+      "E": "None of these"
+    },
+    "contextText": "A country consumed energy equivalent to 600 million tonnes of coal in 1992.",
+    "table": {
+      "headers": [
+        "Use",
+        "Angle"
+      ],
+      "rows": [
+        [
+          "Domestic",
+          "45°"
+        ],
+        [
+          "Transport",
+          "80°"
+        ],
+        [
+          "Industry",
+          "110°"
+        ],
+        [
+          "Electricity",
+          "105°"
+        ],
+        [
+          "Other",
+          "20°"
+        ]
+      ],
+      "caption": "Energy-use pie-chart angles"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q151",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 151,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "bdc6e51a9ca4701a4b80402c01b3fbbe99a6ef48d8a866daeb3efea8a7b5dd7d",
+    "page": 44,
+    "group": "mba-cet-2023-slot-1-memory-based-148-152",
+    "prompt": "Suppose electricity needs 350 million tonnes of coal equivalent and the shares stay fixed. By\nhow much would total primary energy have to increase?",
+    "choiceTexts": {
+      "A": "600 million tonnes of coal",
+      "B": "1200 million tonnes of coal",
+      "C": "1810 million tonnes of coal",
+      "D": "2100 million tonnes of coal",
+      "E": "None of these"
+    },
+    "contextText": "A country consumed energy equivalent to 600 million tonnes of coal in 1992.",
+    "table": {
+      "headers": [
+        "Use",
+        "Angle"
+      ],
+      "rows": [
+        [
+          "Domestic",
+          "45°"
+        ],
+        [
+          "Transport",
+          "80°"
+        ],
+        [
+          "Industry",
+          "110°"
+        ],
+        [
+          "Electricity",
+          "105°"
+        ],
+        [
+          "Other",
+          "20°"
+        ]
+      ],
+      "caption": "Energy-use pie-chart angles"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q91",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 91,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "58d8e4ace6d5c29172bd01d58ff6d299256f4ab51b87ff8de45b8e94feb5e266",
+    "page": 33,
+    "group": "mba-cet-2023-slot-3-partial-memory-based-91-95",
+    "prompt": "How many males live in city D, in lakh?",
+    "choiceTexts": {
+      "A": "1.88",
+      "B": "1.92",
+      "C": "1.96",
+      "D": "2.04",
+      "E": "2.12"
+    },
+    "contextText": "The six cities have a combined population of 24 lakh.",
+    "table": {
+      "headers": [
+        "City",
+        "Population share",
+        "Male : Female",
+        "Adults"
+      ],
+      "rows": [
+        [
+          "A",
+          "21%",
+          "4:3",
+          "60%"
+        ],
+        [
+          "B",
+          "18%",
+          "5:4",
+          "64%"
+        ],
+        [
+          "C",
+          "16%",
+          "5:3",
+          "72%"
+        ],
+        [
+          "D",
+          "20%",
+          "2:3",
+          "70%"
+        ],
+        [
+          "E",
+          "10%",
+          "1:1",
+          "75%"
+        ],
+        [
+          "F",
+          "15%",
+          "3:2",
+          "65%"
+        ]
+      ],
+      "caption": "Population and demographics"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q92",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 92,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "92108a9a90ebdf6bc179a01d5075343ebee4ac90b8c588dc79719acbe9ee1a9a",
+    "page": 33,
+    "group": "mba-cet-2023-slot-3-partial-memory-based-91-95",
+    "prompt": "How many residents of C are below adult age?",
+    "choiceTexts": {
+      "A": "1,07,520",
+      "B": "1,08,410",
+      "C": "1,09,560",
+      "D": "1,10,800",
+      "E": "1,21,400"
+    },
+    "contextText": "The six cities have a combined population of 24 lakh.",
+    "table": {
+      "headers": [
+        "City",
+        "Population share",
+        "Male : Female",
+        "Adults"
+      ],
+      "rows": [
+        [
+          "A",
+          "21%",
+          "4:3",
+          "60%"
+        ],
+        [
+          "B",
+          "18%",
+          "5:4",
+          "64%"
+        ],
+        [
+          "C",
+          "16%",
+          "5:3",
+          "72%"
+        ],
+        [
+          "D",
+          "20%",
+          "2:3",
+          "70%"
+        ],
+        [
+          "E",
+          "10%",
+          "1:1",
+          "75%"
+        ],
+        [
+          "F",
+          "15%",
+          "3:2",
+          "65%"
+        ]
+      ],
+      "caption": "Population and demographics"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q93",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 93,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "1cb2919730e0412132667e8c1667118fda2a8f8692f4ecb1d70abe155f2581e1",
+    "page": 34,
+    "group": "mba-cet-2023-slot-3-partial-memory-based-91-95",
+    "prompt": "How many adult females live in A?",
+    "choiceTexts": {
+      "A": "74,400",
+      "B": "74,500",
+      "C": "75,400",
+      "D": "75,500",
+      "E": "Cannot be determined"
+    },
+    "contextText": "The six cities have a combined population of 24 lakh.",
+    "table": {
+      "headers": [
+        "City",
+        "Population share",
+        "Male : Female",
+        "Adults"
+      ],
+      "rows": [
+        [
+          "A",
+          "21%",
+          "4:3",
+          "60%"
+        ],
+        [
+          "B",
+          "18%",
+          "5:4",
+          "64%"
+        ],
+        [
+          "C",
+          "16%",
+          "5:3",
+          "72%"
+        ],
+        [
+          "D",
+          "20%",
+          "2:3",
+          "70%"
+        ],
+        [
+          "E",
+          "10%",
+          "1:1",
+          "75%"
+        ],
+        [
+          "F",
+          "15%",
+          "3:2",
+          "65%"
+        ]
+      ],
+      "caption": "Population and demographics"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q94",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 94,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "eefb3ca4d26889cb540bb63a94a5c5bb4e59b1c14ed805707104137273daa8d6",
+    "page": 34,
+    "group": "mba-cet-2023-slot-3-partial-memory-based-91-95",
+    "prompt": "Find the difference between the male and female populations of B.",
+    "choiceTexts": {
+      "A": "42,000",
+      "B": "44,000",
+      "C": "45,000",
+      "D": "48,000",
+      "E": "None of these"
+    },
+    "contextText": "The six cities have a combined population of 24 lakh.",
+    "table": {
+      "headers": [
+        "City",
+        "Population share",
+        "Male : Female",
+        "Adults"
+      ],
+      "rows": [
+        [
+          "A",
+          "21%",
+          "4:3",
+          "60%"
+        ],
+        [
+          "B",
+          "18%",
+          "5:4",
+          "64%"
+        ],
+        [
+          "C",
+          "16%",
+          "5:3",
+          "72%"
+        ],
+        [
+          "D",
+          "20%",
+          "2:3",
+          "70%"
+        ],
+        [
+          "E",
+          "10%",
+          "1:1",
+          "75%"
+        ],
+        [
+          "F",
+          "15%",
+          "3:2",
+          "65%"
+        ]
+      ],
+      "caption": "Population and demographics"
+    },
+    "layout": "table"
+  },
+  {
+    "id": "mba-cet-2026-apr-6-shift-1-includes-memory-based-q144",
+    "file": "mba-cet-2026-apr-6-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 144,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "4bae0111076da4be46863818b3704576af961a3968c7a6e4f8d9fc125dac1a89",
+    "page": 51,
+    "group": "mba-cet-2026-apr-6-shift-1-includes-memory-based-141-145",
+    "prompt": "Natasha gets an internship for a period of 3 months. The company where she'II be doing\ninternship pays Rs. 12000 per month. The utilities and rent for these 3 months is approximately\nwhat percentage of the total amount she will earn from the internship?",
+    "choiceTexts": {
+      "A": "7.41%",
+      "B": "5.41%",
+      "C": "17.41%",
+      "D": "15.41%",
+      "E": "12.41%"
+    },
+    "contextText": "Directions: Study the following information carefully and answer the question that follows.\nNatasha wants to pursue her B. Tech from ADC University, India, but to be able to afford it,\nshe has to take an education loan. The loan agreement guaranteed to pay 80% of all her\nexpenses. This way she only had to bear the remaining costs. She had to pay the rent for\nher new apartment was Rs. 550 per month. She then paid her tuition fee for the current\nsemester worth Rs. 25000. On an average she spent Rs. 340 on utilities and groceries per\nmonth. Given that, Natasha's course lasted a total of two years (comprising of 2 semesters\nper year) and the bank gave 80% of the total expenses of two years at the beginning of\nher course",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-6-shift-2-q124",
+    "file": "mba-cet-2026-apr-6-shift-2.pdf",
+    "year": 2026,
+    "q": 124,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "f7b4c542d35afe7116f8ca7490e582f16d424e036b58509ed51e26fa1371bb82",
+    "page": 46,
+    "prompt": "DIRECTION for the question: Solve the following question and mark the best possible option.\nIf a person walked at 14 km/hr. instead of 10 km/hr., he would have walked 20 km more. The\nactual distance traveled by him is?",
+    "choiceTexts": {
+      "A": "50 km",
+      "B": "56 km",
+      "C": "70 km",
+      "D": "80 km",
+      "E": "30 km"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-6-shift-2-q129",
+    "file": "mba-cet-2026-apr-6-shift-2.pdf",
+    "year": 2026,
+    "q": 129,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "1621f15dd5a68a79359cd9416c366e0cdc68252267e29cbce94f9ff1262b7018",
+    "page": 47,
+    "prompt": "DIRECTION for the question: Solve the following question and mark the best possible option.\nThe interest on a certain deposit at 4.5% p.a. is Rs. 202.50 in one year. How much will the\nadditional interest in one year be on the same deposit, at 5% p.a.?",
+    "choiceTexts": {
+      "A": "Rs. 20.25",
+      "B": "Rs. 22.50",
+      "C": "Rs. 25",
+      "D": "Rs. 42.75",
+      "E": "Rs. 42.25"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-6-shift-2-q132",
+    "file": "mba-cet-2026-apr-6-shift-2.pdf",
+    "year": 2026,
+    "q": 132,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6f4df37feaaa147c268427fbf41e4d09b9b2b265615e6f04dbe1e1ef3c4a270b",
+    "page": 48,
+    "prompt": "DIRECTION for the question: Solve the following question and mark the best possible option.\nA rectangular parking space is marked out by painting three of its sides. If the length of the\nunpainted side is 9 feet, and the sum of the lengths of the painted sides is 37 feet, then what is\nthe area of the parking space in square feet?",
+    "choiceTexts": {
+      "A": "46",
+      "B": "81",
+      "C": "126",
+      "D": "252",
+      "E": "37"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-6-shift-2-q134",
+    "file": "mba-cet-2026-apr-6-shift-2.pdf",
+    "year": 2026,
+    "q": 134,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "69ff5bddf2cc90ff5b2c5f972787257ff36f3b4e616b54261933b24847f88df0",
+    "page": 49,
+    "prompt": "DIRECTION for the question: Solve the following question and mark the best possible option.\nA rectangular carpet has an area of 120 sq. meters and a perimeter of 46 meters. The length of\nits diagonal is?",
+    "choiceTexts": {
+      "A": "15 meters",
+      "B": "16 meters",
+      "C": "17 meters",
+      "D": "19 meters",
+      "E": "20 meters"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-6-shift-2-q136",
+    "file": "mba-cet-2026-apr-6-shift-2.pdf",
+    "year": 2026,
+    "q": 136,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "825153774264e76cc14b3ceedf9278c1b0b9da6d0b3450a2f182ee450d13cd44",
+    "page": 49,
+    "prompt": "DIRECTION for the question: Solve the following question and mark the best possible option.\nIn a 200 m race, A beats B by 35 m or 7 seconds. A's time over the course is",
+    "choiceTexts": {
+      "A": "40 sec",
+      "B": "47 sec",
+      "C": "33 sec",
+      "D": "35 sec",
+      "E": "20 sec"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-6-shift-2-q140",
+    "file": "mba-cet-2026-apr-6-shift-2.pdf",
+    "year": 2026,
+    "q": 140,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "831d315626c8edd10802a73acfb86a6118cf9721177d6144015c1045cb62ced5",
+    "page": 50,
+    "prompt": "DIRECTION for the question: Find the next number in the sequence\n7,26, 63, 124, 215, 342, (---)",
+    "choiceTexts": {
+      "A": "481",
+      "B": "400",
+      "C": "511",
+      "D": "391",
+      "E": "421"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q124",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 124,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "fef2ac39c8a276e53d46c0e57627cc558f9b375e82a9eb8d09fc92d00aaddabb",
+    "page": 45,
+    "prompt": "A train 200 m long passes a pole in eight seconds. Which option gives its speed?",
+    "choiceTexts": {
+      "A": "18 km/h",
+      "B": "72 km/h",
+      "C": "90 km/h",
+      "D": "25 m/s",
+      "E": "30 m/s"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q130",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 130,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "7001cb92649751b1fa78f8e2998474b5dfbac4d027f277105dcda74a661ab4ce",
+    "page": 46,
+    "prompt": "How many times in 24 hours are the minute and hour hands of a clock perpendicular?",
+    "choiceTexts": {
+      "A": "40",
+      "B": "42",
+      "C": "44",
+      "D": "46",
+      "E": "48"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q134",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 134,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "f4e17ebb5e7963080f27181d552a61d63c879db96b7a7e4ec1512c6e3eab0dc2",
+    "page": 47,
+    "prompt": "Pyramid volume varies jointly with base area and height. A base of 48 dm² and a height of 150\ncm give 240 dm³. What base area in cm² is needed for 420 dm³ at a height of 180 cm?",
+    "choiceTexts": {
+      "A": "4,200",
+      "B": "7,000",
+      "C": "7,200",
+      "D": "8,400",
+      "E": "5,600"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q138",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 138,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "aecae1d2707ec77451bf632446fcfbf1da47e01404854903fa0111bdc304fe93",
+    "page": 48,
+    "prompt": "Four of these numbers become perfect cubes when you add the same small whole number.\nWhich number stands apart?",
+    "choiceTexts": {
+      "A": "62",
+      "B": "218",
+      "C": "341",
+      "D": "25",
+      "E": "123"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q154",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 154,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "12088a553a3a9ec4529d7bb2697ad82e5e174612268320f5a61e071036c3460d",
+    "page": 53,
+    "group": "mba-cet-2026-apr-7-shift-1-memory-based-151-155",
+    "prompt": "Which description belongs to the writer’s separate discussion of persuasive speech and NOT to\nthe account associated with Foucault?",
+    "choiceTexts": {
+      "A": "Power shapes speech.",
+      "B": "A group sets limits on expression.",
+      "C": "A speaker deliberately uses persuasion to mislead.",
+      "D": "Norms govern the discussion.",
+      "E": "Pressure can restrict what a person says."
+    },
+    "contextText": "Supporters of deliberative democracy want citizens to reconsider their preferences freely in\nthe light of other people’s views. If that freedom is to mean anything, the results of the\ndiscussion must influence what the community actually does. This requires a way for public\nopinion to reach the institutions that make decisions.\nWhat counts as discussion? Arguments alone rarely move an audience. People tell stories,\nappeal to shared values and try to imagine how others feel. A speaker may also use\npersuasive language strategically to mislead. A different concern arises in the account\nassociated with Foucault. Through the power of the norms that mark membership of a\ncommunity, a discourse can determine what a person is allowed to think or say. The\nresulting pressure threatens free expression.\nThere is also a problem of sequence. Behind action, speech and even the decision to start\ndiscussing something is a primordial impulse. Call it Desire. The people taking part must\nalready have some inclination in common before they can begin. If discussion itself is an\naction, it cannot explain every impulse that makes action possible. Accounts of democracy\noften take competition for granted. A shared wish to understand the other person might\nopen up a different possibility, that of cooperation.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q179",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 179,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "3625851f359f4bac700f79094618cd233be82c8279bec21d50cdf25971c01e3d",
+    "page": 62,
+    "prompt": "Which sentence makes it clear that I am comparing how well I understand two people, with no\npossibility that my mother is doing the comparing?",
+    "choiceTexts": {
+      "A": "I understand my sister better than my mother.",
+      "B": "I understand my sister more than my mother.",
+      "C": "I can better understand my sister than my mother.",
+      "D": "I can understand my sister better than I can understand my mother.",
+      "E": "I understands my sister better than my mother."
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q182",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 182,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "20431484b44c092016d6cb31364250df7d61d65cfabc45b311aaebca30eb085c",
+    "page": 63,
+    "prompt": "Choose the sentence that consistently describes both a marriage plan and a later break-up in\nthe simple past.",
+    "choiceTexts": {
+      "A": "She intended to marry him but then goes and breaks off the relationship.",
+      "B": "She intends to marry him but goes and breaks off the relationship.",
+      "C": "She intended to marry him but then went and broke off the relationship.",
+      "D": "She intends to marry him but then went and breaks off the relationship.",
+      "E": "She intended to marry him but then goes and broke off the relationship."
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q184",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 184,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "92d8a79d9237d65e709b5d47b16791e327e61bca4e6c3a0389876826a60c1fb1",
+    "page": 64,
+    "prompt": "Choose the shortest standard sentence that reports the 2009 promotion and gives the job\ntitle directly.",
+    "choiceTexts": {
+      "A": "In 2009, she was promoted to the position of General Manager, Systems.",
+      "B": "She was promoted in 2009 to a General Manager, Systems post.",
+      "C": "She was promoted to a General Manager, Systems position in 2009.",
+      "D": "She was promoted in 2009 to General Manager, Systems.",
+      "E": "She were promoted to a General Manager, Systems post in 2009."
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q200",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 200,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "d72e98a9c4d1da5653d84c392be8cd7b57ddb112a998af990c76df7fa0852235",
+    "page": 67,
+    "prompt": "What does it mean to throw in the towel?",
+    "choiceTexts": {
+      "A": "Give up",
+      "B": "Begin a journey",
+      "C": "Criticise harshly",
+      "D": "Celebrate a win",
+      "E": "Hide your feelings\nPrep4MBA · MBA-CET 2026"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-1-memory-based-q23",
+    "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 23,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "054f635f12efb6d2b5971e2f1ecc6d20e1f76f218c768ce3f51ce4bfd35347b5",
+    "page": 8,
+    "prompt": "A pair of letters gives the number shown alongside it. What letter replaces the question mark?\nE, J → 15 E, L → 17\nJ, N → 24 ?, C → 29",
+    "choiceTexts": {
+      "A": "M",
+      "B": "L",
+      "C": "Z",
+      "D": "R",
+      "E": "Q"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-2-q186",
+    "file": "mba-cet-2026-apr-7-shift-2.pdf",
+    "year": 2026,
+    "q": 186,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "8791ac18b8411362e4015736c04ed147a3e49ee623d0fedbf2f5704978ecedef",
+    "page": 59,
+    "group": "mba-cet-2026-apr-7-shift-2-186-190",
+    "prompt": "Why government subsidies are likely to become less important?",
+    "choiceTexts": {
+      "A": "As China is increasing the investment in this sector.",
+      "B": "As the price of clean energy technology continues to plummet.",
+      "C": "As Fossil fuels is the better alternative.",
+      "D": "As there are opportunities and potential for Wind and Solar plants in the East and West\nNile areas.",
+      "E": "As the price of clean energy technology continues to increase."
+    },
+    "contextText": "DIRECTION for the questions: Read the passage given below and answer the questions\nthat follow.\nRenewable energy is the future, and future is finally here. Global investment in renewable\nenergy shot up last year, far outstripping investment in fossil fuels, according to UN report.\nAs the price of clean energy technology plummets, it has become an increasingly attractive\nprospect for world governments. China was by far the world's largest investor in renewable\nenergy in 2017, accounting for nearly half of the new infrastructure commissioned. This was\nmainly a result of its massive support for solar power, which globally attracted nearly a fifth\nmore investment than in the previous year. Other countries including Australia, Sweden and\nMexico more than doubled the amount of money they pumped into clean energy projects.\n\"Yet again, this was a record year for new renewable power capacity being financed,\"\nFrancoise d'Estasis from UN Environment's energy and climate branch told The\nIndependent. \"We had a record 157 gigawatts commissioned last year, far outstripping the\nfossil fuel generating capacity, which we estimated as 70 gigawatts.\"\nIn just over a decade, concerted investment has increased the proportion of world\nelectricity generated by wind, solar and other renewable sources from around 5 per cent to\n12 per cent. \"The electricity sector remains the brightest spot for renewables with the\nexponential growth of solar photovoltaics and wind in recent years, and building on the\nsignificant contribution of hydropower generation.\" But, electricity accounts for only a fifth\nof global energy consumption, and the role of renewables in the transportation and heating\nsectors remains critical to the energy transition. The global replacement of traditional fuels\nwith renewables led to around 1.8 gigatonnes of carbon dioxide emissions being avoided\nlast year — the equivalent of removing the entire US transport system. According to the\nWind and Solar Atlas plants in the East and West Nile areas that will produce around 31,150\nMW from wind and 52,300 MW from solar. Egypt is also considering financing options to\nconduct feasibility studies for building the world's largest solar power plant for both\nelectricity generation and water desalination.\nThe UK has been performing well in clean energy generation, with recent figures showing\nwind and solar sources had overtaken nuclear as suppliers of electricity. However, despite\nthese positive trends, 2017 saw a big drop of 65 per cent in British renewables investment.\nExperts have criticised the withdrawal of UK support for onshore wind, as previous analysis\nhas demonstrated it already has the capacity to out compete fossil fuels as a power source.\nAs renewable energy prices continue to fall, however, Professor Moslener said government\nsubsidies are likely to become less and less important.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-2-q199",
+    "file": "mba-cet-2026-apr-7-shift-2.pdf",
+    "year": 2026,
+    "q": 199,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "488db5009ebd55edb046ff0dd1d5dc0cb6d54ddd2bfba674f982b4ef12bf8b50",
+    "page": 66,
+    "group": "mba-cet-2026-apr-7-shift-2-196-200",
+    "prompt": "What does the phrase \"haemorrhaging its veteran employees\", as used in paragraph 2, refer to?",
+    "choiceTexts": {
+      "A": "Not providing them with proper healthcare post retirement.",
+      "B": "Pressuring them into coming back to work.",
+      "C": "Severing all ties with them after they retire.",
+      "D": "Laying off their oldest employees.",
+      "E": "Retiring of their most experienced employees."
+    },
+    "contextText": "DIRECTION for the questions: Read the passage given below and answer the questions\nthat follow.\nThe most senior engineer/accountant/practitioner in the department is retiring today. Co-\nworkers wish her well, buy her lunch, sign her humorous greeting card and jot down her\nphone number for the moments in the near future they will need her help. They hope she'II\nanswer when they call because if she doesn't, they'II be sunk. Such anxious departures\nhappen 10,000 times a day, according to the Pew Research Centre.\nA recent study from the University of North Carolina at Chapel Hill reveals that less than 40\npercent of employers have taken action to address the imminent loss of detailed know-how.\nAdding even well-trained millennials to the workforce may not be enough to restore the\nbalance when your company is haemorrhaging its veteran employees.\nWe're not talking the stuff of dust collecting procedure manuals. Dorothy Leonard, a\nprofessor of business administration at Harvard Business School, says there is a big\ndifference between information and knowledge. Information is something you can get from\nGoogle. Knowledge is the critically-important stuff in your head that has never been written\ndown. And companies often fail to retain it.\nIt is critical that long time workers transfer the knowledge they've gained from decades of\nexperience to employees who will be taking on their responsibilities. Leonard calls it \"tacit\nknowledge.\" Unlike a checklist or a binder full of procedure or reports, this knowledge is\nhard to identify and even harder to pass on.\nDuke, the nation's largest regulated utility, has launched multiple initiatives to help transfer\nwhat seasoned workers just know to what younger workers must know. For instance, the\ncompany developed a board game called Megawatt Fever to help young engineers better\nunderstand an energy industry that has not seen a new nuclear facility come on line in\nnearly 20 years but where experience in maintenance is critical.\nMelissa Moran, the nuclear group's manager of strategic workforce planning, asked nuclear\nmanagers to develop and submit knowledge transfer plans for team members nearing\nretirement. Plan tactics include shooting videos to walk/talk newer hires through complex\nprocedures. Of course, this video archive has the added value of being useful in training\nfuture employees.\nBusinesses can start by analysing their workforce to understand the scope of the problem,\nand then implement programs to capture and pass on the tacit knowledge that is critical to\ntheir future success, and that of their younger employees.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-7-shift-2-q45",
+    "file": "mba-cet-2026-apr-7-shift-2.pdf",
+    "year": 2026,
+    "q": 45,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "3c08ccef4a6957acacccd6cf8b44bb084eb9bf2ed245f9df21c495bc6cae5329",
+    "page": 12,
+    "group": "mba-cet-2026-apr-7-shift-2-41-45",
+    "prompt": "What will be the sum of all even numbers in the given arrangement?",
+    "choiceTexts": {
+      "A": "12",
+      "B": "14",
+      "C": "16",
+      "D": "18",
+      "E": "20"
+    },
+    "contextText": "The question is based on the following alphabet and digit series.\nD 5 P K U 8 Z M C I 6 O Q U E 1 T N R 4 G B A 9 F S O 2 H J V 7 Y X 3",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q107",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 107,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "1eb1b71c6d838fee32d46c2c8195eaf62425c84abb79dda587a99d77bb4e106e",
+    "page": 62,
+    "prompt": "What will come in place of question mark (?) in the given expression ?\n(39.3 × 53.4) + (26.7 × 5.9) = ?",
+    "choiceTexts": {
+      "A": "2246.15",
+      "B": "2251.85",
+      "C": "2256.15",
+      "D": "2261.50",
+      "E": "2270.25"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q108",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 108,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "4e672655510f06ca70dee196d593fe516f7da956e079788edea2773183325363",
+    "page": 63,
+    "prompt": "If x = (7 − 4√3), then the value of (x + 1\nx ) is:",
+    "choiceTexts": {
+      "A": "3√3",
+      "B": "8√3",
+      "C": "14",
+      "D": "14 + 8√3",
+      "E": "14 - 8√3"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q114",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 114,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "cb0637f641dc2ab9534ba7698be06766989be996ff94771c212a682cb92d3ad4",
+    "page": 64,
+    "prompt": "The population of a town increases at a rate of 12% per annum.\nIf a population of a town was 7,500 at a end of 2018, what will be its population at a end\nof 2021?",
+    "choiceTexts": {
+      "A": "10,368",
+      "B": "10,537",
+      "C": "10,684",
+      "D": "10,752",
+      "E": "10,920"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q115",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 115,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "b4e990f4fe04202032b08fcc4216eba9cdd54e9f57e87e32468bbacc6edba513",
+    "page": 65,
+    "prompt": "A sells an article to B at a profit of 20%.\nB sells it to C at a profit of 25%.\nC sells it to D at a loss of 10%.\nD sells it back to A at a profit of 12½%.\nIf A finally pays ₹486 to get back the article, what was the original cost price of the article for A?",
+    "choiceTexts": {
+      "A": "₹300",
+      "B": "₹320",
+      "C": "₹360",
+      "D": "₹400",
+      "E": "₹450"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q118",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 118,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "9c8efc850640b90fd507524504e3e51a35593e41dc89ca721311249d6e0d37e2",
+    "page": 66,
+    "prompt": "A, B, and C entered into a partnership.\nA received 3/5 of the total profit.\nB and C shared the remaining profit equally.\nIf C initially received ₹400 less than A, what was the total profit?",
+    "choiceTexts": {
+      "A": "₹800",
+      "B": "₹1,000",
+      "C": "₹1,200",
+      "D": "₹1,600",
+      "E": "₹1,800"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q119",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 119,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "14e00b9c1463f829d0b0261040a043ba2fe995a1671eb4fa894bbd8d4085b33a",
+    "page": 66,
+    "prompt": "A man can complete a work in 20 days. With the help of a boy, the same work is completed in\n12 days. If the total earning for the work is ₹500 and the amount is divided in proportion to the\nwork done by each, what is the share of the boy?",
+    "choiceTexts": {
+      "A": "₹150",
+      "B": "₹180",
+      "C": "₹200",
+      "D": "₹220",
+      "E": "₹240"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q120",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 120,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c08518376ae867f37899a0f42947ec545a1066d45d025a580bb495d6ed20eaeb",
+    "page": 66,
+    "prompt": "The expenditure and savings of an employee are in the ratio 4 : 1. His income increases by 12%,\nbut at the same time his expenditure also increases by 18%.\nWhat is the approximate percentage change in his savings?",
+    "choiceTexts": {
+      "A": "Increase by 8%",
+      "B": "Decrease by 12%",
+      "C": "Increase by 12 %",
+      "D": "Decrease by 8 %",
+      "E": "Decrease by 6%"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q125",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 125,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "2b4a6c557797c244b3de245cf962ba6e3c5d74b1e54a91647310f89ad6cbbe53",
+    "page": 68,
+    "prompt": "The diagonal of a rectangle is 17 cm and its perimeter is 46 cm. What is the area of\nthe rectangle?",
+    "choiceTexts": {
+      "A": "48 cm²",
+      "B": "68 cm²",
+      "C": "108 cm²",
+      "D": "120 cm²",
+      "E": "132 cm²"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q128",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 128,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "db82233e3a9ad4d7e359572702aa9e6a1fcc0c1641c04d973a6cebec50f1adad",
+    "page": 68,
+    "prompt": "Identify the Odd One Out :\n7, 12, 19, 26, 39, 52",
+    "choiceTexts": {
+      "A": "19",
+      "B": "26",
+      "C": "39",
+      "D": "12",
+      "E": "52"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q129",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 129,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "55056f858069700c9bde451661540a72e530d2b0e1bdd1d35f7a6f833de0c382",
+    "page": 69,
+    "prompt": "Identify the one that does not belong to this group.\n120, 720, 5040, 40320, 52480",
+    "choiceTexts": {
+      "A": "120",
+      "B": "5040",
+      "C": "40320",
+      "D": "52480",
+      "E": "720"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q138",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 138,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "d52ce504feeff0f1271279995c9c87b064f68b95ed3805f5b1e939878fe1d499",
+    "page": 71,
+    "prompt": "A boat travels 10 km upstream in 30 minutes and the same distance downstream in 25 minutes.\nWhat is the speed of the river current (in km/h)?",
+    "choiceTexts": {
+      "A": "1 km/h",
+      "B": "2 km/h",
+      "C": "3 km/h",
+      "D": "4 km/h",
+      "E": "5 km/h"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q186",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 186,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6f5484746dd3f89778f869646f056eb0afecb79a61906f63388347bfdd509f16",
+    "page": 91,
+    "prompt": "Complete the sentence by using the correct option\nMilind’s action clearly reflected that he had no ________ about lying to his parents about his\npoor scores.",
+    "choiceTexts": {
+      "A": "excitement",
+      "B": "evanescence",
+      "C": "vindication",
+      "D": "repudiation",
+      "E": "compunction"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q187",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 187,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "3be64845b91958771430ffb5fad03f21e438b8daff7fe1fa6ffe14cedf871d3e",
+    "page": 91,
+    "prompt": "In the question, a part of the sentence is made bold. Below are given alternatives to the bold\npart at (A), (B), (C) and (D) which may improve the sentence. Choose the correct alternative. In\ncase no replacement is needed, mark (E) as your answer.\nEffective breathing brings health to our organs, balances the nervous system, and calms\nthe mind.",
+    "choiceTexts": {
+      "A": "bringing health to our organs",
+      "B": "brings health in our organs",
+      "C": "bringing health into to our organs",
+      "D": "will bring health to our organs",
+      "E": "No correction required"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q188",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 188,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "d2edfea8e8fb78b3068cea02510b9044f6cc9113f17293fad172f9b96cd241d4",
+    "page": 91,
+    "prompt": "In the question, two statements and five connectors are given. Only one of the connectors from\nthose given can be used to combine the two given statements into one sentence without\nchanging the meaning. Choose that connector as your answer.\nI.\nThe team played its heart out in the match.\nII.\nThe result had nothing to show for the efforts put into the match by them.",
+    "choiceTexts": {
+      "A": "Because",
+      "B": "Since",
+      "C": "As",
+      "D": "Nonetheless",
+      "E": "To"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q192",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 192,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "9247ad5db8fff5199d0ad0244a7182f7bf562b8c7ef2364d962201d20db14a6c",
+    "page": 93,
+    "prompt": "In the questions given below, a sentence has been broken down into four fragments labelled (A),\n(B), (C) and (D) and arranged, not necessarily in the correct order. You have to find the correct\norder of arrangement from the options given below. In case, the sentence is correct in its original\nform, please select (E) as your answer.\nWays, in particular by exploiting a “grey zone” where aggression and coercion (A)/ neither China\nnor Russia wants a direct military confrontation with America (B)/ that they would surely lose but\nthey are using their growing hard power in other (C)/ work just below the level that would risk\nmilitary confrontation with the West. (D)",
+    "choiceTexts": {
+      "A": "BCDA",
+      "B": "CBDA",
+      "C": "ACBD",
+      "D": "BCAD",
+      "E": "No rearrangement required"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q196",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 196,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "52e8778a528e34926c04a5248bd7ea271f5b6ba58dae732957c03fa7fd13a54c",
+    "page": 95,
+    "prompt": "Find the correctly spelled word",
+    "choiceTexts": {
+      "A": "maditation",
+      "B": "aberrance",
+      "C": "delibarate",
+      "D": "naseating",
+      "E": "maintenence"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-apr-8-shift-1-includes-memory-based-q200",
+    "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+    "year": 2026,
+    "q": 200,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "629789e4a3af5f3bfdf0dc998a6fef6498b18e0224fb99aa7f1c52ddc56578f9",
+    "page": 96,
+    "prompt": "Choose the correct alternative to replace the bold phrase in the following sentence.\nI cannot force her to climbing.",
+    "choiceTexts": {
+      "A": "In climbing",
+      "B": "For climb",
+      "C": "Over the climb",
+      "D": "With climb",
+      "E": "To climb\nPrep4MBA · MBA-CET 2026"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q102",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 102,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "85c3734942fa829bb21a65a556d3735e8ec947a82a6e06d12cd21e4b364f1f5d",
+    "page": 34,
+    "prompt": "A town starts with 18,000 residents. Its population grows by 15%, 10% and 25% in three\nsuccessive years. What is the final population, rounded to the nearest person?",
+    "choiceTexts": {
+      "A": "27,600",
+      "B": "28,125",
+      "C": "28,463",
+      "D": "29,000",
+      "E": "29,463"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q110",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 110,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "fa5459a4b52835fc9fbb3926c9409fc90b7a1138a7a4232da1f24505269795f5",
+    "page": 35,
+    "prompt": "Find the missing term in 16, 40, 140, 630, ___, 22,522.5.",
+    "choiceTexts": {
+      "A": "3485",
+      "B": "3380",
+      "C": "3930",
+      "D": "3465",
+      "E": "3845"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q154",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 154,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c2b5cddc09e5af8331d42e32e2f1da606e69a1a2337b0190deaff8251347e343",
+    "page": 48,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-151-155",
+    "prompt": "What do the new responsibilities imply for HR professionals?",
+    "choiceTexts": {
+      "A": "They must consider staff needs and show results to management.",
+      "B": "They have ceased to handle pay and compliance.",
+      "C": "Innovation takes precedence over fair promotion.",
+      "D": "Higher salaries are their principal means of retaining staff.",
+      "E": "There is no way to make evaluations more consistent."
+    },
+    "contextText": "Payroll, job advertisements and compliance once took up much of the time of a human\nresources department. Those jobs still need doing. Today the same department may also\nbe asked what skills the business will need in five years and what will persuade the people\nwho have them to stay. The way a firm develops its people can give it an advantage that a\nrival cannot easily reproduce.\nTake the case of an employee considering a move. A pay rise may help, yet money alone\nmay leave the reasons for leaving untouched. Does the job seem worthwhile? Is there a way\nto learn and progress? Can the employee point out a mistake without being punished for\nspeaking up? People who have some control over their work and receive fair treatment and\nrecognition are more likely to volunteer effort beyond the minimum.\nAn annual performance rating can miss much of the work done in a team. A person who\nhelps colleagues solve unfamiliar problems may have few individual successes to list. Some\nemployers now invite regular feedback and agree on goals as work changes. This gives\npeople time to improve. It also raises a practical question of how to keep two managers\nfrom applying quite different standards.\nThe same difficulty arises when judging inclusion. A firm can count employees from\ndifferent backgrounds. Those figures alone tell us little about whose ideas are heard or who\ngets difficult assignments and subsequent promotions. Unless managers look for bias in\nthese decisions, a diverse workforce may have little influence.\nSenior managers control the budget. If they regard a programme simply as a cost, they can\nstrip away much of its value. HR must therefore show what its programmes achieve. Its\ndilemma is how to provide credible measures without pretending that a score captures\neverything about how people experience work.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q164",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 164,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "e93415f288701cabb294422fb04484147051dfd0cd97e9fe45dd2ef3d9f2222c",
+    "page": 54,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-161-165",
+    "prompt": "Which inference is best supported by the author’s discussion of risks?",
+    "choiceTexts": {
+      "A": "Technical sophistication largely determines success.",
+      "B": "Tailoring work to each student could widen inequalities if bias goes unchecked.",
+      "C": "Administrative savings are the main reason to use AI.",
+      "D": "An advanced tutor can reproduce all the social benefits of school.",
+      "E": "Common curricula will soon disappear."
+    },
+    "contextText": "In a class working through the same exercise, one student may be ready for the next topic\nwhile another is making the same error for the third time. A teacher cannot always stop\nto diagnose both cases at once. Software that uses artificial intelligence can examine\na sequence of answers, estimate what the learner understands and choose a suitable\nnext task.\nAn adaptive tutor might recognise that a pupil keeps applying the wrong rule at the same\npoint in a calculation. It can offer a shorter exercise aimed at that step and use the\nresponse to decide whether to move on. Students can follow different routes through a\ncommon topic. Such tools could extend access to individual help that was once difficult to\noffer throughout a large class.\nMarking also takes time. Systems that compare responses with a fixed answer can handle\nroutine tests quickly. Some programs go further and assess how the ideas in an essay fit\ntogether. Time saved on marking could be spent discussing an argument with a pupil,\nredesigning a lesson or guiding a project. Yet a pupil may find it hard to challenge an\nunexplained mark, and a model trained on an unrepresentative set of essays may be less\nreliable for some writers than for others.\nIndividual guidance depends on collecting information about individual pupils. Schools\nneed to decide who can see those records, how long to keep them and what uses to allow.\nOtherwise the record of a student's difficulties could be used for purposes the student\nnever expected.\nThere is also a part of learning that develops through contact with teachers and classmates.\nListening to a different view, handling disagreement and recognising when someone needs\nencouragement take practice with people. Schools should use the extra information and\ntime these systems offer while keeping educators responsible for the judgements that\naffect pupils.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q184",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 184,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c576f75b51e6523fef7685e739d4fb2922ff9dc5744fb9f820086c10e1fa310a",
+    "page": 60,
+    "prompt": "Which endings are reasonable after “As cloud computing has developed, …”?\nI.\nusers have stopped needing any local hardware.\nII.\nfirms can expand without buying all their computing equipment in advance.\nIII.\nteams in different places can edit the same files in real time.",
+    "choiceTexts": {
+      "A": "Only I",
+      "B": "Only II",
+      "C": "Only III",
+      "D": "Only II and III",
+      "E": "All I, II and III"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q189",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 189,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "9342a8b3736f945bcbc52ff8be41bc5a3959c4aa142535b76fbb07d4c44896e6",
+    "page": 62,
+    "prompt": "Which part needs correction? Read the options in order as one sentence.",
+    "choiceTexts": {
+      "A": "One of the chief reasons",
+      "B": "for the failure of the project",
+      "C": "were poor coordination",
+      "D": "between departments.",
+      "E": "No error"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q190",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 190,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "b98cf0206aff5c3f48b0f66132a57ebfd9ff9b55764847206e41a9d76e29925d",
+    "page": 63,
+    "prompt": "Which sentence uses “hardly” correctly to connect two events?",
+    "choiceTexts": {
+      "A": "Hardly had the session begun when several members left.",
+      "B": "Hardly had the session begun than several members left.",
+      "C": "Hardly the session had begun when several members left.",
+      "D": "Hardly had begun the session when several members left.",
+      "E": "Hardly had the session begun and several members left."
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q26",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 26,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "19d15fd1e193e404bd63bd1ffd95c160887ef3eda7175623f7551c33de217c8b",
+    "page": 7,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-26-30",
+    "prompt": "How many different selections are allowed?",
+    "choiceTexts": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7",
+      "E": "12"
+    },
+    "contextText": "Each candidate chooses exactly three subjects from A to F. A and B must be taken together.\nA cannot be combined with E. A student choosing C or D cannot take F.",
+    "layout": "table",
+    "table": {
+      "headers": [
+        "Subject",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "rows": [
+        [
+          "Candidates",
+          "70",
+          "70",
+          "90",
+          "85",
+          "70",
+          "35"
+        ]
+      ],
+      "caption": ""
+    }
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q28",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 28,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "8b332279cf69923c4d4877b674da962e612300d8d372046e3ecc7ea10a1ab8c3",
+    "page": 7,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-26-30",
+    "prompt": "How many chose A, B and C?",
+    "choiceTexts": {
+      "A": "15",
+      "B": "20",
+      "C": "35",
+      "D": "70",
+      "E": "100"
+    },
+    "contextText": "Each candidate chooses exactly three subjects from A to F. A and B must be taken together.\nA cannot be combined with E. A student choosing C or D cannot take F.",
+    "layout": "table",
+    "table": {
+      "headers": [
+        "Subject",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "rows": [
+        [
+          "Candidates",
+          "70",
+          "70",
+          "90",
+          "85",
+          "70",
+          "35"
+        ]
+      ],
+      "caption": ""
+    }
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q29",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 29,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "1bd3d453ca5c08a7a94ef42cf56c212c1ff15942b64a65c3c36bbc8ddf8face0",
+    "page": 7,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-26-30",
+    "prompt": "How many chose both C and D?",
+    "choiceTexts": {
+      "A": "15",
+      "B": "20",
+      "C": "35",
+      "D": "70",
+      "E": "120"
+    },
+    "contextText": "Each candidate chooses exactly three subjects from A to F. A and B must be taken together.\nA cannot be combined with E. A student choosing C or D cannot take F.",
+    "layout": "table",
+    "table": {
+      "headers": [
+        "Subject",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "rows": [
+        [
+          "Candidates",
+          "70",
+          "70",
+          "90",
+          "85",
+          "70",
+          "35"
+        ]
+      ],
+      "caption": ""
+    }
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q30",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 30,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "72496f01a1046f902db9a23d51f117c4745969de78e5a4c8863942c88e337b4d",
+    "page": 7,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-26-30",
+    "prompt": "How many chose B and F together?",
+    "choiceTexts": {
+      "A": "15",
+      "B": "20",
+      "C": "35",
+      "D": "70",
+      "E": "240"
+    },
+    "contextText": "Each candidate chooses exactly three subjects from A to F. A and B must be taken together.\nA cannot be combined with E. A student choosing C or D cannot take F.",
+    "layout": "table",
+    "table": {
+      "headers": [
+        "Subject",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "rows": [
+        [
+          "Candidates",
+          "70",
+          "70",
+          "90",
+          "85",
+          "70",
+          "35"
+        ]
+      ],
+      "caption": ""
+    }
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q45",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 45,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "44e61ad6917ba8ed9fa8bd7d1b6bf454add7e30fb5649fc225a81f7ca1290c20",
+    "page": 11,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-43-45",
+    "prompt": "In which listed triple do both consecutive gaps equal the corresponding alphabet gaps in\nreverse order?",
+    "choiceTexts": {
+      "A": "HMP",
+      "B": "NQZ",
+      "C": "QOE",
+      "D": "YLF",
+      "E": "HDY"
+    },
+    "contextText": "Use this row of letters.\nH D Y S M W N B Q P O C R T B L Z V E G U F",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q49",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 49,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "4fcbbfb2356558b3ea375e52fd480e0cdb4a36f5a3abfce11722705b1dec15a4",
+    "page": 12,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-48-50",
+    "prompt": "How many even digits have an odd digit immediately before them and an even digit\nimmediately after?",
+    "choiceTexts": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "more than 4"
+    },
+    "contextText": "Use the number sequence below.\n5 1 4 7 3 9 8 5 7 2 6 3 1 5 8 6 3 8 5 2 2 4 3 4 9 6",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q50",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 50,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "66dccebe32f35474bd0835e25d31021a82fc34627a21e1a6df4cf75601104daf",
+    "page": 12,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-48-50",
+    "prompt": "How many odd digits have even digits on both sides?",
+    "choiceTexts": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "more than 4"
+    },
+    "contextText": "Use the number sequence below.\n5 1 4 7 3 9 8 5 7 2 6 3 1 5 8 6 3 8 5 2 2 4 3 4 9 6",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q54",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 54,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "1aef1e26b15cc90abc6570af3ae20f521969f078ccdd3689d06ea0881a51109a",
+    "page": 13,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-53-56",
+    "prompt": "Find the code for dc × f − (bf − d) × d.",
+    "choiceTexts": {
+      "A": "abb",
+      "B": "abe",
+      "C": "bce",
+      "D": "bcf",
+      "E": "aaa"
+    },
+    "contextText": "Use a, b, c, d, e, f, g, h, i, j for the digits 0 through 9 respectively. For example, 10 is ba.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-1-memory-based-q55",
+    "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+    "year": 2026,
+    "q": 55,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "7a908e5b3cbe0f60c3a76ab0b835391b233e472cb5b5fee65a63356aaa415481",
+    "page": 13,
+    "group": "mba-cet-2026-may-9-shift-1-memory-based-53-56",
+    "prompt": "Find the code for baf ÷ bf × d.",
+    "choiceTexts": {
+      "A": "df",
+      "B": "cb",
+      "C": "be",
+      "D": "d",
+      "E": "a"
+    },
+    "contextText": "Use a, b, c, d, e, f, g, h, i, j for the digits 0 through 9 respectively. For example, 10 is ba.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q129",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 129,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "33c8967d72af4e833cd3d90cb852bcc1d632272a5176dedd61e13adfd1eb6d6a",
+    "page": 39,
+    "prompt": "A loan of ₹50,440 taken today earns interest at 5% compounded annually. Which equal\npayment at the end of each of the next three years will clear the loan?",
+    "choiceTexts": {
+      "A": "₹16,522",
+      "B": "₹15,800",
+      "C": "₹17,754",
+      "D": "₹18,522",
+      "E": "₹13,598"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q131",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 131,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "fb4e0215bb7b37fedadace4209bac2330ba4ab4ad2dc5a18882cb3cddc0539c4",
+    "page": 39,
+    "prompt": "Three outlets drain a tank. A fills four buckets in 24 minutes, B fills eight in an hour and C fills\ntwo in 20 minutes. With all open, a full tank empties in two hours. Each bucket holds 5 litres.\nFind the tank capacity in litres.",
+    "choiceTexts": {
+      "A": "180",
+      "B": "260",
+      "C": "320",
+      "D": "360",
+      "E": "240"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q132",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 132,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "90867dab098cdc09c6ba8d984254b8b839dc92131ccaf855368329b0619669f4",
+    "page": 40,
+    "prompt": "Three inlet taps have diameters 1, 4/3 and 2 cm. Each flow rate varies directly as the square of\nthe diameter. The largest tap fills the tank in 61 minutes. How long will all three take together?",
+    "choiceTexts": {
+      "A": "36 minutes",
+      "B": "24 minutes",
+      "C": "15 minutes",
+      "D": "28 minutes",
+      "E": "45 minutes"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q158",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 158,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6c6bf793b7838a7a9e0ca100ad9765055051b01b4fa53f93cbbb342d659233e8",
+    "page": 48,
+    "group": "mba-cet-2026-may-9-shift-2-memory-based-156-160",
+    "prompt": "Which statement agrees with the description of the studies?",
+    "choiceTexts": {
+      "A": "The studies described used particular kinds of plants.",
+      "B": "NASA alone studied the topic.",
+      "C": "No sources of indoor fumes were identified.",
+      "D": "The research had applications only in space.",
+      "E": "The experiments made machines easier to operate."
+    },
+    "contextText": "When the view outside is all bare branches and grey lawns, even a pot of green leaves can\nchange the appearance of a room. A writer on indoor gardening suggests a further reason\nfor bringing certain plants indoors. Could they also take some unwanted chemicals out of\nthe air?\nThe writer begins with winter habits. Windows stay closed and vapours from household\ncleaners, furnishings and recently dry-cleaned clothes may linger. Someone might take the\nresulting discomfort for an ordinary seasonal allergy. In discussing possible reactions to\nseveral substances the writer uses the term multiple chemical sensitivity.\nThe experiments described concern selected ferns and palms. The account describes how\nleaves exchange moisture and gases with the air and discusses measurements made under\ncontrolled conditions. One example comes from NASA research into enclosed\nenvironments for long space journeys. The researchers observed a fall in the amount of\nformaldehyde in the air around palms in an experimental setting. The question of how far\nthose findings carry over to a normal house is a separate one.\nBoth ferns and palms belong to groups that have existed for a very long time. Individual\nspecimens can live for many years, and even some of their leaves last much longer than a\nseason. The writer wonders whether traits acquired far back in their history helped these\nplants develop the capacity to remove impurities from the surrounding air.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q171",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 171,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "cc64a777bbec39b25d9175a7aa39aa882e524611013d9506276fd503aa064f44",
+    "page": 53,
+    "prompt": "Choose the best completion for a complaint about a repeated habit. I wish he ___ so rude to\npeople when we go out.",
+    "choiceTexts": {
+      "A": "won't be",
+      "B": "wouldn't be",
+      "C": "hadn't been",
+      "D": "shall be",
+      "E": "will be"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q174",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 174,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "55e9490272525de5fbb12eeaa1530fdf6ee775884a0af2b5c5ad9ae3ee4b9d81",
+    "page": 54,
+    "prompt": "Choose the word that expresses an occasional possibility. Winters here ___ be bitterly cold, so\npack warm clothes.",
+    "choiceTexts": {
+      "A": "can",
+      "B": "won't",
+      "C": "shall",
+      "D": "was",
+      "E": "is"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q184",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 184,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "2662effcd43ee7aff822c404e79e498304a3f94f66f71f1ad8b92401ab76d4b2",
+    "page": 56,
+    "prompt": "Which word describes someone who assumes a false identity?",
+    "choiceTexts": {
+      "A": "Hypocrite",
+      "B": "Rogue",
+      "C": "Liar",
+      "D": "Imposter",
+      "E": "Linguist"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q190",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 190,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "17dcd33421c9f91b508e3a1011be082c06e961677c78ba4adbac82175b3c4866",
+    "page": 58,
+    "group": "mba-cet-2026-may-9-shift-2-memory-based-190-194",
+    "prompt": "First sentence. The chairperson takes his place.\nP. A committee, after all, is more than a collection of individuals.\nQ. Much of the responsibility rests on him.\nR. While he does this, we begin to sense the character of the committee.\nS. He opens the meeting and quickly deals with the formalities.\nLast sentence. In time it develops a life of its own.",
+    "choiceTexts": {
+      "A": "QSRP",
+      "B": "QSPR",
+      "C": "QRPS",
+      "D": "PQSR",
+      "E": "RQSP"
+    },
+    "contextText": "Put P, Q, R and S in the order that best connects the first and last sentences.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q191",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 191,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6acd2ecee8db2eb772b651c30b912ccf5ee76e738aaa3ff56f240790bf59cf90",
+    "page": 58,
+    "group": "mba-cet-2026-may-9-shift-2-memory-based-190-194",
+    "prompt": "First sentence. Smoke began to drift up from below deck.\nP. The passengers were told to prepare to leave the ship.\nQ. A rising wind then fanned the fire.\nR. Everyone now knew there was a fire aboard.\nS. Flames appeared in several places.\nLast sentence. Most passengers took the news bravely.",
+    "choiceTexts": {
+      "A": "QPSR",
+      "B": "PSRQ",
+      "C": "SRQP",
+      "D": "QRSP",
+      "E": "SPQR"
+    },
+    "contextText": "Put P, Q, R and S in the order that best connects the first and last sentences.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q193",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 193,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "a09163d065f2fe8b4f0f615179508cabfd40f3f4ce645bb4065fd35a2960e325",
+    "page": 59,
+    "group": "mba-cet-2026-may-9-shift-2-memory-based-190-194",
+    "prompt": "First sentence. The heart is the pump that keeps us alive.\nP. They have even transplanted hearts.\nQ. Today surgeons can temporarily stop a patient’s heart during an operation.\nR. Earlier it was impossible to operate while the heart was still.\nS. If it stops without support, life is in danger within minutes.\nLast sentence. A heart-lung machine made these advances possible.",
+    "choiceTexts": {
+      "A": "SPRQ",
+      "B": "SRQP",
+      "C": "SQRP",
+      "D": "PRQS",
+      "E": "RPQS"
+    },
+    "contextText": "Put P, Q, R and S in the order that best connects the first and last sentences.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q194",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 194,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "d73065d1a15995956daf40ca6f8307582d2f4d599416298b8b99f13de3a67db3",
+    "page": 59,
+    "group": "mba-cet-2026-may-9-shift-2-memory-based-190-194",
+    "prompt": "First sentence. The United States has often been called a melting pot.\nP. Differences in customs, appearance and gestures remained.\nQ. That familiar description, however, captures only part of the story.\nR. The population never became completely uniform.\nS. Certainly, many immigrants left old habits behind and became part of American society.\nLast sentence. Today many such differences are celebrated.",
+    "choiceTexts": {
+      "A": "QRSP",
+      "B": "SQRP",
+      "C": "PQRS",
+      "D": "PQSR",
+      "E": "SQPR"
+    },
+    "contextText": "Put P, Q, R and S in the order that best connects the first and last sentences.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2026-may-9-shift-2-memory-based-q200",
+    "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+    "year": 2026,
+    "q": 200,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "ee168c1f33b7e4266cfae56d3bfcec6e7bdcd71c62060d8a7fe31ade35d52a85",
+    "page": 61,
+    "prompt": "Treat the committee as a single body making one decision. Which part needs correction under\nthat convention?",
+    "choiceTexts": {
+      "A": "The committee",
+      "B": "have decided",
+      "C": "to postpone",
+      "D": "the annual meeting because of unavoidable circumstances.",
+      "E": "No error\nPrep4MBA · MBA-CET 2026"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q106",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 106,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "0f0359f48ff992942f1e51fa155dd1baf2ec213b2754e1e8c568e32d396e4af0",
+    "page": 47,
+    "prompt": "The average mark of a class of n students is 64. If eight new students with an average mark of\n73 join the class, the new average of the entire class will be a whole number. Find the number of\nstudents in the class (given that n lies between 25 and 60).",
+    "choiceTexts": {
+      "A": "18",
+      "B": "36",
+      "C": "72",
+      "D": "27",
+      "E": "45"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q117",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 117,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "39b08714183bc8cc61caf4d2c6caf00a3518c67790080692bb5c9282b1ffa7c5",
+    "page": 51,
+    "prompt": "Two steel chairs sold for ₹500 each. One made a 20% profit and the other a 12% loss. What\nwas the combined gain or loss, to the nearest tenth of a per cent?",
+    "choiceTexts": {
+      "A": "1.5% gain",
+      "B": "1.5% loss",
+      "C": "2% gain",
+      "D": "2% loss",
+      "E": "1% loss"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q135",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 135,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "3696c7d72e1581477eff2140208e91879cb6b1122b0af654b9a31afdadd62129",
+    "page": 56,
+    "prompt": "Sameer and Anand are aged in the ratio 5 : 4. Three years from now their ages will be in the\nratio 11 : 9. How old is Anand now, in years?",
+    "choiceTexts": {
+      "A": "24",
+      "B": "27",
+      "C": "26",
+      "D": "29",
+      "E": "30"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q138",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 138,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "31104f8dd42e8a7459e2c8c94e885fc5b3a6b7f71134ea548524dd60e745f637",
+    "page": 56,
+    "prompt": "How many distinct arrangements can you make using all the letters in LEADER?",
+    "choiceTexts": {
+      "A": "360",
+      "B": "240",
+      "C": "180",
+      "D": "210",
+      "E": "270"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q145",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 145,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "9037da1cc870537aded72bf59fa0fc181bf75d02bce98de2bb22d04261ab3d9d",
+    "page": 58,
+    "prompt": "A 36-mile boat trip takes 90 minutes less downstream than upstream. The speed in still water is\n10 mph. Find the speed of the current.",
+    "choiceTexts": {
+      "A": "2 mph",
+      "B": "2.5 mph",
+      "C": "3 mph",
+      "D": "4 mph",
+      "E": "3.2 mph"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q152",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 152,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6a30a364b9da04359316e0eaf937617bc0dc40539a238cf30499e67b51a13e49",
+    "page": 61,
+    "prompt": "Arrange these sentences into a coherent paragraph.\nA.\nSticking to a business strategy takes discipline.\nB.\nOne way to do this is to fit the company’s activities together so they deliver\nsomething distinctive.\nC.\nThat discipline means knowing what to turn down, even when growth looks tempting.\nD.\nA strategy must also do more than copy what the best firms already do.\nE.\nThe same commitment matters in a crisis, when abandoning a clear position can be\nespecially tempting.\nF.\nA rival would then have to copy the whole network of activities to achieve the same result.",
+    "choiceTexts": {
+      "A": "ACEDBF",
+      "B": "ACBDEF",
+      "C": "DCBEFA",
+      "D": "ABCEDF",
+      "E": "DABCEF"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q161",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 161,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "994d46aeddf4c26c0d02f121362c01e5d3f5597be498597a837c5ca310a77cd9",
+    "page": 64,
+    "prompt": "Choose the closest meaning of taciturnity.",
+    "choiceTexts": {
+      "A": "Reticence",
+      "B": "Strength",
+      "C": "Value",
+      "D": "Courage",
+      "E": "Beauty"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q168",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 168,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "4e4e6613f640d3707c6ceeda40c9a53b5bdca100a5254a195534cf02d0d90323",
+    "page": 66,
+    "prompt": "Choose the closest opposite of remonstrate.",
+    "choiceTexts": {
+      "A": "Dictate",
+      "B": "Neglect",
+      "C": "Endorse",
+      "D": "Strengthen",
+      "E": "Abandon"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q170",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 170,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "ac6ccd017af8b98921fb431b56b016d871e7b345f8b1fbc9d038fb283106d3b4",
+    "page": 67,
+    "prompt": "What do you call someone who believes that events are fixed in advance by fate?",
+    "choiceTexts": {
+      "A": "Extremist",
+      "B": "Fatalist",
+      "C": "Tyrant",
+      "D": "Puritan",
+      "E": "Egalitarian"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q172",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 172,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "54564401825034e3e0d4fe500304ef5bf6f69e788c5e45a706e7a70de51fd658",
+    "page": 67,
+    "prompt": "Which part of the sentence has a grammatical error? Ignore punctuation.\nHe deserted the path of honor / in order to / satisfy his ambition / and then went down his doom\nvery quickly.",
+    "choiceTexts": {
+      "A": "He deserted the path of honor",
+      "B": "in order to",
+      "C": "satisfy his ambition",
+      "D": "and then went down his doom very quickly.",
+      "E": "No error"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q178",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 178,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "e63f8fb7855937fff682f73030c20b5324c4de861286e3339ccbcefcb227a27a",
+    "page": 70,
+    "prompt": "What does the expression “have an axe to grind” mean?",
+    "choiceTexts": {
+      "A": "To fail to arouse interest",
+      "B": "To have no result",
+      "C": "To work for both sides",
+      "D": "To have a private motive",
+      "E": "To be unbiased"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2025-apr-2-shift-2-includes-memory-based-q187",
+    "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+    "year": 2025,
+    "q": 187,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "809b8ed74838f75d3edf3e581f56a61b3aa99933e0a51cfa865b45d6ef3a6379",
+    "page": 75,
+    "prompt": "Report this request in indirect speech.\nHe said to his father, “Please increase my pocket-money.”",
+    "choiceTexts": {
+      "A": "He told his father, “Please increase the pocket-money.”",
+      "B": "He pleaded his father to please increase my pocket money.",
+      "C": "He requested his father to increase his pocket-money.",
+      "D": "He asked his father to increase my pocket-money.",
+      "E": "He asked his father if he could increase his pocket-money."
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q103",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 103,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "adbd0d249a8791905084db770555dfcaf8c48f4505540891025d7802fd1acadd",
+    "page": 43,
+    "prompt": "Suresh borrows ₹36,000 at 6% simple interest per year. How much interest does he owe after\nfour years?",
+    "choiceTexts": {
+      "A": "₹12,760",
+      "B": "₹12,960",
+      "C": "₹12,560",
+      "D": "₹12,260",
+      "E": "None of these"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q104",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 104,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "f0fc387c0ba6fc095eabdb8171a202befd54b593cc308dabeb8619d2a8d10c60",
+    "page": 43,
+    "prompt": "A train travelling at 60 km/h takes 9 seconds to pass a pole. How long is the train?",
+    "choiceTexts": {
+      "A": "324 m",
+      "B": "180 m",
+      "C": "120 m",
+      "D": "150 m",
+      "E": "280 m"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q117",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 117,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "bf3b30684ef0e142c42e663e14710753dac4961a0ea65d3ce4beab8234184774",
+    "page": 46,
+    "prompt": "Pencils cost ₹100 for 50 and sell for ₹90 for 45. What happens to the shopkeeper’s investment\nper pencil?",
+    "choiceTexts": {
+      "A": "15% gain",
+      "B": "25% loss",
+      "C": "20% gain",
+      "D": "10% loss",
+      "E": "No gain or loss"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q137",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 137,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "fe8f089162a5c01026366ea0160b4cc988adae7ad59973e83183ec59dfa120c8",
+    "page": 50,
+    "prompt": "A milk and water mixture of 60 litres contains 10% water. How much water must be added for\nthe water share to reach 20%?",
+    "choiceTexts": {
+      "A": "7 litres",
+      "B": "8.5 litres",
+      "C": "8 litres",
+      "D": "7.5 litres",
+      "E": "9 litres"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q142",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 142,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "4de5c5d88b20d558afe4bf45e2fca1830cf39362e887111bd32f74efd1c35daf",
+    "page": 51,
+    "prompt": "The mean exam score was reported as 50. A check revealed that 100 candidates had each been\ncredited with 90 instead of 60. Correcting this reduced the mean to 45. How many candidates\ntook the exam?",
+    "choiceTexts": {
+      "A": "100",
+      "B": "200",
+      "C": "500",
+      "D": "300",
+      "E": "600"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q143",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 143,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "a90ab2bef13378ab368ae2ea797905a2263535e6e7e684de2fc6a4d3ddcd8589",
+    "page": 51,
+    "prompt": "The cost of an item is 96% of its selling price. What is the profit percentage on cost, to one\ndecimal place?",
+    "choiceTexts": {
+      "A": "3.8%",
+      "B": "4.2%",
+      "C": "4%",
+      "D": "4.5%",
+      "E": "5%"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q146",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 146,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c0b2086ff9ae44b75585e9cd081fe7079b50b95315b476a5831547312b497ddb",
+    "page": 52,
+    "prompt": "What information is sufficient to find the length of a train passing a 180 m train going the\nother way?\nI.\nThe relative speed is 150 km/h.\nII.\nThe two trains pass each other in 9 seconds.",
+    "choiceTexts": {
+      "A": "Either statement alone",
+      "B": "II alone",
+      "C": "I alone",
+      "D": "Even both together are insufficient",
+      "E": "Both together, but neither alone"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q147",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 147,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "58f6f0cf998bcdb421660da63a3872a9168b91d3f242993bf5a103a148cfd3b1",
+    "page": 53,
+    "prompt": "Which statements give enough information to find the speed of a 210 m train?\nI.\nIt crosses an express of length 300 m travelling in the opposite direction in 10 seconds.\nII.\nOn another run at the same speed it overtakes that express in 30 seconds, when the\nexpress travels at 60 km/h.",
+    "choiceTexts": {
+      "A": "Either statement alone",
+      "B": "II alone",
+      "C": "I alone",
+      "D": "Even both together are insufficient",
+      "E": "Both together, but neither alone"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q155",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 155,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "a4c4c923dda8581f255ba09bb08c60df80124d2d6aa6ab2b8393a0b067d4d8da",
+    "page": 56,
+    "prompt": "Which term describes the whole group that the other four belong to?",
+    "choiceTexts": {
+      "A": "Morning glory",
+      "B": "Rose",
+      "C": "Lily",
+      "D": "Flowers",
+      "E": "Marigold"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q162",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 162,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "24107e943eccf2c8985aec0cad90fd9c9ce74d4a21976c14b5b5892d1199d5ee",
+    "page": 58,
+    "prompt": "Two doctors keep talking shop at a family dinner. What are they doing?",
+    "choiceTexts": {
+      "A": "Ridiculing others",
+      "B": "Discussing purchases",
+      "C": "Discussing their profession",
+      "D": "Making light of a problem",
+      "E": "Telling jokes"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q167",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 167,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "3743974433c5ea14216e5164b5ebed834b0962db83bfd7c6eb6dde9e1ef70da1",
+    "page": 59,
+    "prompt": "Which object differs from the others in its astronomical classification?",
+    "choiceTexts": {
+      "A": "Earth",
+      "B": "Venus",
+      "C": "Mercury",
+      "D": "Sun",
+      "E": "Jupiter"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q171",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 171,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "4bdf6f1bdd4e02e581b068d76fccabd4c069fb15ccaed4f0d5289a9bedd82170",
+    "page": 60,
+    "prompt": "Which part needs an article to express that power rests with a small group?\n1.\nA problem with\n2.\nrepresentative democracy is that\n3.\ngoverning has sometimes\n4.\nbecome the privilege of few.",
+    "choiceTexts": {
+      "A": "Part 3",
+      "B": "Part 2",
+      "C": "Part 1",
+      "D": "Part 4",
+      "E": "No error"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q174",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 174,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "41f8ff213cd8e8d7bfbe95f244eb6f4c268a994e8c158b99444d671a0127826c",
+    "page": 61,
+    "prompt": "Complete the analogy. A person may thrust with a spear. What other action and instrument form\na similar pair?",
+    "choiceTexts": {
+      "A": "Bow and arrow",
+      "B": "Scabbard and sword",
+      "C": "Mangle and iron",
+      "D": "Fence and épée",
+      "E": "Hot and cold"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q51",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 51,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "f44d6f43b3d24e86ccfabd2220d26cf843b45e6d6a84b23e2726cdae87368aed",
+    "page": 19,
+    "group": "mba-cet-2024-extract-a-includes-memory-based-50-53",
+    "prompt": "How many different triples of round scores give a total of 40?",
+    "choiceTexts": {
+      "A": "2",
+      "B": "1",
+      "C": "0",
+      "D": "3",
+      "E": "4"
+    },
+    "contextText": "A quiz has two questions per round. In rounds 1 and 2 a right answer earns 20 points and a\nwrong one loses 10. Getting both right adds 10 in either round. Only in round 2, getting\nboth wrong costs another 10. In round 3 a right answer earns 40 and a wrong one loses\n20. All questions are attempted. For probability questions, assume the counts of right\nanswers (0, 1 or 2) are equally likely and independent from round to round.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q52",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 52,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c818550f245d96bd1770a9ee6d023e62882b4b6e3bd55e72ed38579c87664e34",
+    "page": 19,
+    "group": "mba-cet-2024-extract-a-includes-memory-based-50-53",
+    "prompt": "What is the lowest possible total if exactly two answers are wrong?",
+    "choiceTexts": {
+      "A": "60",
+      "B": "50",
+      "C": "40",
+      "D": "70",
+      "E": "80"
+    },
+    "contextText": "A quiz has two questions per round. In rounds 1 and 2 a right answer earns 20 points and a\nwrong one loses 10. Getting both right adds 10 in either round. Only in round 2, getting\nboth wrong costs another 10. In round 3 a right answer earns 40 and a wrong one loses\n20. All questions are attempted. For probability questions, assume the counts of right\nanswers (0, 1 or 2) are equally likely and independent from round to round.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q56",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 56,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "8b4b19e91d0dd898b3c2ed42f75c23c89286f87f7d50070aff0442721c3d1032",
+    "page": 20,
+    "group": "mba-cet-2024-extract-a-includes-memory-based-54-57",
+    "prompt": "Which studio finishes in the fewest days?",
+    "choiceTexts": {
+      "A": "Studio No. 417",
+      "B": "Studio No. 416",
+      "C": "Studio No. 415",
+      "D": "Studio No. 418",
+      "E": "Studio No. 419"
+    },
+    "contextText": "Studios 415 to 419 each make a different film with one actor and one actress. The actors\nare Amit, Shahrukh, Anil, Sunil and Akshay. The actresses are Madhuri, Kareena, Aishwarya,\nShilpa and Juhi.\n• Akshay works in 417. Madhuri is in 416. Aishwarya’s studio is immediately between Amit’s\nand Akshay’s.\n• Shahrukh does not work with Aishwarya. His film takes three quarters as long as Sunil’s.\n• Anil’s film takes the longest. Amit’s takes longer than Aishwarya’s.\n• Studio 418 finishes in 16 fewer days than 415. Madhuri’s film takes 8 fewer days\nthan Aishwarya’s.\n• Shilpa’s film takes 8 days more than Amit’s and 2 days more than Juhi’s.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q58",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 58,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c08d7221799e02154ed3a22748938341d51c9668355a76ef076ca158bc0236e0",
+    "page": 21,
+    "group": "mba-cet-2024-extract-a-includes-memory-based-58-60",
+    "prompt": "How is C related to B?",
+    "choiceTexts": {
+      "A": "Nephew",
+      "B": "Brother-in-law",
+      "C": "Brother",
+      "D": "Son-in-law",
+      "E": "Son"
+    },
+    "contextText": "A is B’s husband. His brother C has an only son, D. E is D’s sister. B is the daughter-in-law\nof F, a widow. Assume siblings share both parents.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-a-includes-memory-based-q64",
+    "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 64,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "879722d987466a13f713d9906002fcbb825f26573b3cfe82e42bb8b07c3b42b3",
+    "page": 23,
+    "group": "mba-cet-2024-extract-a-includes-memory-based-64-66",
+    "prompt": "Which pair differs from the others in the distance between the two seats?",
+    "choiceTexts": {
+      "A": "Bindu and Durga",
+      "B": "Harini and Farha",
+      "C": "Durga and Chirag",
+      "D": "Govind and Ema",
+      "E": "Aman and Chirag"
+    },
+    "contextText": "Aman, Bindu, Chirag, Durga, Ema, Farha, Govind and Harini sit around a circle facing\ninwards. Aman is fourth to Harini’s right and second to Farha’s left. Chirag sits beside\nneither Farha nor Bindu. Durga is third to Chirag’s right. Harini does not sit next to Govind.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q114",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 114,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "db6c29990b43e6f51e90f73f094eaad6325abec4a82cbebd48489a6100c5f2fe",
+    "page": 43,
+    "prompt": "What is the remainder when 1920 − 2019 is divided by 7?",
+    "choiceTexts": {
+      "A": "1",
+      "B": "5",
+      "C": "7",
+      "D": "0",
+      "E": "3"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q116",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 116,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "613c568f3ca357282017cf3e5c1b036230afc79d05c007e5de6ff1dc37da07a2",
+    "page": 43,
+    "prompt": "A cone of height 27 cm is cut by a plane parallel to its base, 18 cm above it. The volumes of the\npieces differ by 225 cm³. What was the original volume in cm³?",
+    "choiceTexts": {
+      "A": "220",
+      "B": "232",
+      "C": "256",
+      "D": "343",
+      "E": "243"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q120",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 120,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "45efb0be657089c4d4ac84c24ac68d8bfbf70121f70e2c33cdee2ea868a0d5f9",
+    "page": 44,
+    "prompt": "Every row, column and main diagonal of this magic square totals W. What is W?\n3x + 4y\n2x\n2x + y + z\n2x²\n4y\ny² + z\ny + z\n3x + 2z\nz − 1",
+    "choiceTexts": {
+      "A": "18",
+      "B": "48",
+      "C": "12",
+      "D": "24",
+      "E": "36"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q122",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 122,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "a72f59942e7ac612a487a82cbec2cc5799be2c99635ef634d63b7bae101d58f9",
+    "page": 45,
+    "prompt": "What is the smallest seven-digit positive multiple of 43?",
+    "choiceTexts": {
+      "A": "1000043",
+      "B": "1000048",
+      "C": "1000051",
+      "D": "1000006",
+      "E": "1000008"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q124",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 124,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "8b0ae09a15b543461548765a9d766c95dee5e03d778ed0d991cc33649fa323b9",
+    "page": 45,
+    "prompt": "A box is 76 cm long, 46 cm wide and 45 cm high. Cylindrical cricket-ball cans have radius 7 cm\nand height 30 cm. Fill the first layer with upright cans in a rectangular grid. Use the remaining\nheight for cans laid along the length in straight rows. How many fit in total?",
+    "choiceTexts": {
+      "A": "21",
+      "B": "20",
+      "C": "22",
+      "D": "17",
+      "E": "18"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q128",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 128,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "816111602c9360aa67f0ce09d13c329183bf9646640e7541833c95c95d2fceb4",
+    "page": 46,
+    "prompt": "A flat-bottomed boat with vertical sides measures 3 m by 2 m. When a passenger steps aboard,\nit sinks a further 1 cm. Fresh water has density 1,000 kg/m³. Find the passenger’s mass.",
+    "choiceTexts": {
+      "A": "48 kg",
+      "B": "90 kg",
+      "C": "60 kg",
+      "D": "96 kg",
+      "E": "72 kg"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q141",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 141,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "f0707c8f690f342097dedd74fd0a22e2988f5c82784ce19e5485a2baef212850",
+    "page": 50,
+    "prompt": "Cubes with side lengths 3, 4 and 5 cm are melted without loss and recast as one cube. What is\nthe ratio of their combined surface area to that of the new cube?",
+    "choiceTexts": {
+      "A": "5 to 3",
+      "B": "25 to 18",
+      "C": "3 to 2",
+      "D": "25 to 16",
+      "E": "27 to 20"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q150",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 150,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "f463a506433ea43001a3c015780872e3a14d209cdd13fb7ded87d76f7bc4c61d",
+    "page": 52,
+    "prompt": "A wheel rolls 88 km without slipping in 1,000 turns. Find the radius using π = 22/7.",
+    "choiceTexts": {
+      "A": "14 m",
+      "B": "10 m",
+      "C": "14.8 m",
+      "D": "12.8 m",
+      "E": "12 m"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q152",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 152,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "2b3508b6b084d4477c391098ecb645720acbd0e8f207bb9285d535b475850c6b",
+    "page": 53,
+    "prompt": "Which word means much the same as “corpulent”?",
+    "choiceTexts": {
+      "A": "Police",
+      "B": "Gaunt",
+      "C": "Emaciated",
+      "D": "Emancipation",
+      "E": "Obese"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q160",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 160,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "405c316ab79019d2f4767f31425cce8f5527c763bd95f397b72cd8ad17f5edc8",
+    "page": 56,
+    "prompt": "Choose the three words that fit. “___, doctors often chose treatments by trial and error. A\nremedy might be chosen quite ___, with no reasoning behind it, and its apparent success could\nbe entirely ___.”",
+    "choiceTexts": {
+      "A": "Periodically, logically, arbitrary",
+      "B": "Formerly, deliberately, accidental",
+      "C": "Initially, statistically, expected",
+      "D": "Historically, arbitrarily, fortuitous",
+      "E": "Traditionally, analytically, casual"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q167",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 167,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "54995062982e8de325656ee9ce419c0aed69fb1c0cab592e3bfdeeabf0bb8070",
+    "page": 58,
+    "prompt": "Arrange the sentences to make a paragraph.\n1.\nThe efficient market view says prices reflect the available information.\n2.\nInvestors bid up prices simply because they expect someone else to pay still more.\n3.\nSpeculative bubbles pose a problem for that view.\n4.\nHow do economists explain the prices of financial assets?\n5.\nThis willingness to pay ever more is sometimes called irrational exuberance.",
+    "choiceTexts": {
+      "A": "4,3,2,1,5",
+      "B": "4,1,3,2,5",
+      "C": "1,2,3,4,5,",
+      "D": "4,1,3,5,2",
+      "E": "1,4,2,3,5"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q172",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 172,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "7673f20a0bde6f136f877293aa51f9064b45e19ad039eb07cb526b167e07c8a3",
+    "page": 60,
+    "prompt": "Choose the pair that completes this hypothesis. “Researchers observed higher activity in one\nbrain region in people who reported feeling happy. Hoping to raise activity to the same level,\nthey wondered whether a drug ___ this region would be an ___ treatment for depression.”",
+    "choiceTexts": {
+      "A": "suppressing, ineffective",
+      "B": "stimulating, effective",
+      "C": "challenging, impractical",
+      "D": "improving, impressive",
+      "E": "abutting, astute"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q181",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 181,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c281ea37645e447450b2312ee745d5f4d4d44cd7822cfd965eed296c96528e5b",
+    "page": 63,
+    "prompt": "Archaeologists have found large early settlements with little sign of a ruling class. If people in the\npast organised cities in more than one way, we can consider more ways to organise them today.\nWhich is the best summary?",
+    "choiceTexts": {
+      "A": "Early cities offer evidence that a more equal urban society is possible.",
+      "B": "An equal society has always been an impossible dream.",
+      "C": "Every ancient city was free of hierarchy.",
+      "D": "A city can have no administration without a king.",
+      "E": "Cities developed only when a ruling class appeared."
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q56",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 56,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "3da0ee8f269ae34676dd6749d305dbad948c3f649c497c3673686f404b9a9600",
+    "page": 20,
+    "group": "mba-cet-2024-extract-b-partial-includes-memory-based-55-57",
+    "prompt": "How many students major in Chemistry?",
+    "choiceTexts": {
+      "A": "190",
+      "B": "180",
+      "C": "200",
+      "D": "170",
+      "E": "175"
+    },
+    "contextText": "A university reports the following shares of all students by major. The remaining students\ntake Engineering.\nThe Physics students come from the locations below.",
+    "layout": "table",
+    "table": {
+      "headers": [
+        "Major",
+        "History",
+        "Economics",
+        "Chemistry",
+        "Maths",
+        "Physics",
+        "Other"
+      ],
+      "rows": [
+        [
+          "Share",
+          "10%",
+          "12%",
+          "14%",
+          "16%",
+          "18%",
+          "10%"
+        ]
+      ],
+      "caption": ""
+    },
+    "extraTables": [
+      {
+        "headers": [
+          "Location",
+          "Delhi",
+          "Mumbai",
+          "Kolkata",
+          "Chennai",
+          "Hyderabad",
+          "Other"
+        ],
+        "rows": [
+          [
+            "Students",
+            "18",
+            "36",
+            "80",
+            "40",
+            "23",
+            "28"
+          ]
+        ],
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q72",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 72,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "cc3f4b2c74ae8b25e9197a134d8bf3b607d84690d3c1ac439bda1e7be7855cc5",
+    "page": 25,
+    "group": "mba-cet-2024-extract-b-partial-includes-memory-based-70-73",
+    "prompt": "Which town lies in the valley?",
+    "choiceTexts": {
+      "A": "Polberg",
+      "B": "New Town",
+      "C": "Mile City",
+      "D": "Last Stand",
+      "E": "Olliopolis"
+    },
+    "contextText": "Each of five towns has a different setting and a different annual rainfall of 12, 27, 32, 44 or\n65 inches. The desert receives least and the forest most. New Town is in the mountains,\nwhich receive 32 inches. The coast gets 27 inches. Olliopolis gets 44, less than Last Stand.\nMile City gets more than Polberg but less than New Town. The remaining setting is a valley.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-b-partial-includes-memory-based-q96",
+    "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 96,
+    "s": "AR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "795d53dbdf26ba50bbcb4fcd38ea7d40ff5f1fca777ac14400df454f564e2d53",
+    "page": 37,
+    "prompt": "The first figure changes into the second. Apply the same change to the third.",
+    "choiceTexts": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "figures": [
+      "reserve-figures/fig-230-0.webp"
+    ],
+    "layout": "diagram"
+  },
+  {
+    "id": "mba-cet-2024-extract-c-includes-memory-based-q120",
+    "file": "mba-cet-2024-extract-c-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 120,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "324f1e451e38110bf5a57f8d7740eaa6aba776e24ea243af0a55faf0f853d01d",
+    "page": 43,
+    "prompt": "A couple’s ages are currently in the ratio 4 to 3. Four years from now the ratio will be 9 to 7. At\nmarriage it was 5 to 3. How many years ago did they marry?",
+    "choiceTexts": {
+      "A": "10 years",
+      "B": "12 years",
+      "C": "8 years",
+      "D": "15 years",
+      "E": "18 years"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-c-includes-memory-based-q125",
+    "file": "mba-cet-2024-extract-c-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 125,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "340b63edb3b0ffc3974cdf77c56646f65ab745c0c25d2d3d007350638b6e56e7",
+    "page": 44,
+    "prompt": "A 120 m train at 45 km/h follows a jogger moving in the same direction at 9 km/h. The jogger is\n240 m ahead of the engine. How long before the entire train passes the jogger?",
+    "choiceTexts": {
+      "A": "18 seconds",
+      "B": "36 seconds",
+      "C": "3.6 seconds",
+      "D": "72 seconds",
+      "E": "60 seconds"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-c-includes-memory-based-q126",
+    "file": "mba-cet-2024-extract-c-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 126,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "11455c1edf2bac6bf78c060c3d967d7ead03e9232e7aa840a706a12e6b18b00c",
+    "page": 44,
+    "prompt": "Which pair has both a difference and a highest common factor of 12?",
+    "choiceTexts": {
+      "A": "70 and 82",
+      "B": "94 and 106",
+      "C": "66 and 78",
+      "D": "84 and 96",
+      "E": "79 and 91"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-c-includes-memory-based-q139",
+    "file": "mba-cet-2024-extract-c-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 139,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "f29c2ce75a777296baf1ca8f9d30de4a043c8778d190738acc1bdc118533f16b",
+    "page": 47,
+    "prompt": "A ₹200 toy is discounted by 15%. A further discount of 4% on the reduced price applies to cash\npayments. What is the cash price?",
+    "choiceTexts": {
+      "A": "₹129.80",
+      "B": "₹163.20",
+      "C": "₹133.70",
+      "D": "₹153.30",
+      "E": "₹145.20"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-c-includes-memory-based-q159",
+    "file": "mba-cet-2024-extract-c-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 159,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "bfc83aba47675dab956f07f2a30435eacf7b2d6c081dfb59ff569aea9e357903",
+    "page": 53,
+    "prompt": "What does it mean to deify someone?",
+    "choiceTexts": {
+      "A": "reject",
+      "B": "select",
+      "C": "permit",
+      "D": "worship",
+      "E": "despise"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-c-includes-memory-based-q164",
+    "file": "mba-cet-2024-extract-c-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 164,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "e229805ce6069528cb1061f086dbf6b22adf2d9442688a4e809722d4809dcebb",
+    "page": 54,
+    "prompt": "Which verb is closest to the opposite of “ostracise”?",
+    "choiceTexts": {
+      "A": "Entertain",
+      "B": "Welcome",
+      "C": "Host",
+      "D": "Amuse",
+      "E": "Boycott"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-extract-c-includes-memory-based-q186",
+    "file": "mba-cet-2024-extract-c-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 186,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "f53399db1963de2c7f861f246c846600119696c6c52c5a902a7f5b8ff08a7ff4",
+    "page": 59,
+    "prompt": "Choose the tag for a suggestion. “Let’s start work, ___?”",
+    "choiceTexts": {
+      "A": "isn’t it",
+      "B": "are we",
+      "C": "shall we",
+      "D": "have you",
+      "E": "do we"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-slot-4-includes-memory-based-q146",
+    "file": "mba-cet-2024-slot-4-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 146,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "bbbf6f53d46eb5a891de19bdbcab8c766d73964a064ca0306f48141aac4a05be",
+    "page": 52,
+    "prompt": "At simple interest a sum grows by 60% in six years. How much interest does ₹12,000 earn in\nthree years at that rate, compounded annually?",
+    "choiceTexts": {
+      "A": "₹2,160",
+      "B": "₹2,962",
+      "C": "₹2,983",
+      "D": "₹3,972",
+      "E": "₹3,160"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-slot-4-includes-memory-based-q158",
+    "file": "mba-cet-2024-slot-4-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 158,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "b451dedb6d625bb188c3302f45f5abc85b80e0f398fb614632ff42f049b71d4c",
+    "page": 56,
+    "prompt": "Someone who keeps vacillating struggles to make a firm choice. Which adjective describes the\nopposite behaviour?",
+    "choiceTexts": {
+      "A": "Indecisive",
+      "B": "Consistent",
+      "C": "Loud",
+      "D": "Stimulating",
+      "E": "Astonishing"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2024-slot-4-includes-memory-based-q159",
+    "file": "mba-cet-2024-slot-4-includes-memory-based.pdf",
+    "year": 2024,
+    "q": 159,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "37d872009b62b2c3b887dbc948cbbf6ed30c18927d1bf8ffdc8569ff94945a15",
+    "page": 56,
+    "prompt": "He believed the ghost story at once. Which word specifically describes a person who is too\nready to believe what they hear?",
+    "choiceTexts": {
+      "A": "Blessed",
+      "B": "Credulous",
+      "C": "Vociferous",
+      "D": "Credible",
+      "E": "Innocent"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q109",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 109,
+    "s": "QA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "840adc43567546979f1a63b27d89658a733564ef3549ced78ebf5405c163d879",
+    "page": 35,
+    "prompt": "A walker must cover 6 km in 84 minutes. The first two-thirds of the distance is covered at 4\nkm/h. What speed is needed for the rest?",
+    "choiceTexts": {
+      "A": "5 kmph",
+      "B": "7 kmph",
+      "C": "9 kmph",
+      "D": "3 kmph"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q112",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 112,
+    "s": "QA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c5e8b985091ebb749bedf028c5c86dcc116e47e24fbc6b6119783b7cd5334f08",
+    "page": 35,
+    "prompt": "Divide ₹8,400 among A, B, C and D. Their successive share ratios A to B, B to C and C to D are\n2 ∶ 3, 4 ∶ 5 and 6 ∶ 7. How much does A get?",
+    "choiceTexts": {
+      "A": "₹1,280",
+      "B": "₹8,400",
+      "C": "₹8,210",
+      "D": "₹1,320"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q136",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 136,
+    "s": "QA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "76d00d8acdc72e1406439b16a31a3d4ffaee40253246cf94d04c9ae96241c052",
+    "page": 40,
+    "prompt": "Find the number of ways to arrange two distinct objects chosen from 50 distinct objects.",
+    "choiceTexts": {
+      "A": "4500",
+      "B": "3260",
+      "C": "2450",
+      "D": "1470"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q16",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 16,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "425a40a041df850d8e5c2151a581f721fbb47f31c2afef1e51467ab3e4318562",
+    "page": 6,
+    "group": "mba-cet-2023-slot-1-memory-based-16-20",
+    "prompt": "Which relationship is certain from B $ A ! R ? E & Y + D?",
+    "choiceTexts": {
+      "A": "A?B",
+      "B": "Y!R",
+      "C": "A/E",
+      "D": "D+R",
+      "E": "All of these"
+    },
+    "contextText": "Read each symbol separately. X + Y means Y is X’s brother. X ? Y means X is Y’s daughter.\nX ! Y means Y is X’s sister. X / Y means X is Y’s son. X $ Y means X is Y’s father. X & Y means\nX is Y’s mother.\nAssume siblings have the same parents and a child’s parents are a married couple.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q17",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 17,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "d24501de61bb5ee71c3d2e380d0110bd2ba80705d15488078b7880a50b8d39e1",
+    "page": 6,
+    "group": "mba-cet-2023-slot-1-memory-based-16-20",
+    "prompt": "In M / T $ W ? Q ! J, how is J related to M?",
+    "choiceTexts": {
+      "A": "Niece",
+      "B": "Paternal Aunt",
+      "C": "Maternal Aunt",
+      "D": "Mother",
+      "E": "Can't be determined"
+    },
+    "contextText": "Read each symbol separately. X + Y means Y is X’s brother. X ? Y means X is Y’s daughter.\nX ! Y means Y is X’s sister. X / Y means X is Y’s son. X $ Y means X is Y’s father. X & Y means\nX is Y’s mother.\nAssume siblings have the same parents and a child’s parents are a married couple.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q170",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 170,
+    "s": "VA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "d8797323477ac187273ae4e02d703294d4ae5506f94aa845b43e582db7d63e1f",
+    "page": 49,
+    "prompt": "Which word is spelt incorrectly?",
+    "choiceTexts": {
+      "A": "knoty",
+      "B": "haughty",
+      "C": "vagabond",
+      "D": "yolk"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q174",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 174,
+    "s": "VA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6ab3372d4e2518a3b81534235b00d6e783eb6ef9bb42a14cdeb4e7a665aa7d45",
+    "page": 50,
+    "prompt": "Which word means the opposite of propensity?",
+    "choiceTexts": {
+      "A": "Relentless",
+      "B": "Stagnation",
+      "C": "Forecast",
+      "D": "Disinclination"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q176",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 176,
+    "s": "VA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "e8a656e10aa252bbb6d8776c50f74364b6dcaa424087f61ba9f260dfdd3eedc9",
+    "page": 50,
+    "prompt": "If you dance to someone’s tune, what do you do?",
+    "choiceTexts": {
+      "A": "Argue with them",
+      "B": "Put off a decision",
+      "C": "Do as they wish",
+      "D": "Entertain a crowd"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q18",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 18,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "a763dcfbd7f630b60d9337116e843b1d9d0dd8ba17e26a99dfd5aa393fea750c",
+    "page": 6,
+    "group": "mba-cet-2023-slot-1-memory-based-16-20",
+    "prompt": "From G ? K / M $ X & S ? R, which statement is false?",
+    "choiceTexts": {
+      "A": "The family has equal numbers of men and women.",
+      "B": "R is G’s uncle by marriage on her father’s side.",
+      "C": "R is M’s son-in-law.",
+      "D": "K is the brother of S’s father.",
+      "E": "None of these"
+    },
+    "contextText": "Read each symbol separately. X + Y means Y is X’s brother. X ? Y means X is Y’s daughter.\nX ! Y means Y is X’s sister. X / Y means X is Y’s son. X $ Y means X is Y’s father. X & Y means\nX is Y’s mother.\nAssume siblings have the same parents and a child’s parents are a married couple.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q188",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 188,
+    "s": "VA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "5f398022d86f4f0a38c4a46d68a2cb9b1fdd0d7a06fa190d6383c9de9191b093",
+    "page": 53,
+    "group": "mba-cet-2023-slot-1-memory-based-187-193",
+    "prompt": "Nine-tenths / of the pillar / have rotted away.",
+    "choiceTexts": {
+      "A": "Nine-tenths",
+      "B": "of the pillar",
+      "C": "have rotted away",
+      "D": "No error"
+    },
+    "contextText": "Choose the part that needs correction in formal English. Select “No error” if the sentence\nis correct.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q189",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 189,
+    "s": "VA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "d485689ff035e62913e9f8571323d1b8cf62351d8435e30cd21c0b3b0260cd50",
+    "page": 53,
+    "group": "mba-cet-2023-slot-1-memory-based-187-193",
+    "prompt": "The conversation / we are having is completely / out of the main topic.",
+    "choiceTexts": {
+      "A": "The conversation",
+      "B": "we are having is completely",
+      "C": "out of the main topic",
+      "D": "No error"
+    },
+    "contextText": "Choose the part that needs correction in formal English. Select “No error” if the sentence\nis correct.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q191",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 191,
+    "s": "VA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "298c57cefaa0d13371c8285214310a23d77dab1dd14a27ebbc9de07fd7bb90a5",
+    "page": 53,
+    "group": "mba-cet-2023-slot-1-memory-based-187-193",
+    "prompt": "He is a university professor / but of his three sons / neither has any merit.",
+    "choiceTexts": {
+      "A": "He is a university professor",
+      "B": "but of his three sons",
+      "C": "neither has any merit",
+      "D": "No error"
+    },
+    "contextText": "Choose the part that needs correction in formal English. Select “No error” if the sentence\nis correct.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q192",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 192,
+    "s": "VA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "16f2c07a6633868bf92fb7ee54487270c2e6c47b2ca732c85c2d6f2d53212bb0",
+    "page": 54,
+    "group": "mba-cet-2023-slot-1-memory-based-187-193",
+    "prompt": "After learning truth / they took the right decision / in the matter.",
+    "choiceTexts": {
+      "A": "After learning truth",
+      "B": "they took the right decision",
+      "C": "in the matter",
+      "D": "No error"
+    },
+    "contextText": "Choose the part that needs correction in formal English. Select “No error” if the sentence\nis correct.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-1-memory-based-q45",
+    "file": "mba-cet-2023-slot-1-memory-based.pdf",
+    "year": 2023,
+    "q": 45,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "5e5aadf8a2aa5a28b7be9b9bb8ad7d7d706a863cecc35be49135eb105528c30f",
+    "page": 12,
+    "group": "mba-cet-2023-slot-1-memory-based-42-46",
+    "prompt": "Who sits at the two ends?",
+    "choiceTexts": {
+      "A": "Ajit, Dimple",
+      "B": "Hemant, Jaya",
+      "C": "Kaushal, Beena",
+      "D": "Chaya, Kaushal",
+      "E": "None of these"
+    },
+    "contextText": "Nine people face north in a row. Gagan is four seats to the right of Beena and two to the\nright of Chaya. Fatima sits four places to the right of Chaya and two to the left of Kaushal.\nAjit is five seats to the left of Kaushal. Three people sit between Ajit and Jaya. Dimple sits\nnext to neither Beena nor Kaushal. Hemant takes the remaining seat.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q109",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 109,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "cb995dd0eb5632535134539da8d841c3ff0da0dcffbc8ee96669d2c593ebf8f5",
+    "page": 35,
+    "prompt": "A 38-year-old father tells his son that when the son was born he was the age the son is today.\nHow old was the son five years ago?",
+    "choiceTexts": {
+      "A": "14",
+      "B": "19",
+      "C": "33",
+      "D": "38",
+      "E": "21"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q12",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 12,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "b0b93f98438410ca87116aabfbaaaf5bfb554f73303291709abb34cd4ae2936a",
+    "page": 5,
+    "prompt": "Radha Dholakia is unmarried and has two brothers and a sister. Her sister’s sister-in-law Ratnika\nShah has a son named Rajan. What is Radha’s sister’s surname?",
+    "choiceTexts": {
+      "A": "Dholakia",
+      "B": "Shah",
+      "C": "Dholakia or Shah",
+      "D": "Cannot be determined",
+      "E": "Radha"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q121",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 121,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "078f470f5175c41ab10051bb8865a7e499b49b349590ef64f0c37015ae48ec4b",
+    "page": 38,
+    "prompt": "Find the complete set of real solutions of (2x − 1)² = 9.",
+    "choiceTexts": {
+      "A": "−1 only",
+      "B": "2 only",
+      "C": "−1 and 2",
+      "D": "None of these",
+      "E": "1 only"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q122",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 122,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "3ddc38de54dd3a1ab36c521dae296ce21d13bd307a27c15e50ebb228f5c89a3a",
+    "page": 38,
+    "prompt": "If 4x⁴ − 24x³ + 76x² + ax + b is the square of a polynomial, what are a and b respectively?",
+    "choiceTexts": {
+      "A": "100, 120",
+      "B": "10, 12",
+      "C": "−120, 100",
+      "D": "12, 10",
+      "E": "100, 0"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q125",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 125,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "96bd96912fb8adacceae8c95dc6f001e2ceb0d8ca61b5cccfe1748265e99c224",
+    "page": 38,
+    "prompt": "How many distinct points does y = x² + 4x + 4 have in common with the x-axis?",
+    "choiceTexts": {
+      "A": "0",
+      "B": "1",
+      "C": "0 or 1",
+      "D": "2",
+      "E": "0 or 2"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q135",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 135,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "760c1c9f80a29a3e2ff87d689cfb9ada06cfacee767b75c2951bb161b02287b5",
+    "page": 41,
+    "prompt": "A is two years older than B, who is three years younger than C. A’s age six years from now and\nB’s age two years ago are in the ratio 5 ∶ 3. How old was C six years ago?",
+    "choiceTexts": {
+      "A": "12 years",
+      "B": "19 years",
+      "C": "15 years",
+      "D": "14 years",
+      "E": "21 years"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q149",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 149,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "dfa280fac7dc36d69b179c3c5a2fb5cae6b0e714f6e3f490063866f51cee702b",
+    "page": 44,
+    "prompt": "A cube has total surface area 384 cm². What is its edge length in cm?",
+    "choiceTexts": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "8",
+      "E": "5"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q163",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 163,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "9491932dc2a586bc11d18ac7ccf32cf589815f53883568530d9be9f94e69f29c",
+    "page": 47,
+    "prompt": "Express an attempt to fix the vehicle. Choose parallel infinitives. “It may be better to try ___ an\nold vehicle than ___ it.”",
+    "choiceTexts": {
+      "A": "repairing, to scrap",
+      "B": "to repair, scrapping",
+      "C": "repair, to scrap",
+      "D": "to repair, to scrap",
+      "E": "and repair, instead to scrap"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q166",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 166,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "bcd4f9e02de3cb004afd2961507e28072aa77af2bf41266af6fcb1199890cf33",
+    "page": 48,
+    "prompt": "In formal written English, complete the sentence. “Neither of the two boys’ explanations ___\nsatisfactory yesterday.”",
+    "choiceTexts": {
+      "A": "were",
+      "B": "are",
+      "C": "was",
+      "D": "have been",
+      "E": "being"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q176",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 176,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c3b5e0e1eb52a2f12d50b0cb466eb3eac5d1aa9704817682967ce9ed047f518c",
+    "page": 51,
+    "prompt": "A coach suggests using the music, games and sports that teenagers enjoy to teach honesty and\nfair play. Teenagers often resist a lecture but remember an idea presented through a favourite\nactivity. What follows?",
+    "choiceTexts": {
+      "A": "Schools cannot teach all values.",
+      "B": "A sensitive approach can help reach teenagers.",
+      "C": "All teenagers have short attention spans.",
+      "D": "All three statements follow.",
+      "E": "Only the first two follow."
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q187",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 187,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "c4b61c3b57ba4106275cf90524b28b3779c08d5d90999bb6a588abe29056cc07",
+    "page": 55,
+    "prompt": "Which spelling means “about to happen”?",
+    "choiceTexts": {
+      "A": "Iminent",
+      "B": "Imminent",
+      "C": "Iminnent",
+      "D": "Imineent",
+      "E": "Imennt"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q191",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 191,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "5f28b498f396461139d0e27a0b51852704b79a20b6771d48cdbf03c8afd01612",
+    "page": 55,
+    "prompt": "Maya said to him, “You can do this work.” Report this later from another place using the usual\nbackshift and change of demonstrative.",
+    "choiceTexts": {
+      "A": "Maya told him that he could do that work.",
+      "B": "Maya told him that he could do this work.",
+      "C": "Maya told him that he can do that work.",
+      "D": "Maya told him that he would do that work.",
+      "E": "Maya told him that she can do that work."
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q192",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 192,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "1af338999cef3e3fe20a6e1404d1354893899dba03b7342e99b87345a9425ec2",
+    "page": 56,
+    "prompt": "Which part of speech is “renown” in “Lincoln’s renown spread far beyond his country”?",
+    "choiceTexts": {
+      "A": "Adjective",
+      "B": "Verb",
+      "C": "Noun",
+      "D": "Adverb",
+      "E": "pronoun"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q195",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 195,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "4b03915096fb8ee1e9e5be389e4f0318799760fe23eb887c789ddb0b87732ed0",
+    "page": 56,
+    "prompt": "Complete the analogy by matching the tool to what it does. Pencil is to write as eraser is to ___.",
+    "choiceTexts": {
+      "A": "Pen",
+      "B": "Ink",
+      "C": "Scale",
+      "D": "Erase",
+      "E": "Draw"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q196",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 196,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "4e84f605b004a77c6644440bde78aef0921531f0bbd521311e533e1c0093648f",
+    "page": 56,
+    "prompt": "Which choice gives the most complete list of the meanings of “rapid”?",
+    "choiceTexts": {
+      "A": "quick",
+      "B": "fast",
+      "C": "speedy",
+      "D": "all of above",
+      "E": "none of the above"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q198",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 198,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "202fe4b67d7367ab61344bbe16599428c60d1198f44dfae9b2c95b399b80164c",
+    "page": 57,
+    "prompt": "Which ending does not combine with “con” to form a familiar word or expression?",
+    "choiceTexts": {
+      "A": "tent",
+      "B": "sent",
+      "C": "man",
+      "D": "jibe",
+      "E": "verge"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q199",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 199,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "3b1f8227d5fd77c62b8028663111ddd077c566c12701d916c13d24b6fddb58f7",
+    "page": 57,
+    "prompt": "Which word names the category the other four belong to?",
+    "choiceTexts": {
+      "A": "Blue",
+      "B": "Colour",
+      "C": "Green",
+      "D": "Orange",
+      "E": "Black\nPrep4MBA · MBA-CET 2023"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q71",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 71,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "b8935e90c1c598af2f9c5e603d64c45f5e3dcd2fe77fb30b016016f1d109a241",
+    "page": 20,
+    "prompt": "An analogue clock starts at noon. How far has its hour hand turned at 5:10 pm?",
+    "choiceTexts": {
+      "A": "145°",
+      "B": "150°",
+      "C": "155°",
+      "D": "160°",
+      "E": "140"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-2-partial-memory-based-q95",
+    "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 95,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "3589ef4d698abf7ded096e9fe62a2bd5618e7c5db5b84eedadfbc9d37b4da797",
+    "page": 32,
+    "prompt": "Two numbers exceed the same positive number by 20% and 50% respectively. What is\ntheir ratio?",
+    "choiceTexts": {
+      "A": "2 to 5",
+      "B": "3 to 5",
+      "C": "4 to 5",
+      "D": "5 to 4",
+      "E": "5 to 3"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q109",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 109,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "749d100bf183437d811694c869e3615f3e6ec68ae477b505260b0bd457077eaa",
+    "page": 38,
+    "prompt": "Find the closest value of x.\nx% of 5199.87 − 37.93² + 15.9² = 35.91² − 39.9",
+    "choiceTexts": {
+      "A": "37",
+      "B": "40",
+      "C": "56",
+      "D": "60",
+      "E": "47"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q121",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 121,
+    "s": "QA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "de6d6235795c1e66053a6076a73dbe07c3d6d2d6637223a0f76c537919972546",
+    "page": 40,
+    "prompt": "Alipur and Balipur are 72 km apart. Arun and Varun leave Alipur together at 17 and 19 km/h.\nVarun turns back immediately on reaching Balipur. How far from Balipur do they meet?",
+    "choiceTexts": {
+      "A": "4 km",
+      "B": "10 km",
+      "C": "15 km",
+      "D": "36 km"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q125",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 125,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "6a869b025aecb53541ed934c01f9fcc94d6c97c0290be2851dae79839a9738dc",
+    "page": 41,
+    "group": "mba-cet-2023-slot-3-partial-memory-based-125-129",
+    "prompt": "Of those who visited Hrishikesh, what percentage visited all three cities?",
+    "choiceTexts": {
+      "A": "33⅓%",
+      "B": "69⅓%",
+      "C": "66⅔%",
+      "D": "44½%",
+      "E": "12½%"
+    },
+    "contextText": "A survey asks about trips to Hrishikesh, Somnath and Kasi. The numbers visiting exactly two\ncities are equal for all three pairs. As many tourists visited all three as visited none. Each of\nthese counts is one-third of the number who visited only Kasi. The numbers visiting only\nHrishikesh and only Somnath are equal, each half the number visiting only Kasi. Half the\nvisitors to Somnath also visited at least one other city.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q127",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 127,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "f4c47d0a59fb71a9e666eb60eaff08f4ad07f17b8433ac0295da31e9bb4565ef",
+    "page": 41,
+    "group": "mba-cet-2023-slot-3-partial-memory-based-125-129",
+    "prompt": "What percentage of everyone in the survey visited exactly one of these cities?",
+    "choiceTexts": {
+      "A": "69 1/7%",
+      "B": "68 4/7%",
+      "C": "56 5/11%",
+      "D": "62 1/5%",
+      "E": "54 6/11%"
+    },
+    "contextText": "A survey asks about trips to Hrishikesh, Somnath and Kasi. The numbers visiting exactly two\ncities are equal for all three pairs. As many tourists visited all three as visited none. Each of\nthese counts is one-third of the number who visited only Kasi. The numbers visiting only\nHrishikesh and only Somnath are equal, each half the number visiting only Kasi. Half the\nvisitors to Somnath also visited at least one other city.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q128",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 128,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "39124e40e03d06da24ebaea5844653cc345c61b72cd554515ca169c83cbd87dd",
+    "page": 42,
+    "group": "mba-cet-2023-slot-3-partial-memory-based-125-129",
+    "prompt": "Among those who visited at least one of these cities, what percentage visited exactly two?",
+    "choiceTexts": {
+      "A": "9 21/31%",
+      "B": "10 21/31%",
+      "C": "6 21/31%",
+      "D": "11 21/31%",
+      "E": "15 21/31%"
+    },
+    "contextText": "A survey asks about trips to Hrishikesh, Somnath and Kasi. The numbers visiting exactly two\ncities are equal for all three pairs. As many tourists visited all three as visited none. Each of\nthese counts is one-third of the number who visited only Kasi. The numbers visiting only\nHrishikesh and only Somnath are equal, each half the number visiting only Kasi. Half the\nvisitors to Somnath also visited at least one other city.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q140",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 140,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "2f78779246070b6d07cec0a4ba7dae20e903d913d9f55d51ac0fbea83df054b3",
+    "page": 45,
+    "prompt": "Compare x and y for all possible roots.\n7x² − 33x + 20 = 0\n7y² + 9y − 10 = 0",
+    "choiceTexts": {
+      "A": "x > y",
+      "B": "x < y",
+      "C": "x ≥ y",
+      "D": "x ≤ y",
+      "E": "No consistent comparison"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q144",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 144,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "961b92f69b44a7c36302add2ae82b1cdd94ccd0de997092b085723c250620e55",
+    "page": 46,
+    "prompt": "Ankit earns 25% less than David’s ₹16,000 a month. He spends 40% of his earnings on food. Of\nthe balance, 35% goes on furniture, 40% on rent and the rest on books. How much goes on\nfurniture and books together?",
+    "choiceTexts": {
+      "A": "2880",
+      "B": "3600",
+      "C": "4320",
+      "D": "6400",
+      "E": "7200"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q147",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 147,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "b32d790e12645e94e54fe5843df08467fa79f7755b92449f32bf543135010337",
+    "page": 46,
+    "prompt": "Fresh sugarcane contains 84% water. How much dried sugarcane with 28% water can be made\nfrom 90 kg of it if drying only removes water?",
+    "choiceTexts": {
+      "A": "20 kg",
+      "B": "35 kg",
+      "C": "47 kg",
+      "D": "72 kg",
+      "E": "None of these"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q178",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 178,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "510e942cb340fd0b16ee39a22883eaca007c70da28da20f46b1452db4d5a2224",
+    "page": 56,
+    "prompt": "Keep A and F fixed. Order the four middle sentences.",
+    "choiceTexts": {
+      "A": "The name Indradhanush suggests a weapon that cannot be recalled once released.",
+      "B": "Taken together, these measures make this a significant reform.",
+      "C": "Managers from private firms and additional capital are also promised.",
+      "D": "The government used the name for a seven-point plan for public banks.",
+      "E": "The plan covers appointments, performance pay and governance.\nF.\nYet the package lacks a fresh answer to the problem of bad loans.\nA\nDBCE\nB\nDEBC\nC\nDECB\nD\nDBEC"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-3-partial-memory-based-q179",
+    "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 179,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "b39bf53d147cf0eff0c2d34cb571dd85200ab86859884d4db29faaebfad4e7b1",
+    "page": 56,
+    "prompt": "Keep A and F fixed. Order the four middle sentences.",
+    "choiceTexts": {
+      "A": "Two events have changed the outlook for the Liberal Democrats.",
+      "B": "Losing 49 of their 57 seats leaves the party little to celebrate.",
+      "C": "Together the two events set the challenge for the new leader.",
+      "D": "In the other, the party watched Labour elect Jeremy Corbyn.",
+      "E": "The party was at the centre of one event, its own general election defeat.\nF.\nThe task ahead is to rebuild and explain what the party stands for.\nA\nBDEC\nB\nBEDC\nC\nDECB\nD\nEDCB"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q1",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 1,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "dfb8869a02a988327dae2595274f863b014d5b62aad13f7b3ace16cf29a548b3",
+    "page": 2,
+    "prompt": "Many travellers from country X have tested positive for a dangerous infectious disease. Which\nproposed response targets the confirmed risk without excluding everyone from the country?\nI.\nImmediately bar all arrivals from X.\nII.\nArrange checks at airports and seaports and isolate those who test positive.",
+    "choiceTexts": {
+      "A": "I only",
+      "B": "II only",
+      "C": "Either one",
+      "D": "Neither",
+      "E": "Both"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q110",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 110,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "e987e928d0351a6b9e749a5546c5a4bd5d57e4dc1beb5386e913e7e6c40089db",
+    "page": 35,
+    "prompt": "A fruit seller sells 40% of the apples and has 420 left. How many were there originally?",
+    "choiceTexts": {
+      "A": "588",
+      "B": "600",
+      "C": "672",
+      "D": "700",
+      "E": "800"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q122",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 122,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "857c756762ec87866811697ea31960173089e70171bc4bf279538e0e9ef0347b",
+    "page": 38,
+    "prompt": "A share of face value ₹20 pays a 9% annual dividend on its face value. At what price would a\nbuyer earn a dividend yield of 12%?",
+    "choiceTexts": {
+      "A": "Rs. 12",
+      "B": "Rs. 15",
+      "C": "Rs. 18",
+      "D": "Rs. 21",
+      "E": "Rs. 32"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q127",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 127,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "b64d8bce39b3bda745a682ff68224079001d948551cd0768f80290e38a7455a0",
+    "page": 39,
+    "prompt": "Find the square of 1,397.",
+    "choiceTexts": {
+      "A": "1951609",
+      "B": "1981709",
+      "C": "18362619",
+      "D": "2031719",
+      "E": "None of these"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q132",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 132,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "957bcaaefbc72fd1a2d43537aa7c128b691e3cab0adef43eabedb5e3402b575d",
+    "page": 40,
+    "prompt": "How many digits does a printer need to number every page of a book from 1 to 366?",
+    "choiceTexts": {
+      "A": "732",
+      "B": "990",
+      "C": "1098",
+      "D": "1305",
+      "E": "1635"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q135",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 135,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "843892f69575ad79e8d6e15dc7bfcbcd5550c3253de9b6032d079c0d0591287d",
+    "page": 41,
+    "prompt": "Of 884,000 votes cast, a quarter were invalid. Raghu won 84% of the valid votes. How many\nvotes did he receive?",
+    "choiceTexts": {
+      "A": "214320",
+      "B": "556920",
+      "C": "43640",
+      "D": "212160",
+      "E": "None of these"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q145",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 145,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "89bb1b4b9b4a15395b8b461f4d8c3d59aab893c73ab90f68e7f1f52f083e577e",
+    "page": 43,
+    "prompt": "A and B run 100 m in 36 and 45 seconds respectively at constant speeds. By how many metres\ndoes A win if they start together?",
+    "choiceTexts": {
+      "A": "20 m",
+      "B": "25 m",
+      "C": "22.5 m",
+      "D": "9 m",
+      "E": "10 m"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q151",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 151,
+    "s": "QA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "665b205d0841cadefd71762f598b69545e023068be5666e5f43daaff50f185f2",
+    "page": 44,
+    "prompt": "Neha walks to school in 40 minutes and Monica in 30 minutes, along the same route at steady\nspeeds. If Neha sets out five minutes earlier, how many minutes after Monica starts will she\ncatch Neha?",
+    "choiceTexts": {
+      "A": "5",
+      "B": "15",
+      "C": "20",
+      "D": "25",
+      "E": "10"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q162",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 162,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "7c75c44f06403136d1afeda61a1cd22556309875989c6baed12e5ec2a91f9727",
+    "page": 48,
+    "prompt": "Which word means the opposite of exodus?",
+    "choiceTexts": {
+      "A": "Influx",
+      "B": "Homecoming",
+      "C": "Return",
+      "D": "Restoration",
+      "E": "Comeback"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q164",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 164,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "aefec143893e5308ac527b43a3ab2ac998f43468e6185fe1c9d0bc5f6c524a6b",
+    "page": 48,
+    "prompt": "What does august mean when used as an adjective to describe a gathering?",
+    "choiceTexts": {
+      "A": "Common",
+      "B": "Ridiculous",
+      "C": "Dignified",
+      "D": "Petty",
+      "E": "None of these"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q172",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 172,
+    "s": "VA",
+    "options": "ABCD",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "21826eb586e8f8d489fc3f6ca460c967fe393b68bcb3352419f22c10bbc525bf",
+    "page": 50,
+    "prompt": "In “They are hell bent at getting what is due to them”, which replacement for “hell bent at\ngetting” works?",
+    "choiceTexts": {
+      "A": "hell-bent on getting",
+      "B": "hell-bent for getting",
+      "C": "hell-bent upon getting",
+      "D": "No change"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q173",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 173,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "9de5c16c3a25cd4805494392157c2a5a51bc9181225810b8b2334a9b6a937c88",
+    "page": 50,
+    "prompt": "What does it mean to set your face against something?",
+    "choiceTexts": {
+      "A": "Oppose it firmly",
+      "B": "Judge by appearances",
+      "C": "Escape a difficulty",
+      "D": "Consider just one side",
+      "E": "None of these"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q176",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 176,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "aeb0286d2df6cc88cda03d88a05ac473deab74849f2f1d62ddb408a81057cda7",
+    "page": 51,
+    "prompt": "Which word differs from the other three in the way it describes bread?",
+    "choiceTexts": {
+      "A": "rye",
+      "B": "sourdough",
+      "C": "pumpernickel",
+      "D": "loaf",
+      "E": "None of these"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q179",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 179,
+    "s": "VA",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "a03aa352a91bc12331475d193dc46a99d50fef6eed2411bdde1ea538ed2563cd",
+    "page": 52,
+    "prompt": "Arrange the words into a statement.\n1. medicine 2. a 3. Neeta 4. given 5. was",
+    "choiceTexts": {
+      "A": "51423",
+      "B": "25431",
+      "C": "15423",
+      "D": "42531",
+      "E": "35421"
+    },
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q84",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 84,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "7321af496233b968499e3a874049d40396ff392a4bb9c077af49a0821f20a19d",
+    "page": 24,
+    "group": "mba-cet-2023-slot-4-partial-memory-based-84-88",
+    "prompt": "Who occupies floor 1?",
+    "choiceTexts": {
+      "A": "The Reebok employee",
+      "B": "The Sonata employee",
+      "C": "The Puma employee",
+      "D": "Cannot be determined",
+      "E": "None of these"
+    },
+    "contextText": "Seven people A to G live on different floors numbered 1 at the bottom to 7 at the top. Each\nworks at a different shop. G works at Titan on the top floor. D lives on floor 6. The Walmart\nemployee lives directly below the Titan employee. C lives on floor 3 and does not work at\nLiberty. B does not work at Puma. F works at Sonata on an odd floor, but not immediately\nabove the Liberty employee. A lives directly above B. A does not work at Liberty. The Nike\nemployee lives directly below the Puma employee. Neither A nor E works at Reebok.",
+    "layout": "text"
+  },
+  {
+    "id": "mba-cet-2023-slot-4-partial-memory-based-q88",
+    "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+    "year": 2023,
+    "q": 88,
+    "s": "LR",
+    "options": "ABCDE",
+    "answer": null,
+    "explanation": "",
+    "keyType": null,
+    "keySource": null,
+    "fingerprint": "16c48b6eb796b19b0d906d3bebdd004682108bfa787ac53056dc3a776d6d32a5",
+    "page": 25,
+    "group": "mba-cet-2023-slot-4-partial-memory-based-84-88",
+    "prompt": "Which statement is true?",
+    "choiceTexts": {
+      "A": "G is below the top floor.",
+      "B": "The Sonata employee is on floor 5.",
+      "C": "E works at Liberty on floor 4.",
+      "D": "B works at Nike on floor 4.",
+      "E": "None of these"
+    },
+    "contextText": "Seven people A to G live on different floors numbered 1 at the bottom to 7 at the top. Each\nworks at a different shop. G works at Titan on the top floor. D lives on floor 6. The Walmart\nemployee lives directly below the Titan employee. C lives on floor 3 and does not work at\nLiberty. B does not work at Puma. F works at Sonata on an odd floor, but not immediately\nabove the Liberty employee. A lives directly above B. A does not work at Liberty. The Nike\nemployee lives directly below the Puma employee. Neither A nor E works at Reebok.",
+    "layout": "text"
+  }
+]
