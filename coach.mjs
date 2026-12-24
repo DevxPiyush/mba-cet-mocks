@@ -75,7 +75,7 @@ async function complete(prompt,model,token,request,key) {
    }catch{return [502]}
 }
 
-const explanationInstructions='Explain the keyed answer in simple language for a beginner. Use at most two short sentences and 45 words. State the reasoning that connects the question data to the answer. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes. Do not add headings or unrelated calculations.'
+const explanationInstructions='Explain the keyed answer in clear, simple language for a beginner. Use 3–4 short sentences and no more than 100 words. Show the important reasoning steps or calculations in order, and explain briefly why they lead to the correct option. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes. Do not add headings or unrelated calculations.'
 
 async function callExplanationProvider(provider,prompt,request){
   const timeout=provider.name==='groq'?2200:provider.name==='openai'?3500:4500
@@ -83,18 +83,18 @@ async function callExplanationProvider(provider,prompt,request){
   if(provider.name==='groq'){
     url='https://api.groq.com/openai/v1/chat/completions'
     headers.Authorization='Bearer '+provider.key
-    body={model:'qwen/qwen3.8-27b',max_tokens:150,temperature:0.2,messages:[
+    body={model:'qwen/qwen3.8-27b',max_tokens:250,temperature:0.2,messages:[
       {role:'system',content:explanationInstructions},{role:'user',content:prompt}
     ]}
   }else if(provider.name==='openai'){
     url='https://api.openai.com/v1/responses'
     headers.Authorization='Bearer '+provider.key
-    body={model:'gpt-6-luna',instructions:explanationInstructions,input:prompt,max_output_tokens:150}
+    body={model:'gpt-6-luna',instructions:explanationInstructions,input:prompt,max_output_tokens:250}
   }else{
     url='https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent'
     headers['x-goog-api-key']=provider.key
     body={contents:[{role:'user',parts:[{text:explanationInstructions+'\n\n'+prompt}]}],
-      generationConfig:{temperature:0.2,maxOutputTokens:180}}
+      generationConfig:{temperature:0.2,maxOutputTokens:300}}
   }
   const response=await request(url,{method:'POST',redirect:'error',signal:AbortSignal.timeout(timeout),
     headers,body:JSON.stringify(body)})

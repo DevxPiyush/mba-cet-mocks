@@ -1398,10 +1398,10 @@
     clean = clean.replace(/^\s*(?:explanation|solution)\s*:\s*/i, "");
     if (!clean) return "";
     const sentences = clean.split(/(?<=[.!?])\s+(?=[A-Z])/).filter(Boolean);
-    clean = sentences.slice(0, 2).join(" ").trim();
+    clean = sentences.slice(0, 4).join(" ").trim();
     const words = clean.split(/\s+/);
     if (words.length < 5) return "";
-    return words.length > 45 ? words.slice(0, 45).join(" ").replace(/[,:;]$/, "") + "…" : clean;
+    return words.length > 100 ? words.slice(0, 100).join(" ").replace(/[,:;]$/, "") + "…" : clean;
   }
 
   function savedExplanation(q) {
@@ -1447,7 +1447,7 @@
       const options = Object.entries(q.choiceTexts || {}).map(([letter, value]) => `${letter}: ${value}`).join("\n");
       const tables = [q.table, ...(q.tables || []), ...(q.extraTables || [])].filter(Boolean);
       const data = tables.length ? JSON.stringify(tables) : "None";
-      const prompt = `Explain the correct answer in the simplest words possible, as if teaching a beginner. Give the key reasoning in at most 2 short sentences and 45 words. Show one clear step when useful. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes. Use the supplied data where needed.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
+      const prompt = `Explain the correct answer in clear, simple language for a beginner. Give 3–4 short sentences, up to 100 words. Show the important reasoning steps or calculations in order, and explain briefly why they lead to the correct option. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes. Use the supplied data where needed.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
       const response = await requestCoach(JSON.stringify({prompt, model: "qwen/qwen3.8-27b", mode: "explanation"}), box);
       if (response.status === 429) {
         const wait = Math.max(1, response.seconds || 60);
