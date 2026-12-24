@@ -8,6 +8,7 @@ for(const route of ['account','create-order','verify-payment']){
 }
 assert.ok(config.functions['api/webhook.mjs'])
 assert.ok(config.functions['api/coach.js'])
+assert.ok(existsSync('api/health.js'))
 for(const file of ['auth.js','app.js','index.html','style.css','study.svg','dist/figures'])
  assert.ok(existsSync('public/'+file),'missing public/'+file)
 for(const file of ['papers.js','sectionals.js'])
