@@ -986,6 +986,34 @@ tr:last-child td {
     line-height: 1.55
 }
 
+.explanation-section {
+    margin: 10px 0;
+    padding: 11px 13px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: #fff
+}
+
+.explanation-section h4 {
+    margin: 0 0 5px;
+    font-size: 13px;
+    color: var(--ink)
+}
+
+.explanation-section p,
+.explanation-copy {
+    margin: 0;
+    white-space: pre-wrap
+}
+
+.explanation-trick {
+    background: #fff8e8
+}
+
+.explanation-full {
+    background: #f5f8fc
+}
+
 .leaderboard-page {
     max-width: 1080px
 }

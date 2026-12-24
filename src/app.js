@@ -1388,20 +1388,32 @@
       esc(q.id) + '">Show explanation</button><div class="explanation-output" aria-live="polite"></div>';
   }
 
+  function explanationMarkup(text, q) {
+    const escaped = esc(text);
+    const isQuant = q?.s === "QA";
+    if (!isQuant) return '<div class="explanation-copy">' + escaped + '</div>';
+    const trickMatch = text.match(/(?:quick\s*trick|shortcut|fast\s*method)\s*[:—-]\s*([\s\S]*?)(?=\b(?:full\s*solution|detailed\s*solution|step[- ]by[- ]step)\s*[:—-]|$)/i);
+    const fullMatch = text.match(/(?:full\s*solution|detailed\s*solution|step[- ]by[- ]step)\s*[:—-]\s*([\s\S]*?)(?=\b(?:option\s*A|A\s*[:.)])|$)/i);
+    const optionsMatch = text.match(/((?:(?:option\s*)?[A-E]\s*[:.)—-].*?)(?=\s+(?:option\s*)?[A-E]\s*[:.)—-]|$))+/i);
+    if (!trickMatch && !fullMatch) return '<div class="explanation-copy">' + escaped + '</div>';
+    const block = (title, body, kind) => body ? '<section class="explanation-section explanation-' + kind + '"><h4>' + title + '</h4><p>' + esc(body.trim()) + '</p></section>' : '';
+    let options = optionsMatch?.[1] || '';
+    if (options) options = options.replace(/\s+(?=(?:option\s*)?[A-E]\s*[:.)—-])/gi, '\n');
+    return block('Quick trick', trickMatch?.[1], 'trick') + block('Full solution', fullMatch?.[1] || (!trickMatch ? text : ''), 'full') + (options ? '<section class="explanation-section explanation-options"><h4>Why each option</h4><p>' + esc(options) + '</p></section>' : '');
+  }
+
   function briefExplanation(text) {
     let clean = (text || "").replace(/\r/g, "").split("\n")
       .filter(line => !/source option labels may differ|coaching solution|^\s*(?:source|answer key|key|omissions)\s*:/i.test(line))
-      .map(line => line.replace(/^\s*(?:[-*•]|\d+[.)])\s*/, "").replace(/^\s*#{1,6}\s*/, ""))
+      .map(line => line.replace(/^\s*[-*•]\s*/, "").replace(/^\s*#{1,6}\s*/, ""))
       .join(" ").replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "$1/$2")
       .replace(/\$([^$]+)\$/g, "$1").replace(/\*\*/g, "")
       .replace(/\s+/g, " ").trim();
     clean = clean.replace(/^\s*(?:explanation|solution)\s*:\s*/i, "");
     if (!clean) return "";
-    const sentences = clean.split(/(?<=[.!?])\s+(?=[A-Z])/).filter(Boolean);
-    clean = sentences.slice(0, 4).join(" ").trim();
     const words = clean.split(/\s+/);
     if (words.length < 5) return "";
-    return words.length > 100 ? words.slice(0, 100).join(" ").replace(/[,:;]$/, "") + "…" : clean;
+    return words.length > 500 ? words.slice(0, 500).join(" ").replace(/[,:;]$/, "") + "…" : clean;
   }
 
   function savedExplanation(q) {
@@ -1410,10 +1422,16 @@
     const lines = text.split(/\r?\n/).map(line => line.trim())
       .filter(line => !/^(?:(?:q\d+\s*[–-]\s*)?solution\s*\[[a-e]\]|(?:correct\s+)?(?:answer|option)\s*[:(]?[a-e]\)?\s*[–:-]?|[a-e]\s*\([^)]{1,24}\))\s*$/i.test(line))
       .filter(Boolean);
-    if (lines.length > 14) return "";
+    if (lines.length > 30) return "";
     const sourceLabelsMayDiffer = /source option labels may differ/i.test(text);
     const body = lines.filter(line => !sourceLabelsMayDiffer || !/(?:option|answer)\s*[a-e]\b|solution\s*\[[a-e]\]/i.test(line)).join("\n");
-    return briefExplanation(body);
+    const cleaned = briefExplanation(body);
+    const letters = Object.keys(q.choiceTexts || {});
+    const mentionsEveryOption = letters.length > 1 && letters.every(letter =>
+      new RegExp(`(?:^|\\b)(?:option\\s+)?${letter}(?:\\b|\\s*[:.)])`, "i").test(cleaned)
+    );
+    const hasQuantSections = q.s !== "QA" || /quick\s*trick\s*[:—-]/i.test(cleaned) && /full\s*solution\s*[:—-]/i.test(cleaned);
+    return mentionsEveryOption && hasQuantSections ? cleaned : "";
   }
 
   const explanationCache = new Map();
@@ -1430,13 +1448,13 @@
     const box = btn.parentElement.querySelector(".explanation-output");
     const cached = explanationCache.get(id);
     if (cached) {
-      box.textContent = cached;
+      box.innerHTML = explanationMarkup(cached, q);
       return;
     }
     const saved = savedExplanation(q);
     if (saved) {
       explanationCache.set(id, saved);
-      box.textContent = saved;
+      box.innerHTML = explanationMarkup(saved, q);
       return;
     }
     btn.disabled = true;
@@ -1447,7 +1465,7 @@
       const options = Object.entries(q.choiceTexts || {}).map(([letter, value]) => `${letter}: ${value}`).join("\n");
       const tables = [q.table, ...(q.tables || []), ...(q.extraTables || [])].filter(Boolean);
       const data = tables.length ? JSON.stringify(tables) : "None";
-      const prompt = `Explain the correct answer in clear, simple language for a beginner. Give 3–4 short sentences, up to 100 words. Show the important reasoning steps or calculations in order, and explain briefly why they lead to the correct option. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes. Use the supplied data where needed.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
+      const prompt = `Write a clear, beginner-friendly explanation for this multiple-choice question. For quantitative questions, structure the answer with exactly these sections: "Quick trick:" (the fastest reliable method, shortcut, or recognition tip; if no genuine shortcut exists, say "Use the full calculation below"), then "Full solution:" (the complete calculation with defined quantities, formula/equation, substitution, intermediate arithmetic, and result). After those, evaluate EVERY provided option A through E separately: state why the correct option is correct and why each other option is wrong, using actual option text and question facts. For numerical distractors, briefly show what value or operation makes each wrong; do not invent a mistake if it cannot be inferred. For verbal and logical reasoning, skip the trick/full-solution sections and explain the key inference or rule, then why each option fits or fails. Keep the explanation concise but complete, avoid unsupported claims, and flag any defensible alternate option or answer-key conflict. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes. Use the supplied data where needed.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
       const response = await requestCoach(JSON.stringify({prompt, model: "qwen/qwen3.8-27b", mode: "explanation"}), box);
       if (response.status === 429) {
         const wait = Math.max(1, response.seconds || 60);
@@ -1458,7 +1476,7 @@
         const explanation = briefExplanation(response.text);
         if (explanation) {
           explanationCache.set(id, explanation);
-          box.textContent = explanation;
+          box.innerHTML = explanationMarkup(explanation, q);
         } else {
           box.textContent = "A clear explanation wasn’t returned. Tap Show explanation to try again.";
         }

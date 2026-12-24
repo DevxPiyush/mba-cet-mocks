@@ -75,7 +75,7 @@ async function complete(prompt,model,token,request,key) {
    }catch{return [502]}
 }
 
-const explanationInstructions='Explain the keyed answer in clear, simple language for a beginner. Use 3–4 short sentences and no more than 100 words. Show the important reasoning steps or calculations in order, and explain briefly why they lead to the correct option. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes. Do not add headings or unrelated calculations.'
+const explanationInstructions='Write a clear, beginner-friendly explanation for the multiple-choice question. For quantitative questions, use exactly these sections: "Quick trick:" (fastest reliable method, shortcut, or recognition tip; if there is no genuine shortcut, say "Use the full calculation below"), then "Full solution:" (complete calculation with defined quantities, formula/equation, substitution, intermediate arithmetic, and result). After those sections, evaluate EVERY provided option separately: state why the correct option is correct and why every other option is wrong, referring to actual option text and question facts. For numerical distractors, briefly show what value or operation makes each wrong; do not invent a mistake if it cannot be inferred. For verbal and logical reasoning, skip the trick/full-solution sections and explain the key inference or rule, then why each option fits or fails. Keep the explanation concise but complete. Avoid unsupported claims and flag any defensible alternate option or answer-key conflict. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes.'
 
 async function callExplanationProvider(provider,prompt,request){
   const timeout=provider.name==='groq'?2200:provider.name==='openai'?3500:4500
@@ -83,18 +83,18 @@ async function callExplanationProvider(provider,prompt,request){
   if(provider.name==='groq'){
     url='https://api.groq.com/openai/v1/chat/completions'
     headers.Authorization='Bearer '+provider.key
-    body={model:'qwen/qwen3.8-27b',max_tokens:250,temperature:0.2,messages:[
+    body={model:'qwen/qwen3.8-27b',max_tokens:700,temperature:0.2,messages:[
       {role:'system',content:explanationInstructions},{role:'user',content:prompt}
     ]}
   }else if(provider.name==='openai'){
     url='https://api.openai.com/v1/responses'
     headers.Authorization='Bearer '+provider.key
-    body={model:'gpt-6-luna',instructions:explanationInstructions,input:prompt,max_output_tokens:250}
+    body={model:'gpt-6-luna',instructions:explanationInstructions,input:prompt,max_output_tokens:700}
   }else{
     url='https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent'
     headers['x-goog-api-key']=provider.key
     body={contents:[{role:'user',parts:[{text:explanationInstructions+'\n\n'+prompt}]}],
-      generationConfig:{temperature:0.2,maxOutputTokens:300}}
+      generationConfig:{temperature:0.2,maxOutputTokens:800}}
   }
   const response=await request(url,{method:'POST',redirect:'error',signal:AbortSignal.timeout(timeout),
     headers,body:JSON.stringify(body)})
