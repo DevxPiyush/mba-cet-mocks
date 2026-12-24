@@ -1532,7 +1532,7 @@
       ...(q.figures || []).map((path, i) => ({label: `Problem figure ${i + 1}`, path})),
       ...Object.entries(q.choiceFigures || {}).map(([letter, path]) => ({label: `Answer choice ${letter}`, path}))
     ].filter(item => item.path && (svg(item.path) || /^figures\/fig-\d{3}-\d+\.webp$/.test(item.path))).slice(0, 8);
-    const output = [];
+    const loaded = [];
     for (const item of refs) {
       try {
         const image = new Image();
@@ -1542,23 +1542,33 @@
           image.onload = resolve;
           image.onerror = () => reject(Error("Figure unavailable"));
         });
-        const scale = Math.min(1, 640 / Math.max(image.naturalWidth, image.naturalHeight));
-        const canvas = document.createElement("canvas");
-        canvas.width = Math.max(1, Math.round(image.naturalWidth * scale));
-        canvas.height = Math.max(1, Math.round(image.naturalHeight * scale));
-        const context = canvas.getContext("2d");
-        if (!context) continue;
-        context.fillStyle = "#fff";
-        context.fillRect(0, 0, canvas.width, canvas.height);
-        context.drawImage(image, 0, 0, canvas.width, canvas.height);
-        output.push({label: item.label, dataUrl: canvas.toDataURL("image/jpeg", 0.68)});
-        if (output.reduce((size, entry) => size + entry.dataUrl.length, 0) > 3000000) {
-          output.pop();
-          break;
-        }
+        loaded.push({label: item.label, image});
       } catch {}
     }
-    return output;
+    if (!loaded.length) return [];
+    const columns = loaded.length === 1 ? 1 : 2;
+    const tileWidth = 480, tileHeight = 360, labelHeight = 34;
+    const rows = Math.ceil(loaded.length / columns);
+    const canvas = document.createElement("canvas");
+    canvas.width = columns * tileWidth;
+    canvas.height = rows * tileHeight;
+    const context = canvas.getContext("2d");
+    if (!context) return [];
+    context.fillStyle = "#fff";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+    context.font = "600 18px system-ui, sans-serif";
+    context.fillStyle = "#172033";
+    loaded.forEach(({label, image}, index) => {
+      const x = (index % columns) * tileWidth, y = Math.floor(index / columns) * tileHeight;
+      context.strokeStyle = "#cbd5e1";
+      context.strokeRect(x + 4, y + 4, tileWidth - 8, tileHeight - 8);
+      context.fillText(label, x + 14, y + 27, tileWidth - 28);
+      const maxWidth = tileWidth - 28, maxHeight = tileHeight - labelHeight - 18;
+      const scale = Math.min(maxWidth / image.naturalWidth, maxHeight / image.naturalHeight);
+      const width = image.naturalWidth * scale, height = image.naturalHeight * scale;
+      context.drawImage(image, x + (tileWidth - width) / 2, y + labelHeight + (maxHeight - height) / 2, width, height);
+    });
+    return [{label: "Labeled question and answer figures", dataUrl: canvas.toDataURL("image/jpeg", 0.76)}];
   }
 
   const explanationCache = new Map();

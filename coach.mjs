@@ -91,8 +91,11 @@ async function callExplanationProvider(provider,prompt,request,images=[]){
   if(provider.name==='groq'){
     url='https://api.groq.com/openai/v1/chat/completions'
     headers.Authorization='Bearer '+provider.key
+    const content=images.length?[{type:'text',text:prompt},...images.map(image=>({
+      type:'image_url',image_url:{url:image.dataUrl}
+    }))]:prompt
     body={model:'qwen/qwen3.8-27b',max_tokens:700,temperature:0.2,messages:[
-      {role:'system',content:explanationInstructions},{role:'user',content:prompt}
+      {role:'system',content:explanationInstructions},{role:'user',content}
     ]}
   }else if(provider.name==='openai'){
     url='https://api.openai.com/v1/responses'
@@ -131,7 +134,7 @@ async function completeExplanation(prompt,keys,request,images=[]){
     {name:'groq',key:keys.groq},
     {name:'openai',key:keys.openai},
     {name:'gemini',key:keys.gemini}
-  ].filter(provider=>provider.key&&(!images.length||provider.name!=='groq'))
+  ].filter(provider=>provider.key)
   if(!providers.length)return [503]
   let retryWait=0
   for(const provider of providers){
