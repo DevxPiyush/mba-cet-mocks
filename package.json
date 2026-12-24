@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
+    "razorpay": "^2.9.9"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "firebase-tools": "^16.0.1"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node scripts/build-static.mjs",
+    "test:accounts": "node scripts/test-accounts.mjs",
+    "test:payments": "node scripts/test-payments.mjs",
+    "test:deploy": "node scripts/deploy-check.mjs"
+  }
+}

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="description" content="MBA CET mock practice built from your question-paper collection">
     <title>CET 150 — Mock Lab</title>
-    <link rel="stylesheet" href="style.css?v=12">
+    <link rel="stylesheet" href="style.css?v=14">
 </head>
 
 <body>
@@ -15,10 +15,22 @@
     </div>
     <div id="toast" role="status"></div>
     <dialog id="modal"></dialog>
-    <script src="papers.js?v=7"></script>
-    <script src="sectionals.js?v=7"></script>
+    <div id="sync-warning" role="alert" hidden></div>
+    <script>
+        // VS Code Live Server serves files only; it cannot serve this app's Firebase/payment APIs.
+        if (location.port === '5500') {
+            document.querySelector('#app').innerHTML = `
+                <main style="min-height:100vh;display:grid;place-items:center;padding:24px;background:#fffaf5;color:#282526;font:16px system-ui,sans-serif">
+                    <section style="max-width:560px;padding:32px;border:1px solid #ded5cc;border-radius:18px;background:white;box-shadow:0 8px 30px #30251a12">
+                        <h1 style="margin-top:0">Start the Mock Lab server</h1>
+                        <p>This page is being opened through Live Server, which cannot run the app’s Firebase or payment APIs.</p>
+                        <p>In the project terminal, run <code>npm start</code>, then open <a href="http://localhost:8080">http://localhost:8080</a>.</p>
+                    </section>
+                </main>`;
+        }
+    </script>
     <script src="question-text.js?v=7"></script>
-    <script src="app.js?v=12"></script>
+    <script src="auth.js?v=15"></script>
 </body>
 
 </html>

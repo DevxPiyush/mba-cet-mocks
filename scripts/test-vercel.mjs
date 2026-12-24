@@ -1,24 +1,25 @@
-import handler from '../api/coach.js'
+import handler from '../api/account.js'
+import {config} from './demo.mjs'
 import assert from 'node:assert/strict'
 const host='mba-cet-mocks.vercel.app'
 const headers={host,origin:'https://'+host,'content-type':'application/json'}
-const body={model:'openai/gpt-oss-120b',prompt:'test'}
-async function call(overrides={}){
- const res={setHeader(){},end(text){this.text=text}}
- await handler({headers,method:'POST',body,...overrides},res)
+async function call(action,body={},overrides={}){
+ const res={headers:{},setHeader(k,v){this.headers[k.toLowerCase()]=v},end(text){this.text=text}}
+ await handler({headers,method:'POST',body:{action,...body},...overrides},res)
  return res
 }
-delete process.env.GROQ_API_KEY
-assert.equal((await call()).statusCode,503)
-process.env.GROQ_API_KEY='test-only'
-global.fetch=async(url,options)=>{
- assert.deepEqual(JSON.parse(options.body).model,body.model)
- return Response.json({choices:[{message:{content:'Plan'}}]})
-}
-assert.equal((await call({method:'GET'})).statusCode,405)
-assert.equal((await call({headers:{...headers,origin:'https://example.org'}})).statusCode,403)
-assert.equal((await call({body:{...body,model:'unsupported'}})).statusCode,400)
-const report=await call()
-assert.equal(report.statusCode,200)
-assert.equal(report.text,'Plan')
-console.log('Vercel handler tests passed')
+const previous={...process.env}
+Object.assign(process.env,{...config,FIREBASE_PROJECT_ID:'demo-cet'})
+try{
+ const configResult=await call('config')
+ assert.equal(configResult.statusCode,200)
+ assert.equal(JSON.parse(configResult.text).projectId,'demo-cet')
+ assert.equal((await call('profile')).statusCode,401)
+ assert.equal((await call('save',{revision:0,progress:{attempts:{}}})).statusCode,401)
+ assert.equal((await call('admin')).statusCode,401)
+ assert.equal((await call('x',{},{method:'GET'})).statusCode,405)
+ assert.equal((await call('config',{},{headers:{...headers,origin:'https://evil.test'}})).statusCode,403)
+ delete process.env.FIREBASE_PROJECT_ID
+ assert.equal((await call('config')).statusCode,503)
+ console.log('Firebase serverless routes passed')
+}finally{for(const key of Object.keys(config))delete process.env[key];Object.assign(process.env,previous)}

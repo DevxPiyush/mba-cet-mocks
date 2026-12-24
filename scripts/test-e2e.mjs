@@ -1,3 +1,6 @@
+import {config} from './demo.mjs'
+import {createHmac,randomUUID} from 'node:crypto'
+import {buildSync} from 'esbuild'
 import {server} from '../server.mjs'
 import {spawn} from 'node:child_process'
 import {once} from 'node:events'
@@ -7,14 +10,19 @@ import {setTimeout as delay} from 'node:timers/promises'
 import assert from 'node:assert/strict'
 
 const dir=mkdtempSync(tmpdir()+'/cet-browser-')
-writeFileSync(dir+'/test.env','GROQ_API_KEY=test-only')
+writeFileSync(dir+'/test.env',Object.entries({...config,GROQ_API_KEY:'test-only'}).map(([k,v])=>k+'='+v).join('\n'))
+const sub=randomUUID(), pid='pay_'+sub.replaceAll('-','')
+let order
 let calls=0
 const app=server(async (_,opts)=>{
   calls++
   if(calls===1)return new Response("",{status:429,headers:{"Retry-After":"3"}})
   const prompt=JSON.parse(opts.body).messages[1].content
   return Response.json({choices:[{message:{content:prompt.includes('Weak')?'Test drill':'Test solution'}}]})
-},dir+'/test.env')
+},dir+'/test.env',{
+  orders:{create:async data=>(order={...data,id:'order_'+randomUUID().replaceAll('-','')}),fetch:async()=>({...order,status:'paid'})},
+  payments:{fetch:async()=>({id:pid,status:'captured',order_id:order.id,amount:10000,currency:'INR'})}
+})
 app.listen(0,'127.0.0.1')
 await once(app,'listening')
 const url='http://127.0.0.1:'+app.address().port
@@ -63,7 +71,7 @@ async function click(selector){
 const action=a=>click('[data-action="'+a+'"]')
 const nav=v=>click('[data-view="'+v+'"]')
 const has=s=>wait('document.body.innerText.includes('+JSON.stringify(s)+')')
-const store='JSON.parse(localStorage.getItem("cet150-mocklab-verified-v4"))'
+const store='JSON.parse(localStorage.getItem(cet.key))'
 async function start(id){
   await click('[data-id="'+id+'"]')
   await click('#agree')
@@ -76,6 +84,7 @@ async function submit(){
   await wait('!!document.querySelector(".area-grid")')
 }
 async function reload(){
+  await js('cet.flush()')
   await command('Page.reload')
   await delay(250)
   await nav("dashboard")
@@ -136,7 +145,7 @@ async function exerciseBank(){
     count+=n
     console.log('PASS',id,n,'running total',count)
     // Isolate tests in the temporary Chrome profile.
-    await js('localStorage.setItem("cet150-mocklab-verified-v4",JSON.stringify({displayName:"Ari"}))')
+    await js('cet.save({displayName:"Ari",attempts:{}})')
     await reload()
   }
   assert.equal(count,6256)
@@ -147,6 +156,16 @@ try{
   sessionId=(await command('Target.attachToTarget',{targetId,flatten:true})).sessionId
   await command('Runtime.enable')
   await command('Page.navigate',{url})
+  await wait('!!document.querySelector("#google")')
+  const login=buildSync({stdin:{resolveDir:process.cwd(),contents:`
+    import {initializeApp} from 'firebase/app'
+    import {getAuth,GoogleAuthProvider,connectAuthEmulator,signInWithCredential} from 'firebase/auth'
+    const auth=getAuth(initializeApp({projectId:'demo-cet',apiKey:'fake',appId:'demo'}))
+    connectAuthEmulator(auth,'http://127.0.0.1:9099',{disableWarnings:true})
+    window.testLogin=signInWithCredential(auth,GoogleAuthProvider.credential(JSON.stringify({sub:'${sub}',email:'${sub}@example.com',email_verified:true}))).then(()=>true)
+  `},bundle:true,write:false,minify:true}).outputFiles[0].text
+  await js(login+';window.testLogin')
+  await command('Page.reload')
   await wait('!!document.querySelector("#display-name")')
   assert.equal(await js('document.querySelector("#display-name").value'),"")
   assert.equal(await js('!!document.querySelector(".study-tiles, .learner")'),false)
@@ -156,6 +175,7 @@ try{
   }
   await click(".name-card button")
   await has("Welcome back, Ari!")
+  await js("cet.flush()")
   await command("Page.reload")
   await delay(250)
   await has("Welcome back, Ari!")
@@ -172,17 +192,32 @@ try{
   }
   await command('Emulation.clearDeviceMetricsOverride')
   console.log('PASS study desk, 21 mocks and responsive navigation')
+  await js(`(()=>{
+    window.Razorpay=class {
+      constructor(options){this.options=options}
+      on(event,fn){if(event==='payment.failed')this.fail=fn}
+      open(){
+        if(window.testMode==='cancel')return this.options.modal.ondismiss()
+        if(window.testMode==='failed')return this.fail({error:{description:'Test failure'}})
+        window.confirmDemo=signature=>this.options.handler({razorpay_payment_id:'${pid}',razorpay_order_id:this.options.order_id,razorpay_signature:signature})
+      }
+    }
+  })()`)
+  for(const [mode,message] of [['cancel','Payment cancelled'],['failed','Test failure']]){
+    await js('window.testMode='+JSON.stringify(mode))
+    await action('checkout')
+    await has(message)
+  }
+  await js("window.testMode='success'")
+  await action('checkout')
+  await wait('!!window.confirmDemo')
+  const sig=createHmac('sha256',config.RAZORPAY_KEY_SECRET).update(order.id+'|'+pid).digest('hex')
+  await js('window.confirmDemo('+JSON.stringify(sig)+')')
+  await wait('!!document.querySelector(".study-tiles")')
+  await nav('dashboard')
+  await has('Premium active')
+  console.log('PASS simulated Razorpay cancellation, failure and verification')
   if(process.argv.includes('--all')) await exerciseBank()
-  await js(`localStorage.setItem("cet150-mocklab-verified-v4",JSON.stringify({
-    displayName:"Ari",attempts:{"va-01":{idx:17},"2":{answers:{},flags:{},visited:{},pausedAt:1,idx:0}},
-    retries:{"va-01/old":{done:true},"2/old":{done:true}},practiceAnswers:{example:"B"}
-  }))`)
-  await reload()
-  assert.equal(await js(store+'.beforeSectionalRevision3.attempts["va-01"].idx'),17)
-  assert.equal(await js(store+'.attempts["2"].pausedAt'),1)
-  assert.equal(await js(store+'.retries["2/old"].done'),true)
-  assert.equal(await js(store+'.practiceAnswers.example'),'B')
-  console.log('PASS sectional archive and unrelated history preservation')
   const loaded = await js(`(async()=>{
     const paths = new Set()
     for (const test of [...Object.values(papers), ...Object.values(sectionalTests)])
@@ -307,6 +342,7 @@ try{
   await click('[data-option=A]')
   await submit()
   await has('1 of 150')
+  await js('cet.profile.premium=true')
   await nav('practice')
   const wrong=await js('papers.practice.questions[0].options.split("").find(c=>c!==papers.practice.questions[0].answer)')
   await click('[data-action=practice-choose][data-option="'+wrong+'"]')

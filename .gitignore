@@ -4,3 +4,14 @@
 .vercel/
 
 /.local-backups/
+
+/node_modules/
+
+.env.*
+!.env.example
+
+.firebase/
+*-debug.log
+*firebase-adminsdk*.json
+
+/auth.js

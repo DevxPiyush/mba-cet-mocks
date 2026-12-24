@@ -2768,3 +2768,8 @@ body:not(.classic-exam) .library .mockcard {padding:16px;box-shadow:2px 3px #302
 .name-card input:focus {outline:3px solid #ffab89;outline-offset:2px}
 .name-card small {color:#70574a}
 .name-card button {padding:14px}
+.payment-row {display:flex;flex-wrap:wrap;align-items:center;gap:14px;font-weight:600}
+.payment-row span {overflow-wrap:anywhere;flex:1 1 230px}
+#sync-warning {position:fixed;bottom:10px;left:5%;width:90%;background:#ffeeae;color:#302525;z-index:1000;padding:10px;border:2px solid;border-radius:10px}
+.student-row {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;border-top:1px solid #ddd;padding:10px 0}
+.library .libpanel {overflow-wrap:anywhere}

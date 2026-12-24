@@ -1,5 +1,23 @@
 {
   "buildCommand": "node scripts/build-static.mjs",
   "outputDirectory": "public",
-  "functions": { "api/coach.js": { "maxDuration": 60 } }
+  "outputDirectory": "public",
+  "functions": {
+    "api/account.js": {
+      "includeFiles": "{dist/data/*.json,add_on/sectional-data/*.json}"
+    },
+    "api/create-order.js": {
+      "includeFiles": "{dist/data/*.json,add_on/sectional-data/*.json}"
+    },
+    "api/verify-payment.js": {
+      "includeFiles": "{dist/data/*.json,add_on/sectional-data/*.json}"
+    },
+    "api/webhook.mjs": {
+      "includeFiles": "{dist/data/*.json,add_on/sectional-data/*.json}",
+      "maxDuration": 10
+    },
+    "api/coach.js": {
+      "maxDuration": 60
+    }
+  }
 }

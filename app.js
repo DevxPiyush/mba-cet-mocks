@@ -11,7 +11,7 @@
     short = { LR: "Logical", AR: "Abstract", QA: "Quant", VA: "Verbal" },
     quotas = { LR: 60, AR: 10, QA: 40, VA: 40 },
     sections = Object.keys(names);
-  const key = "cet150-mocklab-verified-v4";
+  const {profile:student,key} = window.cet;
   let store = {
     attempts: {},
     customKeys: {},
@@ -19,20 +19,8 @@
     minutes: 120,
     mode: "modern",
   };
-  try {
-    let saved = localStorage.getItem(key);
-    if (saved) {
-      Object.assign(store, JSON.parse(saved));
-    } else {
-      let prior = JSON.parse(
-        localStorage.getItem("cet150-mocklab-clean-v2") || "{}",
-      );
-      store.mode = prior.mode || "modern";
-      store.attempts = Object.fromEntries(
-        Object.entries(prior.attempts || {}).filter(([id]) => Number(id) <= 11),
-      );
-    }
-  } catch {}
+  Object.assign(store,cet.state);
+  const unlocked=id=>student.premium || String(id)==='1' || /^(lr|qa|va|ar)-01$/.test(id);
   // Revision 3 reuses test IDs with different questions. Archive and reset
   // only sectional progress in the same atomic save as the revision marker.
   if (store.sectionalRevision !== 3) {
@@ -75,13 +63,7 @@
   const fmt = (n) => Number(n).toLocaleString("en-IN");
   const pad = (n) => String(n).padStart(2, "0");
   const answer = (q) => q.answer || store.customKeys[q.id] || null;
-  function save() {
-    try {
-      localStorage.setItem(key, JSON.stringify(store));
-    } catch (e) {
-      notify("Progress storage is full or unavailable. Keep this tab open.");
-    }
-  }
+  function save() { cet.save(store); }
   function notify(s) {
     toastEl.textContent = s;
     toastEl.style.display = "block";
@@ -231,8 +213,8 @@
     input.focus({preventScroll:true});
   }
 
-  const learner = () => esc(store.displayName);
-  const profile = () => `<button class="learner" data-action="rename" title="Edit display name"><i>${esc(Array.from(store.displayName)[0])}</i>${learner()} <span>⌄</span></button>`;
+  const learner = () => esc(store.displayName || student.email.split('@')[0]);
+  const profile = () => `<button class="learner" data-action="account" title="Account and payments"><i>${esc(Array.from(store.displayName)[0])}</i>${learner()} <span>⌄</span></button>`;
   const drawings = [
     // Stopwatch
     '<g transform="rotate(-12 50 50)"><path d="M45 26V13h10v13M68 30l9-10 7 7-10 10"/><rect x="37" y="6" width="26" height="11" rx="4" fill="#ffcb56"/><circle cx="50" cy="56" r="36"/><circle cx="50" cy="56" r="28" fill="#ffe1d9"/><path d="M50 34v5m22 17h-5M28 56h5m17 22v-5M50 56l13-12"/><circle cx="50" cy="56" r="4" fill="#ff624f"/></g>',
@@ -248,7 +230,7 @@
     const tiles = [
       ["dashboard","Mocks",done(meta.mocks)+" / "+meta.mocks.length+" completed","#ff806c"],
       ["sectionals","Sectionals",done(Object.values(sectionalTests))+" / "+Object.keys(sectionalTests).length+" completed","#ffcf69"],
-      ["practice","Practice",Object.keys(store.practiceAnswers).length+" / "+papers.practice.questions.length+" tried","#83c9a5"],
+      ["practice","Practice",student.premium?Object.keys(store.practiceAnswers).length+" / "+papers.practice.questions.length+" tried":"Premium · ₹100","#83c9a5"],
       ["revision","Revision",mistakes().filter(r=>!r.done).length+" to revisit","#b8a4ed"]
     ];
     return `<main class="study">
@@ -265,6 +247,131 @@
   }
 
   const backToDesk = '<button class="backdesk" data-action="nav" data-view="study" aria-label="Back to study desk">←</button>';
+  let checkoutScript, pendingPayment, checkoutBusy = false, verifiedPayment;
+  function loadCheckout() {
+    if (window.Razorpay) return Promise.resolve();
+    if (!checkoutScript) checkoutScript = new Promise((resolve,reject)=>{
+      const script = document.createElement("script");
+      script.src = "https://checkout.razorpay.com/v1/checkout.js";
+      script.onload = resolve;
+      script.onerror = () => {
+        script.remove();
+        checkoutScript = null;
+        reject(Error("Checkout could not load. Check your connection."));
+      };
+      document.head.append(script);
+    });
+    return checkoutScript;
+  }
+
+  async function paymentPost(route,body) {
+    const response = await cet.authorized("/api/"+route,{
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body:JSON.stringify(body), signal:AbortSignal.timeout(30000)
+    });
+    const result = await response.json().catch(()=>null);
+    if (!response.ok || !result) throw Error(result?.error || "Use the Node server or deployed site for checkout.");
+    return result;
+  }
+
+  function checkoutLabel() {
+    return verifiedPayment ? "Payment verified" : checkoutBusy ? "Please wait…" :
+      pendingPayment ? "Check payment" : "Pay ₹100";
+  }
+
+  function checkoutStatus(message,busy=false) {
+    checkoutBusy = busy;
+    const button = document.querySelector('[data-action="checkout"]');
+    if (!button) return;
+    button.textContent = checkoutLabel();
+    button.disabled = busy || !!verifiedPayment;
+    document.querySelector("#payment-status").textContent = message;
+  }
+
+  async function confirmPayment() {
+    checkoutStatus("Verifying payment…",true);
+    try {
+      const result = await paymentPost("verify-payment",pendingPayment);
+      if (!result.success || result.payment_id !== pendingPayment.razorpay_payment_id)
+        throw Error("Payment could not be verified.");
+      verifiedPayment = result.payment_id;
+      pendingPayment = null;
+      checkoutStatus("₹100 payment verified · "+verifiedPayment);
+      if(await cet.flush())location.reload();
+    } catch (error) {
+      checkoutStatus(error.message+" Check payment again before retrying checkout. Reference "+pendingPayment.razorpay_payment_id);
+    }
+  }
+
+  async function checkout() {
+    if (checkoutBusy || verifiedPayment || student.premium || student.blocked) return;
+    if (pendingPayment) return confirmPayment();
+    checkoutStatus("Preparing checkout…",true);
+    try {
+      const order = await paymentPost("create-order",{amount:10000,currency:"INR"});
+      await loadCheckout();
+      let failed = false;
+      const popup = new window.Razorpay({
+        key:order.key_id, order_id:order.order_id, amount:order.amount, currency:order.currency,
+        name:"CET 150",description:"Mock Lab · One-time payment",theme:{color:"#cb282e"},
+        retry:{enabled:false},
+        modal:{ondismiss:()=>{
+          if (!pendingPayment && !verifiedPayment && !failed) checkoutStatus("Payment cancelled.");
+        }},
+        handler:({razorpay_payment_id,razorpay_order_id,razorpay_signature})=>{
+          if (razorpay_order_id !== order.order_id) return checkoutStatus("Order mismatch. Contact support before paying again.");
+          pendingPayment = {razorpay_payment_id,razorpay_order_id,razorpay_signature};
+          confirmPayment();
+        }
+      });
+      popup.on("payment.failed",response=>{
+        failed = true;
+        checkoutStatus(response.error?.description || "Payment failed. Please try again.");
+      });
+      popup.open();
+    } catch (error) {
+      checkoutStatus(error.message);
+    }
+  }
+
+  function paymentRow(){
+    const label=student.test?"Test mode · No real charges":"One-time payment";
+    return `<div class="payment-row">
+      ${student.premium?'<strong>✓ Premium active</strong>':student.blocked?'<strong>Access paused. Contact support.</strong>':
+        `<button class="primary" data-action="checkout" ${checkoutBusy||verifiedPayment?'disabled':''}>${checkoutLabel()}</button>`}
+      <span id="payment-status" role="status">${label}</span>
+      <button class="secondary" data-action="account">Account & payments</button>
+    </div>`;
+  }
+
+  function renderAccount(){
+    app.innerHTML=`<main class="library">
+      <div class="deskbar">${backToDesk}<h1>My account</h1><button class="secondary" data-action="logout">Sign out</button></div>
+      <section class="libpanel"><h2>${learner()}</h2><p>${esc(student.email)}</p>
+      <button class="secondary" data-action="rename">Edit name</button>
+      <button class="secondary" data-action="refresh-account">Refresh access</button></section>
+      <section class="libpanel"><h2>CET 150 Premium</h2>
+      <p>₹100 once for all 21 mocks, 80 sectionals, extra practice and AI coaching. Free access includes Mock 01 and the first test in each subject.</p>
+      ${paymentRow()}</section>
+      <section class="libpanel"><h2>Payment history</h2>
+      ${student.history.map(o=>`<p>${esc(new Date(o.created_at).toLocaleDateString())} · ₹${o.amount/100} · ${esc(o.status==='created'?'Not confirmed':o.status)} · ${esc(o.payment_id||o.order_id)}</p>`).join("")||'<p>No orders yet.</p>'}</section>
+      ${student.admin?'<section class="libpanel" id="students">Loading students…</section>':''}
+    </main>`;
+    if(student.admin)loadAdmin();
+  }
+
+  async function loadAdmin(update={}){
+    const panel=document.querySelector('#students');
+    try{
+      const {students,sales}=await cet.account('admin',update);
+      panel.innerHTML=`<h2>Admin · ${student.test?'Test mode':'Live'}</h2>
+        <p>${students.length} students · ${new Set(sales.map(s=>s.uid)).size} paying · ₹${fmt(sales.reduce((n,s)=>n+s.amount,0)/100)} gross</p>
+        ${students.map(s=>`<div class="student-row"><span>${esc(s.email)} · ${s.premium?'Premium':'Free'}
+        ${sales.filter(p=>p.uid===s.id).map(p=>`<small> · ₹${p.amount/100} · ${esc(p.payment_id)}</small>`).join("")}</span>
+        ${s.id===student.id?'Admin':`<button class="secondary" data-action="access" data-user="${esc(s.id)}" data-enable="${!s.premium}">${s.premium?'Revoke':'Grant'} premium</button>`}</div>`).join("")}`;
+    }catch(error){panel.textContent=error.message;}
+  }
+
   function library(full) {
     const groups = [null,...sections].map(s=>s ? Object.values(sectionalTests).filter(t=>t.subject===s) : meta.mocks);
     const currentGroup = full ? 0 : sections.indexOf(subject)+1;
@@ -277,6 +384,7 @@
       <div class="deskbar">${backToDesk}<h1>${full?"Mocks":"Sectionals"}</h1>${profile()}</div>
       <section class="libpanel libintro"><i>✎</i><div><h2>MAH MBA CET 2027</h2>Review your answers and track progress after each test.</div>
       <div class="modes">${["modern","classic"].map(m=>`<button data-action="prefer" data-mode="${m}" aria-pressed="${store.mode===m}">${m==="modern"?"Modern":"Classic"}</button>`).join("")}</div></section>
+      ${paymentRow()}
       <section class="libpanel"><div class="librow"><div class="libtabs">${groups.map((list,i)=>{
         const s=sections[i-1];
         return `<button ${i?`data-action="subject" data-section="${s}"${i===1?' data-view="sectionals"':''}`:'data-action="nav" data-view="dashboard"'} aria-pressed="${i===currentGroup}"><strong>${list.filter(t=>attempt(t.id)?.finished).length}</strong> / ${list.length}<br>${i?short[s]:"Full length"}</button>`;
@@ -290,7 +398,7 @@
         return `<article class="mockcard"><div class="mocktop"><b>${full?"Full length "+pad(t.id):testName(t.id)}</b><small>${a?.finished?"✓ Completed":a?"In progress":full?(t.keyed===150?"Scored":"Partial key"):esc(t.level)}</small></div>
         <dl>${[["Time",full?"2 hours":t.minutes+" min"],["Questions",total],...(full?sections.map(s=>[short[s],quotas[s]]):[["Section",short[subject]]])].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
         ${a?`<small>${counts(a).answered}/${total} answered · ${counts(a).flagged} marked</small>`:""}
-        <button class="full ${a?.finished?'secondary':'primary'}" data-id="${t.id}" data-action="${a?.finished?'result':a?'resume':'start'}">${a?.finished?'View results':a?'Resume':'▶ Start'}</button></article>`;
+        ${!unlocked(t.id)?'<button class="secondary full" data-action="account">Premium · Unlock</button>':`<button class="full ${a?.finished?'secondary':'primary'}" data-id="${t.id}" data-action="${a?.finished?'result':a?'resume':'start'}">${a?.finished?'View results':a?'Resume':'▶ Start'}</button>`}</article>`;
       }).join("")||'<div class="empty">No tests in this category.</div>'}</div></section></main>`;
   }
   function areaStats(a,qs) {
@@ -332,7 +440,7 @@
       });
     }
     for(const [id,a] of Object.entries(store.attempts)) {
-      if(a.finished) collect(id,data(id),a.answers);
+      if(a.finished && unlocked(id)) collect(id,data(id),a.answers);
     }
     collect("practice",papers.practice.questions,store.practiceAnswers);
     return items;
@@ -373,10 +481,7 @@
     test.questions?.forEach(examText.prepare);
   }
 
-  function data(id) {
-    const questions = (sectionalTests[id] || papers["mock-" + pad(id)]).questions;
-    return questions;
-  }
+  function data(id) { return (sectionalTests[id] || papers["mock-" + pad(id)]).questions; }
   async function statsFor(id) {
     let a = attempt(id),
       qs = await data(id),
@@ -423,7 +528,7 @@
   }
   async function history() {
     let done = Object.entries(store.attempts)
-      .filter(([id, a]) => a.finished)
+      .filter(([id, a]) => a.finished && unlocked(id))
       .sort((a, b) => b[1].finished - a[1].finished);
     let result = await Promise.all(
       done.map(async ([id, a]) => ({ id, a, s: await statsFor(id) })),
@@ -487,6 +592,7 @@
     if (view === "study") app.innerHTML = study();
     else if (view === "dashboard") app.innerHTML = library(true);
     else if (view === "sectionals") app.innerHTML = library(false);
+    else if (view === "account") renderAccount();
     else if (view === "revision") renderRevision();
     else if (view === "practice") renderPractice();
     else if (view === "history") history();
@@ -499,7 +605,7 @@
     } else if (view === "result") resultPage(current);
   }
   function setView(v) {
-    view = v;
+    view = v==="practice"&&!student.premium?"account":v;
     applyMode();
     render();
     window.scrollTo(0, 0);
@@ -1318,7 +1424,7 @@
       if (!box.isConnected) return {};
       box.textContent = "Waiting for Groq’s response…";
       deferCoach(key, 3);
-      const response = await fetch("/api/coach", {
+      const response = await cet.authorized("/api/coach", {
         method:"POST", redirect:"error", signal:AbortSignal.timeout(60000),
         headers:{"Content-Type":"application/json"}, body
       });
@@ -1350,6 +1456,7 @@
   }
 
   async function runAI(btn, question = null) {
+    if(!student.premium){notify("AI coaching is available with Premium.");return;}
     const box = question ? btn.parentElement.querySelector(".steps") : document.querySelector("#ai-coaching");
     if(location.protocol==="file:"){
       box.textContent="Start node server.mjs and open http://127.0.0.1:8080 for AI analysis.";
@@ -1415,8 +1522,21 @@
       id = sectionalTests[btn.dataset.id]?.id ?? Number(btn.dataset.id);
     try {
       switch (a) {
-                case "rename": {
-          const name = window.prompt("Display name on this device", store.displayName);
+        case "account": setView("account");break;
+        case "logout": await cet.logout();break;
+        case "refresh-account": if(await cet.flush())location.reload();break;
+        case "access":
+          if(confirm("Change premium access for this student?")){
+            btn.disabled=true;
+            try{await loadAdmin({userId:btn.dataset.user,enabled:btn.dataset.enable==="true"});}
+            finally{btn.disabled=false;}
+          }
+          break;
+        case "checkout":
+          await checkout();
+          break;
+        case "rename": {
+          const name = window.prompt("Display name", store.displayName || student.email.split("@")[0]);
           if(name?.trim()) { store.displayName=name.trim().slice(0,18); save(); render(); }
           break;
         }
@@ -1673,12 +1793,11 @@
   try {
     meta = papers.manifest;
     for (let [id, a] of Object.entries(store.attempts)) {
-      if (!a.finished && !a.pausedAt && a.deadline <= Date.now()) {
+      if (unlocked(id) && !a.finished && !a.pausedAt && a.deadline <= Date.now()) {
         a.finished = a.deadline;
         a.auto = true;
       }
     }
-    save();
     render();
   } catch (e) {
     app.innerHTML =
