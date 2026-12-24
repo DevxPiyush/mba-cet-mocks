@@ -528,18 +528,34 @@
     }
     return res;
   }
-  function performanceGroups(result, field) {
+  let topicMap;
+  async function getTopicMap() {
+    if (topicMap) return topicMap;
+    try { topicMap = await fetch('topic-map.json').then(r => r.ok ? r.json() : { rules: {} }); }
+    catch { topicMap = { rules: {} }; }
+    return topicMap;
+  }
+  function inferredTopic(q, rules) {
+    if (q.s === 'AR') return names.AR;
+    if (q.topic) return q.topic;
+    const text = `${q.prompt || ''} ${q.contextText || ''}`.toLowerCase();
+    for (const rule of rules[q.s] || []) {
+      try { if (new RegExp(rule.match, 'i').test(text)) return rule.topic; } catch {}
+    }
+    return names[q.s] || 'Other';
+  }
+  function performanceGroups(result, field, rules) {
     const groups = new Map();
     for (const { id, a } of result) {
       const qs = data(id);
       for (const q of qs) {
-        const label = field === "subject" ? names[q.s] : (q.topic || "Unlabelled");
+        const label = field === "subject" ? names[q.s] : inferredTopic(q, rules);
         const item = groups.get(label) || { label, correct: 0, wrong: 0, total: 0, ms: 0, timed: 0 };
         const key = answer(q), pick = a.answers?.[q.id];
-        if (key) {
+        if (key && pick) {
           item.total++;
           if (pick === key) item.correct++;
-          else if (pick) item.wrong++;
+          else item.wrong++;
         }
         if (a.timeBy?.[q.id] > 0) { item.ms += a.timeBy[q.id]; item.timed++; }
         groups.set(label, item);
@@ -552,8 +568,8 @@
   }
   function insightTable(items, label) {
     if (!items.length) return '<p>Not enough recorded data yet.</p>';
-    return '<div class="table-wrap"><table><thead><tr><th>' + label + '</th><th>Accuracy</th><th>Avg time</th><th>Graded</th></tr></thead><tbody>' +
-      items.map(x => '<tr><td>' + esc(x.label) + '</td><td>' + x.accuracy + '%</td><td>' + (x.avgMs ? duration(x.avgMs) : '—') + '</td><td>' + x.total + '</td></tr>').join('') +
+    return '<div class="table-wrap"><table><thead><tr><th>' + label + '</th><th>Accuracy</th><th>Wrong</th><th>Avg time</th><th>Answered</th></tr></thead><tbody>' +
+      items.map(x => '<tr><td>' + esc(x.label) + '</td><td>' + x.accuracy + '%</td><td>' + x.wrong + '</td><td>' + (x.avgMs ? duration(x.avgMs) : '—') + '</td><td>' + x.total + '</td></tr>').join('') +
       '</tbody></table></div>';
   }
   function studyPlan(subjects, topics, comparison) {
@@ -562,7 +578,7 @@
     const topic = topics[0];
     const recs = [
       `Start with ${weakest.label}: ${weakest.accuracy}% accuracy across ${weakest.total} graded questions. Do a focused 20 minute set, then review every miss.`,
-      topic && topic.label !== 'Unlabelled' ? `Next, revise ${topic.label} (${topic.accuracy}% accuracy). Retry missed questions before moving on.` : 'Use Revision to retry your missed questions before taking another mock.',
+      topic ? `Next, revise ${topic.label} (${topic.wrong} wrong from ${topic.total} answered). Retry missed questions before moving on.` : 'Use Revision to retry your missed questions before taking another mock.',
       slowest && slowest.label !== weakest.label ? `For speed, practise ${slowest.label}: average recorded time is ${duration(slowest.avgMs)} per question.` : (comparison ? `In your latest mock, accuracy changed ${comparison.accDelta >= 0 ? '+' : ''}${comparison.accDelta} points and average time changed ${comparison.timeDelta >= 0 ? '+' : ''}${duration(Math.abs(comparison.timeDelta) * 1000)} per question.` : 'Take another mock when ready; compare accuracy and pace here afterward.')
     ];
     return '<ol class="study-plan">' + recs.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol>';
@@ -587,8 +603,10 @@
       const p = metric(previous), n = metric(latest);
       comparison = { previous, latest, accDelta: Math.round(n.acc-p.acc), timeDelta: Math.round(n.time-p.time) };
     }
-    const subjects = performanceGroups(result, 'subject');
-    const topics = performanceGroups(result, 'topic');
+    const topicData = await getTopicMap();
+    if (view !== 'history') return;
+    const subjects = performanceGroups(result, 'subject', topicData.rules || {});
+    const topics = performanceGroups(result, 'topic', topicData.rules || {}).filter(x => x.wrong > 0);
     app.innerHTML =
       header("history") +
       '<main class="page"><div class="sectionhead" style="margin-top:0"><div><h2>Performance</h2><p>Your completed tests, graded accuracy and attempts.</p></div></div>' +
@@ -618,7 +636,7 @@
             "Among graded attempts",
           ) +
           '</div><section class="panel" style="margin-top:20px"><h2>By subject</h2>' + insightTable(subjects, 'Subject') + '</section>' +
-          '<section class="panel" style="margin-top:16px"><h2>By question type</h2>' + insightTable(topics, 'Topic') + '</section>' +
+          '<section class="panel" style="margin-top:16px"><h2>Wrong answers by topic</h2>' + insightTable(topics, 'Topic') + '</section>' +
           '<section class="panel" style="margin-top:16px"><h2>Mock comparison</h2>' + (comparison ? '<p>Mock ' + esc(comparison.previous.id) + ' → Mock ' + esc(comparison.latest.id) + '</p><div class="cards4">' + blockStat('Accuracy change', (comparison.accDelta >= 0 ? '+' : '') + comparison.accDelta + ' pts', 'Latest vs previous full mock') + blockStat('Avg time change', (comparison.timeDelta >= 0 ? '+' : '−') + duration(Math.abs(comparison.timeDelta)*1000), 'Per question; lower is faster') + blockStat('Latest score', comparison.latest.s.correct + '/' + comparison.latest.s.keyed, 'Known answer keys') + '</div>' : '<p>Complete two full mocks to compare accuracy and pace.</p>') + '</section>' +
           '<section class="panel" style="margin-top:16px"><h2>Your next study steps</h2>' + studyPlan(subjects, topics, comparison) + '</section>' +
           '<div class="table-wrap" style="margin-top:20px"><table><thead><tr><th>Test</th><th>Completed</th><th>Attempted</th><th>Known score</th><th>Pending keys</th><th></th></tr></thead><tbody>' +

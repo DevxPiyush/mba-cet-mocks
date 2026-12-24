@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "rules": {
+    "LR": [
+      {"topic":"Seating arrangement","match":"\\b(seat|seating|sitting|around a (?:circular|rectangular)|row of (?:people|persons))\\b"},
+      {"topic":"Puzzles","match":"\\b(floor|building|apartment|box|schedule|distribution|arrangement)\\b"},
+      {"topic":"Coding-decoding","match":"\\b(code|coded|coding|decode|decoding|translated from an artificial language)\\b"},
+      {"topic":"Directions","match":"\\b(direction|north|south|east|west|anti-clockwise|clockwise)\\b"},
+      {"topic":"Blood relations","match":"\\b(father|mother|brother|sister|son|daughter|uncle|aunt|nephew|niece|family tree|related to)\\b"},
+      {"topic":"Syllogisms","match":"\\b(conclusion|conclusions|statements? (?:are|follow)|all .* are|some .* are|none .* are)\\b"},
+      {"topic":"Series","match":"\\b(series|sequence|next (?:number|letter|term)|missing term|letter pattern)\\b"},
+      {"topic":"Analogy","match":"\\b(analogy|relationship|related pair|same relation)\\b"},
+      {"topic":"Classification","match":"\\b(odd (?:one|man|figure)|different from the other|does not belong)\\b"},
+      {"topic":"Ranking and order","match":"\\b(rank|position|taller|shorter|older|younger|left of|right of)\\b"},
+      {"topic":"Clocks and calendars","match":"\\b(clock|calendar|birthday|day of the week|what day)\\b"},
+      {"topic":"Critical reasoning","match":"\\b(assumption|argument|inference|strengthen|weaken|cause and effect|statement and conclusion)\\b"},
+      {"topic":"Data sufficiency","match":"\\b(data sufficiency|is the information .* sufficient|which statement is sufficient)\\b"}
+    ],
+    "QA": [
+      {"topic":"Data interpretation","match":"\\b(chart|table|graph|bar diagram|pie chart|line graph|data given below)\\b"},
+      {"topic":"Probability","match":"\\b(probability|chance|randomly selected|骰)\\b"},
+      {"topic":"Permutations and combinations","match":"\\b(permutation|combination|arrange .* ways|select .* ways)\\b"},
+      {"topic":"Geometry","match":"\\b(triangle|circle|angle|parallel|quadrilateral|polygon|diagonal)\\b"},
+      {"topic":"Mensuration","match":"\\b(area|perimeter|volume|surface area|radius|diameter)\\b"},
+      {"topic":"Algebra","match":"\\b(equation|simplify|expression|value of x|quadratic|polynomial|inequality)\\b"},
+      {"topic":"Number system","match":"\\b(remainder|divisible|prime number|integer| HCF| LCM|factors?)\\b"},
+      {"topic":"Percentages","match":"\\b(percent|percentage|discount|increase|decrease)\\b"},
+      {"topic":"Profit, loss and interest","match":"\\b(profit|loss|selling price|cost price|interest|principal)\\b"},
+      {"topic":"Ratio and proportion","match":"\\b(ratio|proportion|divided in the ratio)\\b"},
+      {"topic":"Time, speed and distance","match":"\\b(speed|distance|train|km per hour|journey|upstream|downstream)\\b"},
+      {"topic":"Time and work","match":"\\b(work(?:er|man|men)?|pipes? and cistern|complete the work|days to finish)\\b"},
+      {"topic":"Averages and mixtures","match":"\\b(average|mean|mixture|alligation)\\b"}
+    ],
+    "VA": [
+      {"topic":"Reading comprehension","match":"\\b(passage|according to the (?:passage|author)|in the context of|blank no\\.)\\b"},
+      {"topic":"Grammar","match":"\\b(grammatically|tense|subject-verb|parts of speech|error in the sentence|correct usage)\\b"},
+      {"topic":"Vocabulary","match":"\\b(synonym|antonym|meaning of the word|closest in meaning|opposite in meaning)\\b"},
+      {"topic":"Para jumbles","match":"\\b( arrange the sentences|logical order of the sentences|rearrange the following)\\b"},
+      {"topic":"Sentence correction","match":"\\b(improve the sentence|correct the sentence|replacement for the underlined)\\b"},
+      {"topic":"Idioms and phrases","match":"\\b(idiom|phrase|means the same as)\\b"},
+      {"topic":"Fill in the blanks","match":"\\b(fill in the blank|appropriate word to fill|blanks? .* numbered)\\b"}
+    ]
+  }
+}

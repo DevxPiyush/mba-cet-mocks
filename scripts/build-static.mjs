@@ -5,7 +5,7 @@ import './audit-answers.mjs'
 import {buildSync} from 'esbuild'
 import {mkdirSync,copyFileSync,cpSync,rmSync} from 'node:fs'
 mkdirSync('public/dist',{recursive:true})
-for (const file of ['index.html','style.css','study.svg','question-text.js','abstract-explanations.json']) copyFileSync(file,'public/'+file)
+for (const file of ['index.html','style.css','study.svg','question-text.js','abstract-explanations.json','topic-map.json']) copyFileSync(file,'public/'+file)
 copyFileSync('src/app.js','public/app.js')
 cpSync('dist/figures','public/dist/figures',{recursive:true})
 cpSync('add_on/sectional-data/figures','public/add_on/sectional-data/figures',{recursive:true})
