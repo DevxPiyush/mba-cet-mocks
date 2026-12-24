@@ -3,20 +3,20 @@
   "outputDirectory": "public",
   "functions": {
     "api/account.js": {
-      "includeFiles": "{*.mjs,dist/data/*.json,add_on/sectional-data/*.json}"
+      "includeFiles": "{routes.mjs,accounts.mjs,bank.mjs,payments.mjs,coach.mjs,dist/data/*.json,add_on/sectional-data/*.json}"
     },
     "api/create-order.js": {
-      "includeFiles": "{*.mjs,dist/data/*.json,add_on/sectional-data/*.json}"
+      "includeFiles": "{routes.mjs,accounts.mjs,bank.mjs,payments.mjs,coach.mjs,dist/data/*.json,add_on/sectional-data/*.json}"
     },
     "api/verify-payment.js": {
-      "includeFiles": "{*.mjs,dist/data/*.json,add_on/sectional-data/*.json}"
+      "includeFiles": "{routes.mjs,accounts.mjs,bank.mjs,payments.mjs,coach.mjs,dist/data/*.json,add_on/sectional-data/*.json}"
     },
     "api/webhook.mjs": {
-      "includeFiles": "{*.mjs,dist/data/*.json,add_on/sectional-data/*.json}",
+      "includeFiles": "{routes.mjs,accounts.mjs,bank.mjs,payments.mjs,coach.mjs,dist/data/*.json,add_on/sectional-data/*.json}",
       "maxDuration": 10
     },
     "api/coach.js": {
-      "includeFiles": "*.mjs",
+      "includeFiles": "{routes.mjs,accounts.mjs,bank.mjs,payments.mjs,coach.mjs}",
       "maxDuration": 60
     }
   }
