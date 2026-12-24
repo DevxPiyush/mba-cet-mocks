@@ -1,7 +1,6 @@
 {
   "buildCommand": "node scripts/build-static.mjs",
   "outputDirectory": "public",
-  "outputDirectory": "public",
   "functions": {
     "api/account.js": {
       "includeFiles": "{*.mjs,dist/data/*.json,add_on/sectional-data/*.json}"
