@@ -916,7 +916,7 @@
       " <span>of "+questions.length+"</span></h2><span>" +
       names[q.s] +
       " · " +
-      (q.topic ? esc(q.topic)+" · "+esc(q.difficulty) : (q.year || "")+" PYQ") +
+      (q.topic ? esc(q.topic)+" · "+esc(q.difficulty) : "Mock assessment") +
       '</span></div>' +
       (review ? '' : '<button class="switch-layout" data-action="switch-layout">Use ' +
         (modeNow() === "classic" ? "modern" : "classic") + ' view</button>') +
@@ -1019,7 +1019,7 @@
       header("practice") +
       '<main class="page"><div class="sectionhead" style="margin-top:0"><div><h2>Extra practice</h2><p>' +
       practiceList.length +
-      ' additional solved PYQs, not repeated in any full mock.</p></div></div><div class="cards4">' +
+      ' additional questions to sharpen your exam readiness.</p></div></div><div class="cards4">' +
       blockStat(
         "Extra questions",
         practiceList.length,
@@ -1060,8 +1060,7 @@
           "</span></h2><span>" +
           names[q.s] +
           " · " +
-          q.year +
-          " PYQ</span></div><span>" +
+          "Mock practice</span></div><span>" +
           (sel ? "Answered" : "Not answered") +
           '</span></div><div class="question-content">' +
           renderQuestionBody(q) +
