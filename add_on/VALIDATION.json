@@ -1,0 +1,910 @@
+{
+  "requested": 3000,
+  "delivered": 3000,
+  "subjects": {
+    "LR": 1200,
+    "QA": 800,
+    "VA": 800,
+    "AR": 200
+  },
+  "tests": 80,
+  "fully_populated_tests": 80,
+  "shortages": [],
+  "source_counts": {
+    "CET-1000.pdf": 168,
+    "MAH MBA CET Previous Paper 2025 Slot-6 by Cracku.pdf": 91,
+    "MAH-CET Mock Test 7.pdf": 99,
+    "mba-cet-2026-apr-6-shift-2.pdf": 8,
+    "MAH MBA CET Previous Paper 2025 Slot-2 by Cracku.pdf": 65,
+    "MAH MBA CET Previous Paper 2026 Slot-4 by Cracku.pdf": 105,
+    "MAH-CET Mock Test 9.pdf": 123,
+    "MAH MBA CET Previous Paper 2026 Slot-3 by Cracku.pdf": 150,
+    "MAH CET 10th Mar 2024 Slot 3 by Cracku.pdf": 167,
+    "MAH MBA CET Previous Paper 2026 Slot-1 by Cracku.pdf": 107,
+    "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf": 116,
+    "MAH CET 10th Mar 2024 Slot 4 by Cracku.pdf": 135,
+    "mba-cet-2024-extract-a-includes-memory-based.pdf": 8,
+    "MAH-CET Mock Test 8.pdf": 132,
+    "MAH MBA CET Previous Paper 2025 Slot-1 by Cracku.pdf": 127,
+    "MAH MBA CET Previous Paper 2025 Slot-5 by Cracku.pdf": 81,
+    "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf": 11,
+    "mba-cet-2023-slot-4-partial-memory-based.pdf": 15,
+    "mba-cet-2026-apr-7-shift-2.pdf": 36,
+    "Actual-MH-CET-2016.pdf": 53,
+    "MAH MBA CET Previous Paper 2025 Slot-3 by Cracku.pdf": 69,
+    "Actual-MH-CET-2017.pdf": 55,
+    "mba-cet-2021-recall-partial-memory-based.pdf": 14,
+    "MAH-CET Mock Test 5.pdf": 121,
+    "MAH CET 9th Mar 2024 Slot 1 by Cracku.pdf": 95,
+    "mba-cet-2025-apr-3-shift-1.pdf": 49,
+    "mba-cet-2025-apr-1-shift-2.pdf": 45,
+    "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf": 21,
+    "Actual-MH-CET-2018.pdf": 55,
+    "MAH MBA CET Previous Paper 2026 Slot-2 by Cracku.pdf": 30,
+    "MAH-CET Mock Test 3.pdf": 133,
+    "MAH-CET Mock Test 4.pdf": 127,
+    "mba-cet-2024-slot-4-includes-memory-based.pdf": 11,
+    "mba-cet-2026-apr-7-shift-1-memory-based.pdf": 21,
+    "mba-cet-2026-may-9-shift-1-memory-based.pdf": 24,
+    "mba-cet-2024-extract-b-partial-includes-memory-based.pdf": 7,
+    "mba-cet-2026-may-9-shift-2-memory-based.pdf": 2,
+    "mba-cet-2025-apr-2-shift-1.pdf": 30,
+    "Actual-MH-CET-2015.pdf": 61,
+    "Actual-MH-CET-2014.pdf": 46,
+    "mba-cet-2025-apr-1-shift-1-includes-memory-based.pdf": 24,
+    "mba-cet-2026-apr-6-shift-1-includes-memory-based.pdf": 30,
+    "mba-cet-2024-extract-c-includes-memory-based.pdf": 19,
+    "mba-cet-2023-slot-3-partial-memory-based.pdf": 13,
+    "mba-cet-2024-slot-1.pdf": 18,
+    "mba-cet-2023-slot-2-partial-memory-based.pdf": 11,
+    "mba-cet-2025-apr-3-shift-2.pdf": 20,
+    "MAH MBA CET 2026 Quants Expected Questions.pdf": 39,
+    "mba-cet-2020-recall-partial-memory-based.pdf": 5,
+    "mba-cet-2023-slot-1-memory-based.pdf": 6,
+    "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf": 2
+  },
+  "extraction_stats": {
+    "MAH-CET Mock Test 3.pdf": {
+      "questions_detected": 200,
+      "answers_detected": 192,
+      "accepted": 150
+    },
+    "MAH-CET Mock Test 4.pdf": {
+      "questions_detected": 200,
+      "answers_detected": 191,
+      "accepted": 154
+    },
+    "MAH-CET Mock Test 5.pdf": {
+      "questions_detected": 200,
+      "answers_detected": 194,
+      "accepted": 150
+    },
+    "MAH-CET Mock Test 7.pdf": {
+      "questions_detected": 200,
+      "answers_detected": 193,
+      "accepted": 137
+    },
+    "MAH-CET Mock Test 8.pdf": {
+      "questions_detected": 200,
+      "answers_detected": 196,
+      "accepted": 160
+    },
+    "MAH-CET Mock Test 9.pdf": {
+      "questions_detected": 200,
+      "answers_detected": 200,
+      "accepted": 171
+    },
+    "MAH CET 10th Mar 2024 Slot 3 by Cracku.pdf": {
+      "text_accepted": 156,
+      "complete_explicit_groups": 7
+    },
+    "MAH CET 10th Mar 2024 Slot 4 by Cracku.pdf": {
+      "text_accepted": 155,
+      "complete_explicit_groups": 13
+    },
+    "MAH CET 9th Mar 2024 Slot 1 by Cracku.pdf": {
+      "text_accepted": 139,
+      "complete_explicit_groups": 3
+    },
+    "MAH MBA CET Previous Paper 2025 Slot-1 by Cracku.pdf": {
+      "text_accepted": 150,
+      "complete_explicit_groups": 12
+    },
+    "MAH MBA CET Previous Paper 2025 Slot-2 by Cracku.pdf": {
+      "text_accepted": 129,
+      "complete_explicit_groups": 0
+    },
+    "MAH MBA CET Previous Paper 2025 Slot-3 by Cracku.pdf": {
+      "text_accepted": 134,
+      "complete_explicit_groups": 0
+    },
+    "MAH MBA CET Previous Paper 2025 Slot-5 by Cracku.pdf": {
+      "text_accepted": 134,
+      "complete_explicit_groups": 0
+    },
+    "MAH MBA CET Previous Paper 2025 Slot-6 by Cracku.pdf": {
+      "text_accepted": 142,
+      "complete_explicit_groups": 0
+    },
+    "MAH MBA CET Previous Paper 2026 Slot-1 by Cracku.pdf": {
+      "text_accepted": 142,
+      "complete_explicit_groups": 4
+    },
+    "MAH MBA CET Previous Paper 2026 Slot-2 by Cracku.pdf": {
+      "text_accepted": 116,
+      "complete_explicit_groups": 0
+    },
+    "MAH MBA CET Previous Paper 2026 Slot-3 by Cracku.pdf": {
+      "text_accepted": 139,
+      "complete_explicit_groups": 4
+    },
+    "MAH MBA CET Previous Paper 2026 Slot-4 by Cracku.pdf": {
+      "text_accepted": 126,
+      "complete_explicit_groups": 2
+    },
+    "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf": {
+      "questions_detected": 188,
+      "answers_detected": 18,
+      "accepted": 2
+    },
+    "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2024 Slot 1 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2024 Slot 3 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf": {
+      "questions_detected": 200,
+      "answers_detected": 199,
+      "accepted": 156
+    },
+    "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf": {
+      "questions_detected": 38,
+      "answers_detected": 0,
+      "accepted": 0
+    },
+    "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf": {
+      "status": "unparsed answer layout"
+    },
+    "MAH MBA CET 2026 Quants Expected Questions.pdf": {
+      "questions_detected": 50,
+      "answers_detected": 50,
+      "accepted": 41
+    },
+    "CET-1000.pdf": {
+      "questions_detected": 477,
+      "accepted": 176
+    }
+  },
+  "rejected": {
+    "unrecovered table or graph set": 4,
+    "visual or context not dependable": 238,
+    "incomplete group": 8,
+    "exact duplicate group": 534,
+    "near duplicate group": 248
+  },
+  "overlap_existing_mocks_detected": 1085,
+  "unique_fingerprints": 3000,
+  "source_key_validation": "Every included answer is present in the extracted option map; source/coaching answer key match, not independent proof. Prior AI-solved items separately identified.",
+  "diagram_method": "Isolated source diagrams traced to monochrome SVG geometry; no PDF page screenshots. Native HTML table data where reconstructed.",
+  "difficulty_method": "Relative subject-specific complexity bands estimated from source question length, concept, set membership and figure complexity; not psychometrically calibrated. Actual distributions reported per test.",
+  "group_method": "Explicit source ranges allocated atomically; inferred groups screened but not guaranteed complete. Some visual DI sets excluded.",
+  "scanned_sources_not_fully_processed": [
+    "VA 2 (Reading).pdf",
+    "Abstract.pdf",
+    "Quant 2.pdf",
+    "DI DS.pdf",
+    "LR 1 (traditional Logic).pdf",
+    "Quant 1.pdf",
+    "Puzzles.pdf",
+    "LR 2 (Modern Logic).pdf",
+    "LR 3 (verbal reasoning).pdf",
+    "VA 1 (Vocab).pdf"
+  ],
+  "notes": [
+    "No generated filler. Exact normalized prompt/options and same-option near-duplicate checks; paraphrased or different-option duplicates may remain. AR overlap against existing bitmap mock archive not reliably comparable.",
+    "Timers are 42/34/30/8 minutes. Full-mock 5–7 minute review is not additional sectional time.",
+    "Actual topic and difficulty counts differ from target when source supply/complete sets constrain allocation."
+  ],
+  "explanations_present": 2197,
+  "answer_only": 803,
+  "native_table_questions": 1,
+  "svg_figure_questions": 200,
+  "structural_checks": "PASS: counts, unique IDs/fingerprints, valid answer labels, atomic groups, no PDF fallback, valid SVG paths.",
+  "topic_shortfalls": {
+    "LR": {
+      "seating": {
+        "target": 200,
+        "actual": 127,
+        "shortfall": 73
+      },
+      "puzzles": {
+        "target": 200,
+        "actual": 116,
+        "shortfall": 84
+      },
+      "coding": {
+        "target": 100,
+        "actual": 57,
+        "shortfall": 43
+      },
+      "series": {
+        "target": 100,
+        "actual": 77,
+        "shortfall": 23
+      },
+      "blood relation": {
+        "target": 60,
+        "actual": 64,
+        "shortfall": 0
+      },
+      "directions": {
+        "target": 60,
+        "actual": 84,
+        "shortfall": 0
+      },
+      "ranking": {
+        "target": 60,
+        "actual": 45,
+        "shortfall": 15
+      },
+      "syllogism": {
+        "target": 80,
+        "actual": 106,
+        "shortfall": 0
+      },
+      "input/output": {
+        "target": 80,
+        "actual": 29,
+        "shortfall": 51
+      },
+      "inequalities": {
+        "target": 60,
+        "actual": 13,
+        "shortfall": 47
+      },
+      "critical reasoning": {
+        "target": 120,
+        "actual": 130,
+        "shortfall": 0
+      },
+      "miscellaneous/data sufficiency": {
+        "target": 80,
+        "actual": 352,
+        "shortfall": 0
+      }
+    },
+    "QA": {
+      "arithmetic": {
+        "target": 300,
+        "actual": 543,
+        "shortfall": 0
+      },
+      "DI": {
+        "target": 200,
+        "actual": 22,
+        "shortfall": 178
+      },
+      "algebra": {
+        "target": 80,
+        "actual": 10,
+        "shortfall": 70
+      },
+      "number system": {
+        "target": 60,
+        "actual": 83,
+        "shortfall": 0
+      },
+      "geometry": {
+        "target": 60,
+        "actual": 73,
+        "shortfall": 0
+      },
+      "probability/permutation": {
+        "target": 40,
+        "actual": 18,
+        "shortfall": 22
+      },
+      "data sufficiency": {
+        "target": 40,
+        "actual": 28,
+        "shortfall": 12
+      },
+      "series": {
+        "target": 20,
+        "actual": 23,
+        "shortfall": 0
+      }
+    },
+    "VA": {
+      "RC": {
+        "target": 240,
+        "actual": 258,
+        "shortfall": 0
+      },
+      "grammar": {
+        "target": 120,
+        "actual": 49,
+        "shortfall": 71
+      },
+      "sentence correction": {
+        "target": 80,
+        "actual": 111,
+        "shortfall": 0
+      },
+      "vocabulary": {
+        "target": 80,
+        "actual": 90,
+        "shortfall": 0
+      },
+      "para jumbles": {
+        "target": 80,
+        "actual": 16,
+        "shortfall": 64
+      },
+      "fill blanks": {
+        "target": 60,
+        "actual": 71,
+        "shortfall": 0
+      },
+      "cloze": {
+        "target": 60,
+        "actual": 0,
+        "shortfall": 60
+      },
+      "idioms": {
+        "target": 40,
+        "actual": 56,
+        "shortfall": 0
+      },
+      "miscellaneous": {
+        "target": 40,
+        "actual": 149,
+        "shortfall": 0
+      }
+    },
+    "AR": {
+      "figure series": {
+        "target": 60,
+        "actual": 99,
+        "shortfall": 0
+      },
+      "analogy": {
+        "target": 40,
+        "actual": 26,
+        "shortfall": 14
+      },
+      "odd figure": {
+        "target": 40,
+        "actual": 19,
+        "shortfall": 21
+      },
+      "missing figure": {
+        "target": 20,
+        "actual": 13,
+        "shortfall": 7
+      },
+      "rotation/reflection": {
+        "target": 20,
+        "actual": 16,
+        "shortfall": 4
+      },
+      "pairs": {
+        "target": 20,
+        "actual": 27,
+        "shortfall": 0
+      }
+    }
+  },
+  "level_actual_totals": {
+    "LR": {
+      "Foundation": {
+        "Easy": 102,
+        "Medium": 122,
+        "Hard": 76
+      },
+      "Exam Standard": {
+        "Easy": 90,
+        "Medium": 105,
+        "Hard": 105
+      },
+      "Advanced": {
+        "Hard": 142,
+        "Medium": 113,
+        "Easy": 45
+      },
+      "Challenging": {
+        "Medium": 92,
+        "Hard": 178,
+        "Easy": 30
+      }
+    },
+    "QA": {
+      "Foundation": {
+        "Easy": 94,
+        "Medium": 86,
+        "Hard": 20
+      },
+      "Exam Standard": {
+        "Medium": 96,
+        "Hard": 40,
+        "Easy": 64
+      },
+      "Advanced": {
+        "Hard": 70,
+        "Easy": 35,
+        "Medium": 95
+      },
+      "Challenging": {
+        "Easy": 29,
+        "Hard": 110,
+        "Medium": 61
+      }
+    },
+    "VA": {
+      "Foundation": {
+        "Easy": 89,
+        "Medium": 55,
+        "Hard": 56
+      },
+      "Exam Standard": {
+        "Medium": 86,
+        "Hard": 54,
+        "Easy": 60
+      },
+      "Advanced": {
+        "Medium": 100,
+        "Easy": 30,
+        "Hard": 70
+      },
+      "Challenging": {
+        "Easy": 20,
+        "Hard": 110,
+        "Medium": 70
+      }
+    },
+    "AR": {
+      "Foundation": {
+        "Easy": 25,
+        "Hard": 5,
+        "Medium": 20
+      },
+      "Exam Standard": {
+        "Easy": 15,
+        "Medium": 25,
+        "Hard": 10
+      },
+      "Advanced": {
+        "Hard": 15,
+        "Easy": 10,
+        "Medium": 25
+      },
+      "Challenging": {
+        "Hard": 28,
+        "Medium": 16,
+        "Easy": 6
+      }
+    }
+  },
+  "source_inventory": [
+    {
+      "file": "Abstract.pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "CET-1000.pdf",
+      "included_questions": 168,
+      "status": "included"
+    },
+    {
+      "file": "DI DS.pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "LR 1 (traditional Logic).pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "LR 2 (Modern Logic).pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "LR 3 (verbal reasoning).pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "MAH MBA CET 2026 Quants Expected Questions.pdf",
+      "included_questions": 39,
+      "status": "included"
+    },
+    {
+      "file": "MAH-CET Mock Test 3.pdf",
+      "included_questions": 133,
+      "status": "included"
+    },
+    {
+      "file": "MAH-CET Mock Test 4.pdf",
+      "included_questions": 127,
+      "status": "included"
+    },
+    {
+      "file": "MAH-CET Mock Test 5.pdf",
+      "included_questions": 121,
+      "status": "included"
+    },
+    {
+      "file": "MAH-CET Mock Test 7.pdf",
+      "included_questions": 99,
+      "status": "included"
+    },
+    {
+      "file": "MAH-CET Mock Test 8.pdf",
+      "included_questions": 132,
+      "status": "included"
+    },
+    {
+      "file": "MAH-CET Mock Test 9.pdf",
+      "included_questions": 123,
+      "status": "included"
+    },
+    {
+      "file": "Puzzles.pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "Quant 1.pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "Quant 2.pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "VA 1 (Vocab).pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "VA 2 (Reading).pdf",
+      "included_questions": 0,
+      "status": "scanned book not fully OCR-transcribed"
+    },
+    {
+      "file": "Actual-MH-CET-2014.pdf",
+      "included_questions": 46,
+      "status": "included"
+    },
+    {
+      "file": "Actual-MH-CET-2015.pdf",
+      "included_questions": 61,
+      "status": "included"
+    },
+    {
+      "file": "Actual-MH-CET-2016.pdf",
+      "included_questions": 53,
+      "status": "included"
+    },
+    {
+      "file": "Actual-MH-CET-2017.pdf",
+      "included_questions": 55,
+      "status": "included"
+    },
+    {
+      "file": "Actual-MH-CET-2018.pdf",
+      "included_questions": 55,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2020-recall-partial-memory-based.pdf",
+      "included_questions": 5,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2021-recall-partial-memory-based.pdf",
+      "included_questions": 14,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2022-recall-partial-memory-based.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "mba-cet-2023-slot-1-memory-based.pdf",
+      "included_questions": 6,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2023-slot-2-partial-memory-based.pdf",
+      "included_questions": 11,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2023-slot-3-partial-memory-based.pdf",
+      "included_questions": 13,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2023-slot-4-partial-memory-based.pdf",
+      "included_questions": 15,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2024-extract-a-includes-memory-based.pdf",
+      "included_questions": 8,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2024-extract-b-partial-includes-memory-based.pdf",
+      "included_questions": 7,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2024-extract-c-includes-memory-based.pdf",
+      "included_questions": 19,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2024-slot-1.pdf",
+      "included_questions": 18,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2024-slot-4-includes-memory-based.pdf",
+      "included_questions": 11,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2025-apr-1-shift-1-includes-memory-based.pdf",
+      "included_questions": 24,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2025-apr-1-shift-2.pdf",
+      "included_questions": 45,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2025-apr-2-shift-1.pdf",
+      "included_questions": 30,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2025-apr-2-shift-2-includes-memory-based.pdf",
+      "included_questions": 21,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2025-apr-3-shift-1.pdf",
+      "included_questions": 49,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2025-apr-3-shift-2.pdf",
+      "included_questions": 20,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2026-apr-6-shift-1-includes-memory-based.pdf",
+      "included_questions": 30,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2026-apr-6-shift-2.pdf",
+      "included_questions": 8,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2026-apr-7-shift-1-memory-based.pdf",
+      "included_questions": 21,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2026-apr-7-shift-2.pdf",
+      "included_questions": 36,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2026-apr-8-shift-1-includes-memory-based.pdf",
+      "included_questions": 11,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2026-may-9-shift-1-memory-based.pdf",
+      "included_questions": 24,
+      "status": "included"
+    },
+    {
+      "file": "mba-cet-2026-may-9-shift-2-memory-based.pdf",
+      "included_questions": 2,
+      "status": "included"
+    },
+    {
+      "file": "MAH CET 10th Mar 2024 Slot 3 by Cracku.pdf",
+      "included_questions": 167,
+      "status": "included"
+    },
+    {
+      "file": "MAH CET 10th Mar 2024 Slot 4 by Cracku.pdf",
+      "included_questions": 135,
+      "status": "included"
+    },
+    {
+      "file": "MAH CET 9th Mar 2024 Slot 1 by Cracku.pdf",
+      "included_questions": 95,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Previous Paper 2025 Slot-1 by Cracku.pdf",
+      "included_questions": 127,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Previous Paper 2025 Slot-2 by Cracku.pdf",
+      "included_questions": 65,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Previous Paper 2025 Slot-3 by Cracku.pdf",
+      "included_questions": 69,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Previous Paper 2025 Slot-5 by Cracku.pdf",
+      "included_questions": 81,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Previous Paper 2025 Slot-6 by Cracku.pdf",
+      "included_questions": 91,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Previous Paper 2026 Slot-1 by Cracku.pdf",
+      "included_questions": 107,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Previous Paper 2026 Slot-2 by Cracku.pdf",
+      "included_questions": 30,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Previous Paper 2026 Slot-3 by Cracku.pdf",
+      "included_questions": 150,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Previous Paper 2026 Slot-4 by Cracku.pdf",
+      "included_questions": 105,
+      "status": "included"
+    },
+    {
+      "file": "MAH MBA CET Sample Paper 2026.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2023 Slot 3 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 2,
+      "status": "included"
+    },
+    {
+      "file": "MBA CET 2023 Slot 4 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2024 Slot 1 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2024 Slot 2 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2024 Slot 3 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2024 Slot 4 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2024 Slot 5 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2026 Slot 1 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2026 Slot 2 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 116,
+      "status": "included"
+    },
+    {
+      "file": "MBA CET 2026 Slot 3 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2026 Slot 4 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2026 Slot 5 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2026 Slot 6 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA CET 2026 Slot 7 Question Paper with Solutions by Cetking.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA-CET-2020-Question-paper-with-solutions-PDF-Memory-Based-Paper.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA-CET-2021-Question-Paper-MAH-MBA-MMS-CET-2021.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA-CET-2023-Slot-1-Question-paper-with-solutions.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    },
+    {
+      "file": "MBA-CET-2023-Slot-2-Question-paper-with-solutions-PDF-Memory-Based-Paper-Finale.pdf",
+      "included_questions": 0,
+      "status": "no accepted unique questions selected or extraction/key layout not supported"
+    }
+  ]
+}

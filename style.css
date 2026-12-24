@@ -2587,3 +2587,24 @@ dialog.pause-warning {
 .ai-prose h4{font-size:1.16rem;margin:18px 0 8px}
 .ai-prose>div{margin:6px 0}
 .ai-prose .ai-bullet{display:list-item;list-style:disc;margin-left:1.4em}
+
+.area-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,230px),1fr));
+    gap: 14px;
+    margin: 18px 0
+}
+.area-grid article {
+    padding: 16px;
+    border-radius: 12px;
+    background: #fff1eb;
+    overflow-wrap: anywhere
+}
+.area-grid article:nth-child(2) { background: #edf4ff }
+.area-grid article:nth-child(3) { background: #e4f7ef }
+.area-grid h3 { margin-top: 0 }
+.option-image { display: block; max-width: 100%; max-height: 175px }
+.revision { overflow-wrap: anywhere }
+.revision .choices { margin: 20px 0 }
+.revision .context { max-height: 42vh; overflow: auto }
+nav button { white-space: nowrap }

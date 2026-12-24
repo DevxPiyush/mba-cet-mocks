@@ -1,0 +1,3304 @@
+{
+  "version": 1,
+  "tests": [
+    {
+      "id": "lr-01",
+      "subject": "LR",
+      "level": "Foundation",
+      "levelIndex": 1,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "miscellaneous/data sufficiency": 17,
+        "inequalities": 2,
+        "syllogism": 4,
+        "seating": 3,
+        "puzzles": 7,
+        "ranking": 3,
+        "coding": 4,
+        "critical reasoning": 6,
+        "directions": 4,
+        "series": 4,
+        "input/output": 2,
+        "blood relation": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 18,
+        "Medium": 26,
+        "Hard": 16
+      },
+      "existingMockOverlap": 17,
+      "complete": true
+    },
+    {
+      "id": "lr-02",
+      "subject": "LR",
+      "level": "Foundation",
+      "levelIndex": 2,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "miscellaneous/data sufficiency": 20,
+        "critical reasoning": 6,
+        "coding": 5,
+        "blood relation": 3,
+        "series": 5,
+        "directions": 3,
+        "syllogism": 4,
+        "seating": 4,
+        "puzzles": 7,
+        "ranking": 2,
+        "inequalities": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 20,
+        "Medium": 24,
+        "Hard": 16
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-03",
+      "subject": "LR",
+      "level": "Foundation",
+      "levelIndex": 3,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "ranking": 2,
+        "blood relation": 3,
+        "coding": 5,
+        "seating": 10,
+        "critical reasoning": 6,
+        "puzzles": 2,
+        "syllogism": 7,
+        "miscellaneous/data sufficiency": 12,
+        "series": 5,
+        "directions": 6,
+        "inequalities": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Medium": 24,
+        "Easy": 23,
+        "Hard": 13
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-04",
+      "subject": "LR",
+      "level": "Foundation",
+      "levelIndex": 4,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "miscellaneous/data sufficiency": 22,
+        "directions": 3,
+        "critical reasoning": 6,
+        "series": 4,
+        "puzzles": 8,
+        "syllogism": 4,
+        "blood relation": 3,
+        "seating": 4,
+        "coding": 4,
+        "input/output": 1,
+        "ranking": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 23,
+        "Hard": 15,
+        "Medium": 22
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-05",
+      "subject": "LR",
+      "level": "Foundation",
+      "levelIndex": 5,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "coding": 5,
+        "critical reasoning": 6,
+        "puzzles": 3,
+        "blood relation": 3,
+        "miscellaneous/data sufficiency": 18,
+        "inequalities": 1,
+        "syllogism": 4,
+        "directions": 3,
+        "series": 4,
+        "seating": 4,
+        "ranking": 3,
+        "input/output": 6
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 18,
+        "Hard": 16,
+        "Medium": 26
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-06",
+      "subject": "LR",
+      "level": "Exam Standard",
+      "levelIndex": 1,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "miscellaneous/data sufficiency": 17,
+        "seating": 8,
+        "input/output": 3,
+        "critical reasoning": 6,
+        "coding": 3,
+        "ranking": 2,
+        "puzzles": 3,
+        "series": 5,
+        "inequalities": 1,
+        "directions": 5,
+        "syllogism": 4,
+        "blood relation": 3
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Easy": 18,
+        "Medium": 21,
+        "Hard": 21
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-07",
+      "subject": "LR",
+      "level": "Exam Standard",
+      "levelIndex": 2,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "seating": 10,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 15,
+        "puzzles": 5,
+        "ranking": 3,
+        "syllogism": 6,
+        "series": 4,
+        "blood relation": 3,
+        "coding": 3,
+        "inequalities": 1,
+        "directions": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Hard": 22,
+        "Easy": 18,
+        "Medium": 20
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-08",
+      "subject": "LR",
+      "level": "Exam Standard",
+      "levelIndex": 3,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "critical reasoning": 7,
+        "puzzles": 8,
+        "syllogism": 7,
+        "seating": 4,
+        "miscellaneous/data sufficiency": 13,
+        "blood relation": 3,
+        "directions": 6,
+        "coding": 4,
+        "series": 4,
+        "input/output": 2,
+        "ranking": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Hard": 21,
+        "Medium": 21,
+        "Easy": 18
+      },
+      "existingMockOverlap": 18,
+      "complete": true
+    },
+    {
+      "id": "lr-09",
+      "subject": "LR",
+      "level": "Exam Standard",
+      "levelIndex": 4,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "inequalities": 2,
+        "miscellaneous/data sufficiency": 13,
+        "seating": 10,
+        "blood relation": 3,
+        "coding": 4,
+        "puzzles": 6,
+        "series": 4,
+        "critical reasoning": 6,
+        "syllogism": 4,
+        "ranking": 2,
+        "directions": 5,
+        "input/output": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Medium": 22,
+        "Easy": 18,
+        "Hard": 20
+      },
+      "existingMockOverlap": 18,
+      "complete": true
+    },
+    {
+      "id": "lr-10",
+      "subject": "LR",
+      "level": "Exam Standard",
+      "levelIndex": 5,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "series": 4,
+        "coding": 3,
+        "syllogism": 4,
+        "puzzles": 7,
+        "miscellaneous/data sufficiency": 15,
+        "critical reasoning": 6,
+        "seating": 10,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 1,
+        "input/output": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Easy": 18,
+        "Medium": 21,
+        "Hard": 21
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-11",
+      "subject": "LR",
+      "level": "Advanced",
+      "levelIndex": 1,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "puzzles": 5,
+        "critical reasoning": 9,
+        "miscellaneous/data sufficiency": 16,
+        "syllogism": 5,
+        "series": 3,
+        "seating": 10,
+        "coding": 1,
+        "directions": 3,
+        "blood relation": 3,
+        "inequalities": 1,
+        "ranking": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Hard": 30,
+        "Medium": 21,
+        "Easy": 9
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-12",
+      "subject": "LR",
+      "level": "Advanced",
+      "levelIndex": 2,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "directions": 7,
+        "blood relation": 3,
+        "seating": 10,
+        "critical reasoning": 6,
+        "inequalities": 1,
+        "ranking": 3,
+        "miscellaneous/data sufficiency": 12,
+        "syllogism": 6,
+        "series": 5,
+        "coding": 2,
+        "puzzles": 5
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Hard": 28,
+        "Medium": 23,
+        "Easy": 9
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-13",
+      "subject": "LR",
+      "level": "Advanced",
+      "levelIndex": 3,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "critical reasoning": 7,
+        "miscellaneous/data sufficiency": 18,
+        "directions": 3,
+        "syllogism": 7,
+        "series": 3,
+        "puzzles": 9,
+        "coding": 5,
+        "seating": 2,
+        "input/output": 2,
+        "blood relation": 3,
+        "ranking": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Medium": 21,
+        "Hard": 30,
+        "Easy": 9
+      },
+      "existingMockOverlap": 17,
+      "complete": true
+    },
+    {
+      "id": "lr-14",
+      "subject": "LR",
+      "level": "Advanced",
+      "levelIndex": 4,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "miscellaneous/data sufficiency": 23,
+        "puzzles": 8,
+        "syllogism": 5,
+        "blood relation": 3,
+        "series": 3,
+        "critical reasoning": 6,
+        "coding": 2,
+        "ranking": 5,
+        "directions": 3,
+        "seating": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Easy": 9,
+        "Hard": 29,
+        "Medium": 22
+      },
+      "existingMockOverlap": 19,
+      "complete": true
+    },
+    {
+      "id": "lr-15",
+      "subject": "LR",
+      "level": "Advanced",
+      "levelIndex": 5,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "syllogism": 7,
+        "ranking": 3,
+        "seating": 4,
+        "miscellaneous/data sufficiency": 21,
+        "puzzles": 4,
+        "critical reasoning": 7,
+        "directions": 4,
+        "inequalities": 1,
+        "blood relation": 2,
+        "series": 5,
+        "coding": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Medium": 26,
+        "Hard": 25,
+        "Easy": 9
+      },
+      "existingMockOverlap": 17,
+      "complete": true
+    },
+    {
+      "id": "lr-16",
+      "subject": "LR",
+      "level": "Challenging",
+      "levelIndex": 1,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "series": 2,
+        "directions": 8,
+        "ranking": 2,
+        "miscellaneous/data sufficiency": 17,
+        "blood relation": 5,
+        "critical reasoning": 8,
+        "syllogism": 5,
+        "seating": 5,
+        "coding": 4,
+        "input/output": 3,
+        "puzzles": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Medium": 17,
+        "Hard": 37,
+        "Easy": 6
+      },
+      "existingMockOverlap": 17,
+      "complete": true
+    },
+    {
+      "id": "lr-17",
+      "subject": "LR",
+      "level": "Challenging",
+      "levelIndex": 2,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "miscellaneous/data sufficiency": 16,
+        "syllogism": 8,
+        "directions": 3,
+        "critical reasoning": 6,
+        "series": 3,
+        "blood relation": 3,
+        "seating": 10,
+        "puzzles": 10,
+        "input/output": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Hard": 36,
+        "Medium": 18,
+        "Easy": 6
+      },
+      "existingMockOverlap": 15,
+      "complete": true
+    },
+    {
+      "id": "lr-18",
+      "subject": "LR",
+      "level": "Challenging",
+      "levelIndex": 3,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "miscellaneous/data sufficiency": 30,
+        "seating": 5,
+        "critical reasoning": 6,
+        "syllogism": 4,
+        "blood relation": 3,
+        "directions": 4,
+        "series": 5,
+        "input/output": 3
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Medium": 20,
+        "Hard": 34,
+        "Easy": 6
+      },
+      "existingMockOverlap": 16,
+      "complete": true
+    },
+    {
+      "id": "lr-19",
+      "subject": "LR",
+      "level": "Challenging",
+      "levelIndex": 4,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "miscellaneous/data sufficiency": 12,
+        "syllogism": 7,
+        "puzzles": 8,
+        "ranking": 2,
+        "critical reasoning": 8,
+        "series": 3,
+        "seating": 10,
+        "coding": 1,
+        "blood relation": 5,
+        "directions": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Easy": 6,
+        "Medium": 18,
+        "Hard": 36
+      },
+      "existingMockOverlap": 18,
+      "complete": true
+    },
+    {
+      "id": "lr-20",
+      "subject": "LR",
+      "level": "Challenging",
+      "levelIndex": 5,
+      "minutes": 42,
+      "targetQuestions": 60,
+      "questionCount": 60,
+      "topicTarget": {
+        "seating": 10,
+        "puzzles": 10,
+        "coding": 5,
+        "series": 5,
+        "blood relation": 3,
+        "directions": 3,
+        "ranking": 3,
+        "syllogism": 4,
+        "input/output": 4,
+        "inequalities": 3,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 4
+      },
+      "topicActual": {
+        "blood relation": 3,
+        "seating": 2,
+        "syllogism": 4,
+        "miscellaneous/data sufficiency": 25,
+        "critical reasoning": 6,
+        "series": 2,
+        "ranking": 4,
+        "directions": 3,
+        "puzzles": 10,
+        "input/output": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Easy": 6,
+        "Medium": 19,
+        "Hard": 35
+      },
+      "existingMockOverlap": 17,
+      "complete": true
+    },
+    {
+      "id": "qa-01",
+      "subject": "QA",
+      "level": "Foundation",
+      "levelIndex": 1,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 28,
+        "geometry": 7,
+        "probability/permutation": 1,
+        "number system": 3,
+        "series": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 18,
+        "Medium": 18,
+        "Hard": 4
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-02",
+      "subject": "QA",
+      "level": "Foundation",
+      "levelIndex": 2,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 28,
+        "geometry": 3,
+        "data sufficiency": 2,
+        "number system": 6,
+        "series": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Medium": 18,
+        "Easy": 18,
+        "Hard": 4
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-03",
+      "subject": "QA",
+      "level": "Foundation",
+      "levelIndex": 3,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "number system": 5,
+        "arithmetic": 27,
+        "series": 1,
+        "geometry": 6,
+        "data sufficiency": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 20,
+        "Medium": 16,
+        "Hard": 4
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-04",
+      "subject": "QA",
+      "level": "Foundation",
+      "levelIndex": 4,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 27,
+        "number system": 5,
+        "algebra": 1,
+        "series": 1,
+        "geometry": 6
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 19,
+        "Medium": 17,
+        "Hard": 4
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-05",
+      "subject": "QA",
+      "level": "Foundation",
+      "levelIndex": 5,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 26,
+        "number system": 6,
+        "geometry": 4,
+        "series": 1,
+        "data sufficiency": 2,
+        "algebra": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Hard": 4,
+        "Medium": 17,
+        "Easy": 19
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-06",
+      "subject": "QA",
+      "level": "Exam Standard",
+      "levelIndex": 1,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 28,
+        "number system": 5,
+        "probability/permutation": 1,
+        "data sufficiency": 1,
+        "geometry": 3,
+        "algebra": 1,
+        "series": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Medium": 19,
+        "Hard": 8,
+        "Easy": 13
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-07",
+      "subject": "QA",
+      "level": "Exam Standard",
+      "levelIndex": 2,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "series": 2,
+        "arithmetic": 28,
+        "geometry": 5,
+        "number system": 5
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Easy": 12,
+        "Medium": 20,
+        "Hard": 8
+      },
+      "existingMockOverlap": 24,
+      "complete": true
+    },
+    {
+      "id": "qa-08",
+      "subject": "QA",
+      "level": "Exam Standard",
+      "levelIndex": 3,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "number system": 3,
+        "probability/permutation": 2,
+        "geometry": 3,
+        "data sufficiency": 2,
+        "series": 2,
+        "arithmetic": 28
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Easy": 15,
+        "Hard": 8,
+        "Medium": 17
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-09",
+      "subject": "QA",
+      "level": "Exam Standard",
+      "levelIndex": 4,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 26,
+        "series": 1,
+        "geometry": 3,
+        "DI": 2,
+        "number system": 6,
+        "data sufficiency": 1,
+        "algebra": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Medium": 20,
+        "Easy": 12,
+        "Hard": 8
+      },
+      "existingMockOverlap": 23,
+      "complete": true
+    },
+    {
+      "id": "qa-10",
+      "subject": "QA",
+      "level": "Exam Standard",
+      "levelIndex": 5,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 27,
+        "geometry": 3,
+        "number system": 5,
+        "data sufficiency": 1,
+        "series": 1,
+        "DI": 3
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Medium": 20,
+        "Easy": 12,
+        "Hard": 8
+      },
+      "existingMockOverlap": 23,
+      "complete": true
+    },
+    {
+      "id": "qa-11",
+      "subject": "QA",
+      "level": "Advanced",
+      "levelIndex": 1,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 30,
+        "series": 2,
+        "geometry": 3,
+        "number system": 3,
+        "data sufficiency": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Hard": 14,
+        "Easy": 8,
+        "Medium": 18
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-12",
+      "subject": "QA",
+      "level": "Advanced",
+      "levelIndex": 2,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "number system": 4,
+        "arithmetic": 27,
+        "probability/permutation": 2,
+        "series": 1,
+        "algebra": 1,
+        "data sufficiency": 2,
+        "geometry": 3
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Medium": 20,
+        "Hard": 14,
+        "Easy": 6
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-13",
+      "subject": "QA",
+      "level": "Advanced",
+      "levelIndex": 3,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "number system": 3,
+        "arithmetic": 26,
+        "geometry": 3,
+        "probability/permutation": 1,
+        "series": 1,
+        "DI": 5,
+        "data sufficiency": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Easy": 8,
+        "Medium": 18,
+        "Hard": 14
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-14",
+      "subject": "QA",
+      "level": "Advanced",
+      "levelIndex": 4,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 29,
+        "series": 1,
+        "probability/permutation": 1,
+        "data sufficiency": 2,
+        "number system": 4,
+        "geometry": 3
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Medium": 19,
+        "Easy": 7,
+        "Hard": 14
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-15",
+      "subject": "QA",
+      "level": "Advanced",
+      "levelIndex": 5,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "geometry": 3,
+        "arithmetic": 27,
+        "number system": 4,
+        "data sufficiency": 2,
+        "algebra": 1,
+        "probability/permutation": 2,
+        "series": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Easy": 6,
+        "Medium": 20,
+        "Hard": 14
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-16",
+      "subject": "QA",
+      "level": "Challenging",
+      "levelIndex": 1,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "number system": 4,
+        "geometry": 3,
+        "arithmetic": 25,
+        "data sufficiency": 2,
+        "probability/permutation": 2,
+        "DI": 3,
+        "series": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Easy": 5,
+        "Hard": 22,
+        "Medium": 13
+      },
+      "existingMockOverlap": 21,
+      "complete": true
+    },
+    {
+      "id": "qa-17",
+      "subject": "QA",
+      "level": "Challenging",
+      "levelIndex": 2,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 27,
+        "algebra": 2,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Hard": 22,
+        "Medium": 11,
+        "Easy": 7
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-18",
+      "subject": "QA",
+      "level": "Challenging",
+      "levelIndex": 3,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 26,
+        "geometry": 3,
+        "DI": 4,
+        "data sufficiency": 2,
+        "number system": 3,
+        "series": 1,
+        "probability/permutation": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Easy": 6,
+        "Hard": 22,
+        "Medium": 12
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-19",
+      "subject": "QA",
+      "level": "Challenging",
+      "levelIndex": 4,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 27,
+        "geometry": 3,
+        "number system": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1,
+        "algebra": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Hard": 22,
+        "Medium": 13,
+        "Easy": 5
+      },
+      "existingMockOverlap": 22,
+      "complete": true
+    },
+    {
+      "id": "qa-20",
+      "subject": "QA",
+      "level": "Challenging",
+      "levelIndex": 5,
+      "minutes": 34,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "arithmetic": 15,
+        "DI": 10,
+        "algebra": 4,
+        "number system": 3,
+        "geometry": 3,
+        "probability/permutation": 2,
+        "data sufficiency": 2,
+        "series": 1
+      },
+      "topicActual": {
+        "arithmetic": 26,
+        "data sufficiency": 1,
+        "number system": 3,
+        "geometry": 3,
+        "DI": 5,
+        "series": 1,
+        "probability/permutation": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Medium": 12,
+        "Hard": 22,
+        "Easy": 6
+      },
+      "existingMockOverlap": 23,
+      "complete": true
+    },
+    {
+      "id": "va-01",
+      "subject": "VA",
+      "level": "Foundation",
+      "levelIndex": 1,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "grammar": 4,
+        "fill blanks": 4,
+        "sentence correction": 4,
+        "vocabulary": 5,
+        "miscellaneous": 10,
+        "RC": 11,
+        "idioms": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 18,
+        "Medium": 11,
+        "Hard": 11
+      },
+      "existingMockOverlap": 8,
+      "complete": true
+    },
+    {
+      "id": "va-02",
+      "subject": "VA",
+      "level": "Foundation",
+      "levelIndex": 2,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "fill blanks": 4,
+        "miscellaneous": 7,
+        "grammar": 5,
+        "idioms": 2,
+        "RC": 14,
+        "vocabulary": 4,
+        "sentence correction": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 17,
+        "Medium": 9,
+        "Hard": 14
+      },
+      "existingMockOverlap": 17,
+      "complete": true
+    },
+    {
+      "id": "va-03",
+      "subject": "VA",
+      "level": "Foundation",
+      "levelIndex": 3,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "miscellaneous": 9,
+        "fill blanks": 5,
+        "RC": 10,
+        "idioms": 2,
+        "vocabulary": 7,
+        "sentence correction": 4,
+        "grammar": 3
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Medium": 12,
+        "Hard": 10,
+        "Easy": 18
+      },
+      "existingMockOverlap": 11,
+      "complete": true
+    },
+    {
+      "id": "va-04",
+      "subject": "VA",
+      "level": "Foundation",
+      "levelIndex": 4,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "grammar": 5,
+        "fill blanks": 3,
+        "sentence correction": 6,
+        "para jumbles": 1,
+        "vocabulary": 4,
+        "RC": 11,
+        "miscellaneous": 6,
+        "idioms": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Medium": 11,
+        "Easy": 18,
+        "Hard": 11
+      },
+      "existingMockOverlap": 13,
+      "complete": true
+    },
+    {
+      "id": "va-05",
+      "subject": "VA",
+      "level": "Foundation",
+      "levelIndex": 5,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "RC": 10,
+        "fill blanks": 4,
+        "sentence correction": 7,
+        "idioms": 3,
+        "miscellaneous": 7,
+        "grammar": 5,
+        "vocabulary": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Hard": 10,
+        "Easy": 18,
+        "Medium": 12
+      },
+      "existingMockOverlap": 13,
+      "complete": true
+    },
+    {
+      "id": "va-06",
+      "subject": "VA",
+      "level": "Exam Standard",
+      "levelIndex": 1,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "fill blanks": 3,
+        "sentence correction": 6,
+        "miscellaneous": 12,
+        "RC": 8,
+        "grammar": 3,
+        "idioms": 3,
+        "para jumbles": 1,
+        "vocabulary": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Medium": 17,
+        "Hard": 11,
+        "Easy": 12
+      },
+      "existingMockOverlap": 12,
+      "complete": true
+    },
+    {
+      "id": "va-07",
+      "subject": "VA",
+      "level": "Exam Standard",
+      "levelIndex": 2,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "miscellaneous": 8,
+        "vocabulary": 5,
+        "para jumbles": 1,
+        "fill blanks": 3,
+        "grammar": 2,
+        "RC": 11,
+        "sentence correction": 7,
+        "idioms": 3
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Easy": 12,
+        "Medium": 17,
+        "Hard": 11
+      },
+      "existingMockOverlap": 14,
+      "complete": true
+    },
+    {
+      "id": "va-08",
+      "subject": "VA",
+      "level": "Exam Standard",
+      "levelIndex": 3,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "sentence correction": 6,
+        "RC": 11,
+        "miscellaneous": 8,
+        "fill blanks": 5,
+        "vocabulary": 4,
+        "idioms": 4,
+        "grammar": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Easy": 12,
+        "Medium": 17,
+        "Hard": 11
+      },
+      "existingMockOverlap": 15,
+      "complete": true
+    },
+    {
+      "id": "va-09",
+      "subject": "VA",
+      "level": "Exam Standard",
+      "levelIndex": 4,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "RC": 9,
+        "miscellaneous": 7,
+        "sentence correction": 10,
+        "idioms": 3,
+        "fill blanks": 6,
+        "vocabulary": 5
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Hard": 9,
+        "Easy": 12,
+        "Medium": 19
+      },
+      "existingMockOverlap": 15,
+      "complete": true
+    },
+    {
+      "id": "va-10",
+      "subject": "VA",
+      "level": "Exam Standard",
+      "levelIndex": 5,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "miscellaneous": 9,
+        "fill blanks": 4,
+        "vocabulary": 6,
+        "sentence correction": 6,
+        "RC": 12,
+        "idioms": 3
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Medium": 16,
+        "Easy": 12,
+        "Hard": 12
+      },
+      "existingMockOverlap": 14,
+      "complete": true
+    },
+    {
+      "id": "va-11",
+      "subject": "VA",
+      "level": "Advanced",
+      "levelIndex": 1,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "sentence correction": 8,
+        "vocabulary": 5,
+        "miscellaneous": 5,
+        "grammar": 2,
+        "idioms": 3,
+        "RC": 13,
+        "fill blanks": 3,
+        "para jumbles": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Medium": 20,
+        "Easy": 6,
+        "Hard": 14
+      },
+      "existingMockOverlap": 13,
+      "complete": true
+    },
+    {
+      "id": "va-12",
+      "subject": "VA",
+      "level": "Advanced",
+      "levelIndex": 2,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "sentence correction": 5,
+        "vocabulary": 5,
+        "miscellaneous": 7,
+        "fill blanks": 3,
+        "para jumbles": 2,
+        "grammar": 1,
+        "RC": 13,
+        "idioms": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Medium": 20,
+        "Easy": 6,
+        "Hard": 14
+      },
+      "existingMockOverlap": 14,
+      "complete": true
+    },
+    {
+      "id": "va-13",
+      "subject": "VA",
+      "level": "Advanced",
+      "levelIndex": 3,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "miscellaneous": 9,
+        "grammar": 4,
+        "idioms": 2,
+        "fill blanks": 3,
+        "sentence correction": 5,
+        "RC": 12,
+        "vocabulary": 4,
+        "para jumbles": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Medium": 20,
+        "Easy": 6,
+        "Hard": 14
+      },
+      "existingMockOverlap": 12,
+      "complete": true
+    },
+    {
+      "id": "va-14",
+      "subject": "VA",
+      "level": "Advanced",
+      "levelIndex": 4,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "vocabulary": 4,
+        "sentence correction": 7,
+        "miscellaneous": 7,
+        "idioms": 3,
+        "grammar": 1,
+        "fill blanks": 3,
+        "para jumbles": 3,
+        "RC": 12
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Easy": 6,
+        "Medium": 20,
+        "Hard": 14
+      },
+      "existingMockOverlap": 15,
+      "complete": true
+    },
+    {
+      "id": "va-15",
+      "subject": "VA",
+      "level": "Advanced",
+      "levelIndex": 5,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "idioms": 4,
+        "sentence correction": 6,
+        "vocabulary": 4,
+        "RC": 11,
+        "miscellaneous": 9,
+        "grammar": 3,
+        "fill blanks": 3
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Medium": 20,
+        "Easy": 6,
+        "Hard": 14
+      },
+      "existingMockOverlap": 11,
+      "complete": true
+    },
+    {
+      "id": "va-16",
+      "subject": "VA",
+      "level": "Challenging",
+      "levelIndex": 1,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "miscellaneous": 5,
+        "RC": 20,
+        "vocabulary": 4,
+        "para jumbles": 2,
+        "fill blanks": 3,
+        "sentence correction": 4,
+        "idioms": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Easy": 4,
+        "Hard": 22,
+        "Medium": 14
+      },
+      "existingMockOverlap": 18,
+      "complete": true
+    },
+    {
+      "id": "va-17",
+      "subject": "VA",
+      "level": "Challenging",
+      "levelIndex": 2,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "vocabulary": 4,
+        "sentence correction": 4,
+        "miscellaneous": 6,
+        "fill blanks": 3,
+        "RC": 18,
+        "idioms": 2,
+        "grammar": 2,
+        "para jumbles": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Easy": 4,
+        "Medium": 14,
+        "Hard": 22
+      },
+      "existingMockOverlap": 13,
+      "complete": true
+    },
+    {
+      "id": "va-18",
+      "subject": "VA",
+      "level": "Challenging",
+      "levelIndex": 3,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "vocabulary": 4,
+        "fill blanks": 3,
+        "grammar": 2,
+        "RC": 17,
+        "idioms": 2,
+        "sentence correction": 4,
+        "para jumbles": 3,
+        "miscellaneous": 5
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Medium": 14,
+        "Hard": 22,
+        "Easy": 4
+      },
+      "existingMockOverlap": 18,
+      "complete": true
+    },
+    {
+      "id": "va-19",
+      "subject": "VA",
+      "level": "Challenging",
+      "levelIndex": 4,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "sentence correction": 4,
+        "RC": 17,
+        "fill blanks": 3,
+        "miscellaneous": 9,
+        "idioms": 3,
+        "vocabulary": 4
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Medium": 14,
+        "Hard": 22,
+        "Easy": 4
+      },
+      "existingMockOverlap": 17,
+      "complete": true
+    },
+    {
+      "id": "va-20",
+      "subject": "VA",
+      "level": "Challenging",
+      "levelIndex": 5,
+      "minutes": 30,
+      "targetQuestions": 40,
+      "questionCount": 40,
+      "topicTarget": {
+        "RC": 12,
+        "grammar": 6,
+        "sentence correction": 4,
+        "vocabulary": 4,
+        "para jumbles": 4,
+        "fill blanks": 3,
+        "cloze": 3,
+        "idioms": 2,
+        "miscellaneous": 2
+      },
+      "topicActual": {
+        "vocabulary": 4,
+        "sentence correction": 4,
+        "RC": 18,
+        "fill blanks": 3,
+        "miscellaneous": 4,
+        "idioms": 2,
+        "grammar": 5
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Easy": 4,
+        "Medium": 14,
+        "Hard": 22
+      },
+      "existingMockOverlap": 18,
+      "complete": true
+    },
+    {
+      "id": "ar-01",
+      "subject": "AR",
+      "level": "Foundation",
+      "levelIndex": 1,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "figure series": 5,
+        "analogy": 1,
+        "odd figure": 1,
+        "pairs": 2,
+        "missing figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 5,
+        "Hard": 1,
+        "Medium": 4
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-02",
+      "subject": "AR",
+      "level": "Foundation",
+      "levelIndex": 2,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "figure series": 6,
+        "analogy": 1,
+        "rotation/reflection": 1,
+        "pairs": 1,
+        "odd figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Medium": 4,
+        "Easy": 5,
+        "Hard": 1
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-03",
+      "subject": "AR",
+      "level": "Foundation",
+      "levelIndex": 3,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "pairs": 1,
+        "figure series": 5,
+        "rotation/reflection": 1,
+        "analogy": 1,
+        "missing figure": 1,
+        "odd figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Medium": 4,
+        "Hard": 1,
+        "Easy": 5
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-04",
+      "subject": "AR",
+      "level": "Foundation",
+      "levelIndex": 4,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "rotation/reflection": 1,
+        "pairs": 1,
+        "figure series": 5,
+        "analogy": 1,
+        "missing figure": 1,
+        "odd figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Hard": 1,
+        "Medium": 4,
+        "Easy": 5
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-05",
+      "subject": "AR",
+      "level": "Foundation",
+      "levelIndex": 5,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "figure series": 5,
+        "rotation/reflection": 1,
+        "odd figure": 1,
+        "pairs": 2,
+        "missing figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.45,
+        "Medium": 0.45,
+        "Hard": 0.1
+      },
+      "difficultyActual": {
+        "Easy": 5,
+        "Medium": 4,
+        "Hard": 1
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-06",
+      "subject": "AR",
+      "level": "Exam Standard",
+      "levelIndex": 1,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "figure series": 5,
+        "rotation/reflection": 1,
+        "analogy": 2,
+        "pairs": 1,
+        "odd figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Easy": 3,
+        "Medium": 5,
+        "Hard": 2
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-07",
+      "subject": "AR",
+      "level": "Exam Standard",
+      "levelIndex": 2,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "pairs": 1,
+        "rotation/reflection": 1,
+        "odd figure": 1,
+        "analogy": 1,
+        "figure series": 5,
+        "missing figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Medium": 5,
+        "Hard": 2,
+        "Easy": 3
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-08",
+      "subject": "AR",
+      "level": "Exam Standard",
+      "levelIndex": 3,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "analogy": 1,
+        "rotation/reflection": 1,
+        "pairs": 1,
+        "figure series": 5,
+        "missing figure": 1,
+        "odd figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Hard": 2,
+        "Medium": 5,
+        "Easy": 3
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-09",
+      "subject": "AR",
+      "level": "Exam Standard",
+      "levelIndex": 4,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "figure series": 5,
+        "analogy": 1,
+        "rotation/reflection": 1,
+        "odd figure": 1,
+        "pairs": 1,
+        "missing figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Medium": 5,
+        "Hard": 2,
+        "Easy": 3
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-10",
+      "subject": "AR",
+      "level": "Exam Standard",
+      "levelIndex": 5,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "pairs": 3,
+        "figure series": 4,
+        "analogy": 2,
+        "rotation/reflection": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.3,
+        "Medium": 0.5,
+        "Hard": 0.2
+      },
+      "difficultyActual": {
+        "Medium": 5,
+        "Easy": 3,
+        "Hard": 2
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-11",
+      "subject": "AR",
+      "level": "Advanced",
+      "levelIndex": 1,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "figure series": 5,
+        "rotation/reflection": 1,
+        "missing figure": 1,
+        "pairs": 1,
+        "odd figure": 1,
+        "analogy": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Hard": 3,
+        "Easy": 2,
+        "Medium": 5
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-12",
+      "subject": "AR",
+      "level": "Advanced",
+      "levelIndex": 2,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "analogy": 2,
+        "figure series": 5,
+        "odd figure": 1,
+        "pairs": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Hard": 3,
+        "Easy": 2,
+        "Medium": 5
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-13",
+      "subject": "AR",
+      "level": "Advanced",
+      "levelIndex": 3,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "pairs": 1,
+        "figure series": 5,
+        "odd figure": 1,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "analogy": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Medium": 5,
+        "Easy": 2,
+        "Hard": 3
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-14",
+      "subject": "AR",
+      "level": "Advanced",
+      "levelIndex": 4,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "figure series": 5,
+        "analogy": 2,
+        "pairs": 1,
+        "odd figure": 1,
+        "rotation/reflection": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Easy": 2,
+        "Hard": 3,
+        "Medium": 5
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-15",
+      "subject": "AR",
+      "level": "Advanced",
+      "levelIndex": 5,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "pairs": 1,
+        "missing figure": 1,
+        "figure series": 5,
+        "odd figure": 1,
+        "rotation/reflection": 1,
+        "analogy": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.15,
+        "Medium": 0.5,
+        "Hard": 0.35
+      },
+      "difficultyActual": {
+        "Hard": 3,
+        "Medium": 5,
+        "Easy": 2
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-16",
+      "subject": "AR",
+      "level": "Challenging",
+      "levelIndex": 1,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "analogy": 2,
+        "figure series": 5,
+        "rotation/reflection": 1,
+        "pairs": 1,
+        "odd figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Hard": 5,
+        "Medium": 4,
+        "Easy": 1
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-17",
+      "subject": "AR",
+      "level": "Challenging",
+      "levelIndex": 2,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "odd figure": 1,
+        "analogy": 2,
+        "figure series": 5,
+        "pairs": 1,
+        "rotation/reflection": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Medium": 3,
+        "Hard": 5,
+        "Easy": 2
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-18",
+      "subject": "AR",
+      "level": "Challenging",
+      "levelIndex": 3,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "figure series": 5,
+        "missing figure": 1,
+        "odd figure": 1,
+        "analogy": 1,
+        "pairs": 2
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Hard": 6,
+        "Medium": 3,
+        "Easy": 1
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-19",
+      "subject": "AR",
+      "level": "Challenging",
+      "levelIndex": 4,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "figure series": 5,
+        "pairs": 2,
+        "odd figure": 1,
+        "analogy": 1,
+        "missing figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Hard": 6,
+        "Medium": 3,
+        "Easy": 1
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    },
+    {
+      "id": "ar-20",
+      "subject": "AR",
+      "level": "Challenging",
+      "levelIndex": 5,
+      "minutes": 8,
+      "targetQuestions": 10,
+      "questionCount": 10,
+      "topicTarget": {
+        "figure series": 3,
+        "analogy": 2,
+        "odd figure": 2,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "pairs": 1
+      },
+      "topicActual": {
+        "analogy": 2,
+        "figure series": 4,
+        "pairs": 1,
+        "rotation/reflection": 1,
+        "odd figure": 1,
+        "missing figure": 1
+      },
+      "difficultyTarget": {
+        "Easy": 0.1,
+        "Medium": 0.35,
+        "Hard": 0.55
+      },
+      "difficultyActual": {
+        "Hard": 6,
+        "Medium": 3,
+        "Easy": 1
+      },
+      "existingMockOverlap": 0,
+      "complete": true
+    }
+  ],
+  "subjects": {
+    "LR": 1200,
+    "QA": 800,
+    "VA": 800,
+    "AR": 200
+  },
+  "totalQuestions": 3000
+}

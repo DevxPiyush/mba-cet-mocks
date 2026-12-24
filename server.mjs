@@ -15,10 +15,10 @@ export function server(request=fetch, envFile=new URL('.env',import.meta.url)){
    const path=req.url.split('?')[0]
    if(path!=='/api/coach'){
      const file=path==='/'?'index.html':path.slice(1)
-     if(!/^((app|papers)\.js|style\.css|index\.html|dist\/figures\/[\w-]+\.webp)$/.test(file))return reply(404)
+     if(!/^((app|papers|sectionals)\.js|style\.css|index\.html|add_on\/sectional-data\/figures\/[a-f0-9]+\.svg|dist\/figures\/[\w-]+\.webp)$/.test(file))return reply(404)
      try{
        const body=await readFile(new URL(file,import.meta.url))
-       return reply(200,body,({js:'text/javascript',css:'text/css',html:'text/html',webp:'image/webp'})[file.split('.').pop()])
+       return reply(200,body,({svg:"image/svg+xml",js:'text/javascript',css:'text/css',html:'text/html',webp:'image/webp'})[file.split('.').pop()])
      }catch{return reply(404)}
    }
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(403)

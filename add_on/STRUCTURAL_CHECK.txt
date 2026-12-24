@@ -1,0 +1,21 @@
+PASS 3000 unique question IDs and fingerprints; 145 groups stored atomically; {'LR': 1200, 'QA': 800, 'VA': 800, 'AR': 200}
+LR {'miscellaneous/data sufficiency': 352, 'inequalities': 13, 'syllogism': 106, 'seating': 127, 'puzzles': 116, 'ranking': 45, 'coding': 57, 'critical reasoning': 130, 'directions': 84, 'series': 77, 'input/output': 29, 'blood relation': 64}
+  Foundation {'Easy': 102, 'Medium': 122, 'Hard': 76}
+  Exam Standard {'Easy': 90, 'Medium': 105, 'Hard': 105}
+  Advanced {'Hard': 142, 'Medium': 113, 'Easy': 45}
+  Challenging {'Medium': 92, 'Hard': 178, 'Easy': 30}
+QA {'arithmetic': 543, 'geometry': 73, 'probability/permutation': 18, 'number system': 83, 'series': 23, 'data sufficiency': 28, 'algebra': 10, 'DI': 22}
+  Foundation {'Easy': 94, 'Medium': 86, 'Hard': 20}
+  Exam Standard {'Medium': 96, 'Hard': 40, 'Easy': 64}
+  Advanced {'Hard': 70, 'Easy': 35, 'Medium': 95}
+  Challenging {'Easy': 29, 'Hard': 110, 'Medium': 61}
+VA {'grammar': 49, 'fill blanks': 71, 'sentence correction': 111, 'vocabulary': 90, 'miscellaneous': 149, 'RC': 258, 'idioms': 56, 'para jumbles': 16}
+  Foundation {'Easy': 89, 'Medium': 55, 'Hard': 56}
+  Exam Standard {'Medium': 86, 'Hard': 54, 'Easy': 60}
+  Advanced {'Medium': 100, 'Easy': 30, 'Hard': 70}
+  Challenging {'Easy': 20, 'Hard': 110, 'Medium': 70}
+AR {'figure series': 99, 'analogy': 26, 'odd figure': 19, 'pairs': 27, 'missing figure': 13, 'rotation/reflection': 16}
+  Foundation {'Easy': 25, 'Hard': 5, 'Medium': 20}
+  Exam Standard {'Easy': 15, 'Medium': 25, 'Hard': 10}
+  Advanced {'Hard': 15, 'Easy': 10, 'Medium': 25}
+  Challenging {'Hard': 28, 'Medium': 16, 'Easy': 6}
