@@ -69,6 +69,59 @@ async function identify(app,authorization,env){
         return [200,{revision}]
       })
     }
+    if(action==='leaderboard'){
+      const access=await entitlement()
+      if(!access.premium)return denied
+      const [list,paid]=await Promise.all([
+        users.get(),
+        orders(db,env).where('status','==','paid').get()
+      ])
+      const buyers=new Set(paid.docs.map(d=>d.get('uid')).filter(Boolean))
+      const papers=bank('full',true)
+      const candidates=list.docs.filter(doc=>{
+        const override=doc.get(accessField)
+        return doc.id===env.ADMIN_USER_ID || (typeof override==='boolean'?override:buyers.has(doc.id))
+      })
+      const entries=await Promise.all(candidates.map(async doc=>{
+        const progressRef=doc.ref.collection('private').doc('progress')
+        const snapshot=await progressRef.get()
+        if(!snapshot.exists)return null
+        let progress
+        try{progress=JSON.parse(gunzipSync(snapshot.get('content')).toString())}catch{return null}
+        const attempts=Object.entries(progress.attempts||{}).filter(([,attempt])=>attempt?.finished)
+        let bestScore=0,lastFinished=0,completed=0
+        for(const [rawId,attempt] of attempts){
+          const match=String(rawId).match(/^(?:mock-)?(\d+)$/)
+          if(!match)continue
+          const mock=papers['mock-'+match[1].padStart(2,'0')]
+          if(!mock?.questions?.length)continue
+          let score=0
+          for(const q of mock.questions)
+            if(q.answer&&attempt.answers?.[q.id]===q.answer)score++
+          completed++
+          bestScore=Math.max(bestScore,score)
+          lastFinished=Math.max(lastFinished,Number(attempt.finished)||0)
+        }
+        if(!completed)return null
+        const name=String(progress.displayName||'').replace(/[\u0000-\u001f\u007f]/g,'').trim().slice(0,18)
+        return {name:name||'Learner',bestScore,completed,lastFinished,isCurrent:doc.id===id}
+      }))
+      const ranked=entries.filter(Boolean)
+      ranked.sort((a,b)=>b.bestScore-a.bestScore||b.completed-a.completed||a.name.localeCompare(b.name))
+      let rank=0,previous=''
+      ranked.forEach((row,index)=>{
+        const scoreKey=row.bestScore+'/'+row.completed
+        if(scoreKey!==previous)rank=index+1
+        previous=scoreKey
+        row.rank=rank
+      })
+      const mine=ranked.find(row=>row.isCurrent)
+      return [200,{
+        total:ranked.length,
+        me:mine?{rank:mine.rank,bestScore:mine.bestScore,completed:mine.completed}:null,
+        rows:ranked.slice(0,50).map(({name,bestScore,completed,rank,isCurrent})=>({name,bestScore,completed,rank,you:isCurrent}))
+      }]
+    }
     if(action==='admin'){
       if(!admin)return denied
       if(body.userId){
@@ -168,7 +221,7 @@ export async function dispatch(route,headers,raw,env,services={}){
       if(!(await account.entitlement()).premium)return denied
       return await coach(body,env.GROQ_API_KEY?.trim(),(status,text='',delay)=>[status,text,delay],services.request)
     }
-    if(route==='account'&&!['profile','save','bank','admin'].includes(body.action))return invalid
+    if(route==='account'&&!['profile','save','bank','admin','leaderboard'].includes(body.action))return invalid
     return await account.handle(route==='account'?body.action:route,body,services.paymentClient)
   }catch(error){
     if(error instanceof SyntaxError)return invalid

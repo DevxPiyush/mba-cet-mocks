@@ -155,6 +155,7 @@
         ["revision", "Revision"],
         ["history", "Performance"],
         ["practice", "Extra practice"],
+        ...(student.premium ? [["leaderboard", "Leaderboard"]] : []),
       ]
         .map(
           ([v, l]) =>
@@ -243,6 +244,7 @@
           <small>${stat}</small>
         </button>`).join("")}</div>
       <button class="journal" data-action="nav" data-view="history"><svg viewBox="0 0 28 24" aria-hidden="true"><path d="M3 2v19h23M8 16v-5m7 5V6m7 10V2"/></svg> My performance <span>→</span></button>
+      ${student.premium?'<button class="journal leaderboard-link" data-action="nav" data-view="leaderboard">Premium leaderboard <span>→</span></button>':''}
     </main>`;
   }
 
@@ -586,6 +588,34 @@
         : '<div class="empty">Complete your first mock to unlock performance insights.<br><button class="primary" style="margin-top:15px" data-action="home">Explore mocks</button></div>') +
       "</main>";
   }
+  async function renderLeaderboard() {
+    app.innerHTML = header("leaderboard") +
+      '<main class="page leaderboard-page"><div class="deskbar">' + backToDesk +
+      '<h1>Premium leaderboard</h1><button class="secondary" data-action="leaderboard-refresh">Refresh</button></div>' +
+      '<p class="leaderboard-intro">Ranked by your best completed full mock score. Ties go to the learner who has completed more mocks.</p>' +
+      '<section class="panel leaderboard-standing" id="leaderboard-standing">Loading your standing…</section>' +
+      '<section class="panel leaderboard-table" id="leaderboard-list">Loading leaderboard…</section></main>';
+    try {
+      if (!await cet.flush()) throw new Error("Your latest score is still syncing. Refresh in a moment.");
+      const board = await cet.account("leaderboard");
+      if (view !== "leaderboard") return;
+      const standing = document.querySelector("#leaderboard-standing");
+      standing.innerHTML = board.me
+        ? '<div><span>Your rank</span><strong>#' + fmt(board.me.rank) + '</strong></div><div><span>Best mock score</span><strong>' + board.me.bestScore + '/150</strong></div><div><span>Mocks completed</span><strong>' + board.me.completed + '</strong></div>'
+        : '<h2>Your standing</h2><p>Complete a full mock to appear on the leaderboard.</p>';
+      const rows = board.rows || [];
+      document.querySelector("#leaderboard-list").innerHTML = '<div class="leaderboard-title"><div><h2>Top learners</h2><p>' + fmt(board.total || 0) + ' premium members with a completed mock</p></div></div>' +
+        (rows.length
+          ? '<div class="table-wrap"><table><thead><tr><th>Rank</th><th>Learner</th><th>Best score</th><th>Mocks completed</th></tr></thead><tbody>' +
+            rows.map(row => '<tr class="' + (row.you ? 'leader-you' : '') + '"><td>#' + fmt(row.rank) + '</td><td>' + esc(row.you ? row.name + ' · You' : row.name) + '</td><td><strong>' + row.bestScore + '/150</strong></td><td>' + row.completed + '</td></tr>').join("") +
+            '</tbody></table></div>'
+          : '<div class="empty">No completed mock scores yet. Finish a mock to start the rankings.</div>');
+    } catch (error) {
+      if (view !== "leaderboard") return;
+      document.querySelector("#leaderboard-standing").textContent = "Leaderboard access is available to premium members.";
+      document.querySelector("#leaderboard-list").textContent = error.message || "Leaderboard could not load. Try again.";
+    }
+  }
   function render() {
     clearInterval(timer);
     if (typeof store.displayName !== "string" || !store.displayName.trim()) return askName();
@@ -596,6 +626,7 @@
     else if (view === "revision") renderRevision();
     else if (view === "practice") renderPractice();
     else if (view === "history") history();
+    else if (view === "leaderboard") renderLeaderboard();
     else if (view === "exam") {
       renderExam();
       if (!review) {
@@ -605,7 +636,7 @@
     } else if (view === "result") resultPage(current);
   }
   function setView(v) {
-    view = v==="practice"&&!student.premium?"account":v;
+    view = (v==="practice"||v==="leaderboard")&&!student.premium?"account":v;
     applyMode();
     render();
     window.scrollTo(0, 0);
@@ -1647,6 +1678,9 @@
           ++loadToken;
           filter="all";
           setView(btn.dataset.view);
+          break;
+        case "leaderboard-refresh":
+          await renderLeaderboard();
           break;
         case "filter":
           filter = btn.dataset.filter;

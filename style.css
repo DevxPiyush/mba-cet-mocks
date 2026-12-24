@@ -986,6 +986,70 @@ tr:last-child td {
     line-height: 1.55
 }
 
+.leaderboard-page {
+    max-width: 1080px
+}
+
+.leaderboard-intro {
+    color: var(--muted);
+    margin: 8px 0 18px
+}
+
+.leaderboard-standing {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 18px;
+    background: linear-gradient(120deg, #fff7df, #fff);
+}
+
+.leaderboard-standing div {
+    display: grid;
+    gap: 5px
+}
+
+.leaderboard-standing span,
+.leaderboard-title p {
+    color: var(--muted);
+    font-size: 13px
+}
+
+.leaderboard-standing strong {
+    font-size: 24px
+}
+
+.leaderboard-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px
+}
+
+.leaderboard-title h2 {
+    margin-bottom: 3px
+}
+
+.leaderboard-table .table-wrap {
+    margin: 0
+}
+
+.leader-you td {
+    background: #fff4d4;
+    font-weight: 700
+}
+
+@media (max-width: 690px) {
+    .leaderboard-standing {
+        grid-template-columns: 1fr;
+        gap: 12px
+    }
+
+    .leaderboard-page .deskbar {
+        align-items: center
+    }
+}
+
 .result-summary {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
