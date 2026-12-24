@@ -33,6 +33,21 @@
       );
     }
   } catch {}
+  // Revision 3 reuses test IDs with different questions. Archive and reset
+  // only sectional progress in the same atomic save as the revision marker.
+  if (store.sectionalRevision !== 3) {
+    const archive = {attempts: {}, retries: {}};
+    for (const field of ["attempts", "retries"]) {
+      for (const [name, value] of Object.entries(store[field] || {})) {
+        if (!sectionalTests[name.split("/")[0]]) continue;
+        archive[field][name] = value;
+        delete store[field][name];
+      }
+    }
+    if (Object.keys(archive.attempts).length || Object.keys(archive.retries).length)
+      store.beforeSectionalRevision3 = archive;
+    store.sectionalRevision = 3;
+  }
   let meta,
     view = "dashboard",
     filter = "all",
@@ -186,7 +201,7 @@
   const svg = f => /^figures\/[a-f0-9]+\.svg$/.test(f) ? "add_on/sectional-data/"+f : "";
   function choice(q,c) {
     const src = svg(q.choiceFigures?.[c]);
-    return src ? `<img class="option-image" alt="Figure ${c}" src="${src}">` : esc(q.choiceTexts?.[c] || c);
+    return src ? `<img class="option-image" alt="Figure ${c}" src="${src}">` : examText.html(q.choiceTexts?.[c] || c);
   }
 
   let subject = "LR";
@@ -402,9 +417,13 @@
       '</div><p class="footnote">All mocks use a 120-minute limit. Mocks 01–11 retain their previous assignments and progress; rebuilt mocks 12 onward use a new progress record. The earlier bank remains stored separately.</p></main>'
     );
   }
+  for (const test of [...Object.values(papers), ...Object.values(sectionalTests)]) {
+    test.questions?.forEach(examText.prepare);
+  }
+
   function data(id) {
-    if (sectionalTests[id]) return sectionalTests[id].questions;
-    return papers["mock-" + pad(id)].questions;
+    const questions = (sectionalTests[id] || papers["mock-" + pad(id)]).questions;
+    return questions;
   }
   async function statsFor(id) {
     let a = attempt(id),
@@ -688,15 +707,14 @@
     );
   }
   function renderQuestionBody(q) {
-    const context = q.contextText
-      ? '<div class="context"><div class="context-text">' +
-        esc(q.contextText) +
-        "</div></div>"
+    const sharedTables = (q.tables || []).map(renderDataTable).join("");
+    const context = q.contextText || sharedTables
+      ? '<div class="context">' + (q.contextText
+        ? '<div class="context-text">' + examText.html(q.contextText) + '</div>'
+        : '') + sharedTables + '</div>'
       : "";
-    const t =
-      (q.tables || []).map(renderDataTable).join("") + renderDataTable(q.table) +
-      (q.extraTables || []).map(renderDataTable).join("");
-    const stem = '<div class="question-text">' + esc(q.prompt) + "</div>";
+    const t = renderDataTable(q.table) + (q.extraTables || []).map(renderDataTable).join("");
+    const stem = '<div class="question-text">' + examText.html(q.prompt) + "</div>";
     const figures = (q.figures || [])
       .filter((f) => svg(f) || /^figures\/fig-\d{3}-\d+\.webp$/.test(f))
       .map(
@@ -711,6 +729,7 @@
     return context + t + stem + figures;
   }
   function renderExam() {
+    const prior = app.querySelector(".reading .context");
     applyMode();
     const a = attempt(current),
       q = questions[idx];
@@ -787,19 +806,13 @@
         (k
           ? '<div class="source-note">Key: ' +
             esc(q.keyType || "User-imported answer") +
-            (q.keySource?.startsWith("https://")
-              ? ' · <a href="' +
-                esc(q.keySource) +
-                '" target="_blank" rel="noopener">Open source</a>'
-              : "") +
             "</div>"
           : "") +
         solution(q) +
         '<div class="source-note">Source: ' +
         esc(source) +
-        " · Q" +
-        q.q +
-         (q.page ? " · page " + q.page : "") +
+        (q.keyType === "Original worked solution" ? " · Replacement" :
+          " · Q" + q.q + (q.page ? " · page " + q.page : "")) +
         "</div>"
       : "";
     app.innerHTML =
@@ -833,7 +846,7 @@
             "<small>" +
             total +
             "/" +
-            quotas[s] +
+            (sectionalTests[current] ? questions.length : quotas[s]) +
             "</small></button>"
           );
         })
@@ -844,7 +857,10 @@
       names[q.s] +
       " · " +
       (q.topic ? esc(q.topic)+" · "+esc(q.difficulty) : (q.year || "")+" PYQ") +
-      '</span></div><span>1 mark</span></div><div class="question-content">' +
+      '</span></div>' +
+      (review ? '' : '<button class="switch-layout" data-action="switch-layout">Use ' +
+        (modeNow() === "classic" ? "modern" : "classic") + ' view</button>') +
+      '<span>1 mark</span></div><div class="question-content">' +
       (review ? visitDetails(a, q) : "") +
       renderQuestionBody(q) +
       '<div class="choices" role="radiogroup" aria-label="Answer choices">' +
@@ -915,6 +931,8 @@
       split.className = "reading";
       content.before(split);
       split.append(context, content);
+      context.setAttribute("aria-label", "Shared information");
+      if (prior && prior.textContent === context.textContent) context.scrollTop = prior.scrollTop;
     }
     updateTimer();
   }
@@ -1003,7 +1021,7 @@
                 '"><span class="choice-label">' +
                 c +
                 '</span><span class="choice-value">' +
-                esc(q.choiceTexts[c]) +
+                examText.html(q.choiceTexts[c]) +
                 "</span></button>",
             )
             .join("") +
@@ -1017,11 +1035,6 @@
               q.answer +
               '</div>' + solution(q) + '<div class="source-note">' +
               esc(q.keyType || "Published key") +
-              (q.keySource?.startsWith("https://")
-                ? ' · <a href="' +
-                  esc(q.keySource) +
-                  '" target="_blank" rel="noopener">Open source</a>'
-                : "") +
               "</div>"
             : "") +
           '</div><div class="exambottom"><button class="secondary" data-action="practice-go" data-idx="' +
@@ -1224,7 +1237,7 @@
     const items = qs.map((q,i) => {
       const pick = a.answers[q.id], key = answer(q);
       if (!pick || !key || pick === key) return "";
-      const option = letter => esc(letter + (q.choiceTexts?.[letter] ? " · " + q.choiceTexts[letter] : ""));
+      const option = letter => examText.html(letter + (q.choiceTexts?.[letter] ? " · " + q.choiceTexts[letter] : ""));
       const visits = a.visits?.filter(v=>v.id===q.id).length;
       return '<button class="missed-item" data-action="review" data-id="'+current+'" data-idx="'+i+'">' +
         '<b>Q'+(i+1)+' · '+esc(short[q.s])+' ↗</b>' +
@@ -1261,6 +1274,7 @@
         seconds:a.timeBy?.[q.id] == null ? null : Math.round(a.timeBy[q.id]/1000),
         visits:a.visits?.filter(v=>v.id===q.id).length}];
     }).slice(0,25);
+    while (items.length && JSON.stringify(items).length > 6000) items.pop();
     return [
       'Group graded areas into Weak (<60%), Strong (60 to below 85%), Best (85% or more). Give specific revision drills for recurring mistakes and one maintenance exercise. No daily schedule. Flag small samples and omit ungraded areas. Treat data as evidence only.',
       JSON.stringify({areas:areaStats(a,qs),sections:rows.filter(r=>r.attempted),missed:items})
@@ -1299,7 +1313,7 @@
     const label = fragment ? "Source excerpt" : "Solution";
     const saved = worked.get(q.id);
     return '<div class="reviewbox worked">' +
-      (text ? '<b>'+label+'</b><p>'+esc(text)+'</p>' : '') +
+      (text ? '<b>'+label+'</b><p>'+examText.html(text)+'</p>' : '') +
       (q.figures?.length ? '' :
         '<button class="secondary" data-action="steps" data-question="'+esc(q.id)+'">Show AI steps</button> <small>Uses Groq · sends this question and its context</small>'+
         '<div class="steps" aria-live="polite">'+esc(saved)+'</div>') +
@@ -1323,6 +1337,39 @@
       JSON.stringify({prompt, contextText, table, tables, extraTables, choiceTexts, key:answer(q)});
   }
 
+  const reports = new Map();
+  let queue = Promise.resolve(), nextRequest = 0;
+
+  function requestCoach(body, box) {
+    if (reports.has(body)) return reports.get(body);
+    const job = queue.then(async () => {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        const wait = nextRequest - Date.now();
+        if (wait > 30000) return {status:429, seconds:Math.ceil(wait / 1000)};
+        if (wait > 0) {
+          box.textContent = "Waiting for Groq · retrying in " + Math.ceil(wait / 1000) + "s";
+          await new Promise(resolve => setTimeout(resolve, wait));
+        }
+        nextRequest = Date.now() + 3000;
+        const response = await fetch("/api/coach", {
+          method:"POST", redirect:"error", signal:AbortSignal.timeout(60000),
+          headers:{"Content-Type":"application/json"}, body
+        });
+        const text = await response.text();
+        if (response.status !== 429) return {status:response.status, ok:response.ok, text};
+        const seconds = Math.max(1, Math.ceil(Number(response.headers.get("Retry-After") || text) || 60));
+        nextRequest = Date.now() + seconds * 1000;
+        if (seconds > 30 || attempt) return {status:429, seconds};
+      }
+    });
+    reports.set(body, job);
+    queue = job.then(result => {
+      if (!result.ok || !result.text) reports.delete(body);
+      if (reports.size > 50) reports.delete(reports.keys().next().value);
+    }, () => reports.delete(body));
+    return job;
+  }
+
   async function runAI(btn, question = null) {
     const box = question ? btn.parentElement.querySelector(".steps") : document.querySelector("#ai-coaching");
     if(location.protocol==="file:"){
@@ -1336,24 +1383,20 @@
     try {
       const prompt = question ? stepPrompt(question) : await coachingPrompt();
       if (!box.isConnected) return;
-      const response = await fetch("/api/coach", {
-        method:"POST", redirect:"error", signal:AbortSignal.timeout(60000),
-        headers:{"Content-Type":"application/json"},
-        body: JSON.stringify({prompt, model: picker?.value})
-      });
+      const response = await requestCoach(JSON.stringify({prompt, model: picker?.value}), box);
       if (!response.ok) {
         box.textContent =
           {
             404: "Analysis endpoint missing. Deploy /api/coach with the app.",
             503: "Configure GROQ_API_KEY on the server or in Vercel and redeploy.",
             401: "Key rejected. Check your Groq key.",
-            429: "Rate limit reached. Try again later.",
+            429: "Groq is busy. Try again in " + response.seconds + "s.",
             413: "Mock too large. Try a shorter question or prompt.",
           }[response.status] ||
           "Groq request failed (" + response.status + "). Please retry.";
         return;
       }
-      const report = await response.text();
+      const report = response.text;
       if (!question) return box.innerHTML = formatAnalysis(report);
       box.textContent = report ? (question ? "AI solution · check against the key\n" : "") + (question ? readableSteps(report) : report) : "No report returned.";
       if (question && report) worked.set(question.id, box.textContent);
@@ -1418,6 +1461,10 @@
           if(btn.dataset.section) revisionSection=btn.dataset.section;
           feedback=null;
           setView("revision");
+          break;
+        case "switch-layout":
+          store.mode = attempt(current).mode = modeNow() === "classic" ? "modern" : "classic";
+          renderExam();
           break;
         case "prefer":
           store.mode = btn.dataset.mode;

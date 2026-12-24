@@ -17,7 +17,8 @@ export async function coach(data,token,reply,request=fetch){
          {role:'user',content:prompt}
        ]})
      })
-     if(!result.ok)return reply([401,413,429].includes(result.status)?result.status:502)
+     if(result.status===429)return reply(429,result.headers.get('retry-after') || '60')
+     if(!result.ok)return reply([401,413].includes(result.status)?result.status:502)
      const text=(await result.json()).choices?.[0]?.message?.content
      if(!text?.trim())return reply(502)
      reply(200,text)

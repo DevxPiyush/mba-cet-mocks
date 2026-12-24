@@ -2608,3 +2608,67 @@ dialog.pause-warning {
 .revision .choices { margin: 20px 0 }
 .revision .context { max-height: 42vh; overflow: auto }
 nav button { white-space: nowrap }
+
+/* A single sectional already has its title and progress in the exam header. */
+.examleft .sectiontabs:has(> button:only-child) { display: none }
+.qtop .switch-layout {
+    margin-left: auto;
+    padding: 6px 10px;
+    border: 1px solid #ccd8e5;
+    border-radius: 6px;
+    background: white;
+    color: #24537c;
+    font-size: .82rem;
+}
+.qtop { gap: 12px; flex-wrap: wrap }
+.examgrid .question-text, .examgrid .choices { max-width: 84ch }
+.examgrid .question-text { line-height: 1.7; font-size: 1.05rem }
+.examgrid .question-text strong { font-weight: 750; color: #153e70 }
+.examgrid .reading .context-text {
+    font: 1.06rem/1.72 system-ui, sans-serif;
+    max-width: 76ch;
+    margin-inline: auto;
+    color: #20344a;
+}
+.classic-exam .examgrid .choices { gap: 7px !important }
+.classic-exam .examgrid .choices button {
+    border: 1px solid #dce4ed !important;
+    border-radius: 7px !important;
+    padding: 11px 14px !important;
+    line-height: 1.5;
+}
+.classic-exam .examgrid .choices button.selected {
+    border-color: #2977ba !important;
+    background: #edf6ff !important;
+}
+@media (min-width: 900px) {
+    .classic-exam .examgrid .question-content,
+    .classic-exam .examgrid .reading .context { padding: 24px clamp(22px, 2vw, 40px) }
+    .classic-exam .examgrid .reading .context { background: #f8fafc; border-color: #dce4ed }
+}
+
+/* Keep visual alternatives side by side when the viewport allows it. */
+.examgrid .choices:has(.option-image) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 142px), 1fr));
+    max-width: 900px;
+    gap: 10px;
+}
+.examgrid .choices:has(.option-image) button {
+    min-width: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.examgrid .choices:has(.option-image) .choice-value {
+    flex: none;
+    min-width: 0;
+    max-width: 100%;
+}
+.examgrid .choices .option-image { margin: auto; object-fit: contain }
+.examgrid .question-content:has(.option-image) .exam-diagram {
+    width: min(100%, 580px);
+    height: auto;
+    object-fit: contain;
+}

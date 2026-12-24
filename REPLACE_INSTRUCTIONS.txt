@@ -1,0 +1,10 @@
+MBA CET sectional QUESTION DATA ONLY — revision 3
+
+1. Stop or finish any in-progress sectional attempt.
+2. Back up and replace the existing sectional-data/ directory with the entire sectional-data/ directory from this ZIP. Keep your existing website, sectional module and CSS.
+3. Restart the app/development server or hard-refresh the web page to avoid stale cached JSON.
+4. Start a fresh sectional. The test IDs remain lr-01...20, qa-01...20, va-01...20, ar-01...20, but the questions/order have changed. Do not resume an old saved state. If using the original drop-in module, clear its old sectional records (localStorage keys beginning cet-sectionals-v1: or cet-sectionals-v2:) after backing them up. Do not clear unrelated mock history.
+
+The VA-01 screenshot passage is reconstructed at questions 1–8. Display contextText in the separate left pane and prompt in the right pane; never concatenate explanations or answer choices into either. The interface patch is a separate file and is not included here.
+
+VALIDATION.json records actual counts, topic deficits, excluded content, known overlap with full mocks, source-key verification limitations and structural checks.

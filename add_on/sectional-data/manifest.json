@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 3,
   "tests": [
     {
       "id": "lr-01",
@@ -24,18 +24,18 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
+        "series": 7,
+        "input/output": 3,
+        "critical reasoning": 4,
+        "blood relation": 3,
+        "directions": 5,
         "miscellaneous/data sufficiency": 17,
-        "inequalities": 2,
         "syllogism": 4,
+        "inequalities": 2,
         "seating": 3,
-        "puzzles": 7,
-        "ranking": 3,
-        "coding": 4,
-        "critical reasoning": 6,
-        "directions": 4,
-        "series": 4,
-        "input/output": 2,
-        "blood relation": 4
+        "coding": 5,
+        "ranking": 1,
+        "puzzles": 6
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -43,11 +43,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Easy": 18,
-        "Medium": 26,
-        "Hard": 16
+        "Easy": 23,
+        "Hard": 13,
+        "Medium": 24
       },
-      "existingMockOverlap": 17,
+      "existingMockOverlap": 22,
       "complete": true
     },
     {
@@ -73,17 +73,18 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "miscellaneous/data sufficiency": 20,
-        "critical reasoning": 6,
+        "directions": 7,
+        "miscellaneous/data sufficiency": 12,
+        "series": 10,
         "coding": 5,
-        "blood relation": 3,
-        "series": 5,
-        "directions": 3,
-        "syllogism": 4,
-        "seating": 4,
-        "puzzles": 7,
-        "ranking": 2,
-        "inequalities": 1
+        "syllogism": 5,
+        "input/output": 1,
+        "seating": 3,
+        "critical reasoning": 6,
+        "ranking": 3,
+        "inequalities": 2,
+        "blood relation": 1,
+        "puzzles": 5
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -91,9 +92,9 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Easy": 20,
-        "Medium": 24,
-        "Hard": 16
+        "Medium": 20,
+        "Hard": 13,
+        "Easy": 27
       },
       "existingMockOverlap": 19,
       "complete": true
@@ -121,17 +122,19 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "ranking": 2,
-        "blood relation": 3,
-        "coding": 5,
-        "seating": 10,
-        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 17,
+        "syllogism": 4,
+        "critical reasoning": 4,
+        "series": 7,
+        "alphanumeric series": 1,
+        "directions": 3,
         "puzzles": 2,
-        "syllogism": 7,
-        "miscellaneous/data sufficiency": 12,
-        "series": 5,
-        "directions": 6,
-        "inequalities": 2
+        "coding": 5,
+        "ranking": 4,
+        "blood relation": 3,
+        "input/output": 1,
+        "seating": 8,
+        "inequalities": 1
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -139,11 +142,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Medium": 24,
-        "Easy": 23,
-        "Hard": 13
+        "Easy": 25,
+        "Medium": 20,
+        "Hard": 15
       },
-      "existingMockOverlap": 19,
+      "existingMockOverlap": 22,
       "complete": true
     },
     {
@@ -169,17 +172,19 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "miscellaneous/data sufficiency": 22,
-        "directions": 3,
-        "critical reasoning": 6,
-        "series": 4,
-        "puzzles": 8,
-        "syllogism": 4,
+        "coding": 5,
+        "series": 10,
+        "ranking": 5,
+        "miscellaneous/data sufficiency": 16,
+        "alphanumeric series": 1,
         "blood relation": 3,
-        "seating": 4,
-        "coding": 4,
-        "input/output": 1,
-        "ranking": 1
+        "directions": 5,
+        "seating": 3,
+        "critical reasoning": 4,
+        "input/output": 2,
+        "syllogism": 4,
+        "puzzles": 1,
+        "inequalities": 1
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -187,11 +192,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Easy": 23,
-        "Hard": 15,
-        "Medium": 22
+        "Medium": 22,
+        "Easy": 27,
+        "Hard": 11
       },
-      "existingMockOverlap": 19,
+      "existingMockOverlap": 18,
       "complete": true
     },
     {
@@ -217,18 +222,17 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
+        "series": 10,
+        "seating": 3,
         "coding": 5,
-        "critical reasoning": 6,
-        "puzzles": 3,
+        "directions": 6,
+        "miscellaneous/data sufficiency": 16,
+        "ranking": 5,
+        "critical reasoning": 5,
+        "puzzles": 2,
         "blood relation": 3,
-        "miscellaneous/data sufficiency": 18,
         "inequalities": 1,
-        "syllogism": 4,
-        "directions": 3,
-        "series": 4,
-        "seating": 4,
-        "ranking": 3,
-        "input/output": 6
+        "syllogism": 4
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -236,11 +240,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Easy": 18,
-        "Hard": 16,
-        "Medium": 26
+        "Easy": 22,
+        "Medium": 26,
+        "Hard": 12
       },
-      "existingMockOverlap": 19,
+      "existingMockOverlap": 18,
       "complete": true
     },
     {
@@ -266,18 +270,19 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "miscellaneous/data sufficiency": 17,
-        "seating": 8,
-        "input/output": 3,
-        "critical reasoning": 6,
-        "coding": 3,
-        "ranking": 2,
-        "puzzles": 3,
+        "directions": 5,
+        "puzzles": 9,
+        "coding": 5,
+        "blood relation": 3,
+        "syllogism": 4,
+        "critical reasoning": 5,
+        "miscellaneous/data sufficiency": 12,
+        "seating": 3,
         "series": 5,
         "inequalities": 1,
-        "directions": 5,
-        "syllogism": 4,
-        "blood relation": 3
+        "ranking": 4,
+        "alphanumeric series": 1,
+        "input/output": 3
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -285,9 +290,9 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Easy": 18,
         "Medium": 21,
-        "Hard": 21
+        "Hard": 21,
+        "Easy": 18
       },
       "existingMockOverlap": 19,
       "complete": true
@@ -315,17 +320,19 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "seating": 10,
-        "critical reasoning": 6,
-        "miscellaneous/data sufficiency": 15,
-        "puzzles": 5,
-        "ranking": 3,
-        "syllogism": 6,
-        "series": 4,
+        "miscellaneous/data sufficiency": 14,
+        "directions": 6,
+        "series": 8,
+        "ranking": 4,
         "blood relation": 3,
-        "coding": 3,
-        "inequalities": 1,
-        "directions": 4
+        "coding": 4,
+        "input/output": 1,
+        "seating": 2,
+        "critical reasoning": 6,
+        "syllogism": 6,
+        "alphanumeric series": 2,
+        "inequalities": 3,
+        "puzzles": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -333,11 +340,11 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Hard": 22,
         "Easy": 18,
-        "Medium": 20
+        "Medium": 29,
+        "Hard": 13
       },
-      "existingMockOverlap": 19,
+      "existingMockOverlap": 18,
       "complete": true
     },
     {
@@ -363,17 +370,16 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "critical reasoning": 7,
-        "puzzles": 8,
-        "syllogism": 7,
-        "seating": 4,
-        "miscellaneous/data sufficiency": 13,
-        "blood relation": 3,
+        "ranking": 4,
+        "critical reasoning": 6,
+        "coding": 2,
         "directions": 6,
-        "coding": 4,
-        "series": 4,
-        "input/output": 2,
-        "ranking": 2
+        "series": 7,
+        "miscellaneous/data sufficiency": 14,
+        "puzzles": 4,
+        "blood relation": 3,
+        "syllogism": 4,
+        "seating": 10
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -381,11 +387,11 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Hard": 21,
-        "Medium": 21,
-        "Easy": 18
+        "Easy": 18,
+        "Hard": 20,
+        "Medium": 22
       },
-      "existingMockOverlap": 18,
+      "existingMockOverlap": 19,
       "complete": true
     },
     {
@@ -411,18 +417,18 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "inequalities": 2,
-        "miscellaneous/data sufficiency": 13,
-        "seating": 10,
-        "blood relation": 3,
-        "coding": 4,
-        "puzzles": 6,
-        "series": 4,
-        "critical reasoning": 6,
+        "alphanumeric series": 2,
         "syllogism": 4,
-        "ranking": 2,
+        "miscellaneous/data sufficiency": 12,
+        "puzzles": 7,
+        "series": 7,
+        "coding": 4,
+        "critical reasoning": 6,
         "directions": 5,
-        "input/output": 1
+        "input/output": 3,
+        "seating": 7,
+        "blood relation": 2,
+        "ranking": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -430,11 +436,11 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Medium": 22,
         "Easy": 18,
-        "Hard": 20
+        "Medium": 19,
+        "Hard": 23
       },
-      "existingMockOverlap": 18,
+      "existingMockOverlap": 19,
       "complete": true
     },
     {
@@ -460,17 +466,17 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "series": 4,
-        "coding": 3,
-        "syllogism": 4,
-        "puzzles": 7,
-        "miscellaneous/data sufficiency": 15,
+        "series": 9,
         "critical reasoning": 6,
-        "seating": 10,
+        "syllogism": 4,
+        "seating": 4,
         "blood relation": 3,
+        "puzzles": 7,
         "directions": 3,
-        "ranking": 1,
-        "input/output": 4
+        "ranking": 4,
+        "miscellaneous/data sufficiency": 12,
+        "input/output": 3,
+        "coding": 5
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -479,8 +485,8 @@
       },
       "difficultyActual": {
         "Easy": 18,
-        "Medium": 21,
-        "Hard": 21
+        "Hard": 21,
+        "Medium": 21
       },
       "existingMockOverlap": 19,
       "complete": true
@@ -508,17 +514,19 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "puzzles": 5,
-        "critical reasoning": 9,
-        "miscellaneous/data sufficiency": 16,
-        "syllogism": 5,
-        "series": 3,
-        "seating": 10,
-        "coding": 1,
-        "directions": 3,
+        "critical reasoning": 6,
+        "coding": 3,
+        "alphanumeric series": 1,
+        "miscellaneous/data sufficiency": 12,
         "blood relation": 3,
+        "puzzles": 10,
+        "directions": 4,
+        "seating": 6,
+        "input/output": 1,
         "inequalities": 1,
-        "ranking": 4
+        "ranking": 2,
+        "series": 6,
+        "syllogism": 5
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -526,11 +534,11 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Hard": 30,
-        "Medium": 21,
+        "Hard": 25,
+        "Medium": 26,
         "Easy": 9
       },
-      "existingMockOverlap": 19,
+      "existingMockOverlap": 18,
       "complete": true
     },
     {
@@ -556,17 +564,17 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "directions": 7,
-        "blood relation": 3,
-        "seating": 10,
+        "coding": 3,
         "critical reasoning": 6,
-        "inequalities": 1,
-        "ranking": 3,
-        "miscellaneous/data sufficiency": 12,
-        "syllogism": 6,
-        "series": 5,
-        "coding": 2,
-        "puzzles": 5
+        "blood relation": 3,
+        "miscellaneous/data sufficiency": 14,
+        "alphanumeric series": 2,
+        "directions": 8,
+        "syllogism": 4,
+        "ranking": 4,
+        "seating": 10,
+        "input/output": 1,
+        "series": 5
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -574,11 +582,11 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Hard": 28,
-        "Medium": 23,
+        "Medium": 25,
+        "Hard": 26,
         "Easy": 9
       },
-      "existingMockOverlap": 19,
+      "existingMockOverlap": 21,
       "complete": true
     },
     {
@@ -604,17 +612,14 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "critical reasoning": 7,
-        "miscellaneous/data sufficiency": 18,
-        "directions": 3,
-        "syllogism": 7,
-        "series": 3,
-        "puzzles": 9,
-        "coding": 5,
-        "seating": 2,
-        "input/output": 2,
+        "miscellaneous/data sufficiency": 16,
+        "series": 8,
+        "critical reasoning": 6,
+        "ranking": 5,
+        "syllogism": 6,
+        "directions": 10,
         "blood relation": 3,
-        "ranking": 1
+        "seating": 6
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -622,11 +627,11 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Medium": 21,
-        "Hard": 30,
-        "Easy": 9
+        "Hard": 26,
+        "Easy": 9,
+        "Medium": 25
       },
-      "existingMockOverlap": 17,
+      "existingMockOverlap": 19,
       "complete": true
     },
     {
@@ -652,16 +657,16 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "miscellaneous/data sufficiency": 23,
-        "puzzles": 8,
-        "syllogism": 5,
-        "blood relation": 3,
-        "series": 3,
+        "ranking": 3,
+        "directions": 6,
+        "miscellaneous/data sufficiency": 16,
         "critical reasoning": 6,
-        "coding": 2,
-        "ranking": 5,
-        "directions": 3,
-        "seating": 2
+        "seating": 3,
+        "series": 5,
+        "syllogism": 6,
+        "coding": 5,
+        "blood relation": 4,
+        "puzzles": 6
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -669,11 +674,11 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Easy": 9,
-        "Hard": 29,
-        "Medium": 22
+        "Medium": 25,
+        "Hard": 26,
+        "Easy": 9
       },
-      "existingMockOverlap": 19,
+      "existingMockOverlap": 24,
       "complete": true
     },
     {
@@ -699,17 +704,16 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "syllogism": 7,
-        "ranking": 3,
-        "seating": 4,
-        "miscellaneous/data sufficiency": 21,
-        "puzzles": 4,
-        "critical reasoning": 7,
+        "critical reasoning": 6,
+        "miscellaneous/data sufficiency": 19,
+        "series": 7,
+        "input/output": 6,
+        "seating": 5,
+        "ranking": 5,
+        "syllogism": 4,
         "directions": 4,
-        "inequalities": 1,
-        "blood relation": 2,
-        "series": 5,
-        "coding": 2
+        "blood relation": 3,
+        "puzzles": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -717,11 +721,11 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Medium": 26,
-        "Hard": 25,
+        "Hard": 29,
+        "Medium": 22,
         "Easy": 9
       },
-      "existingMockOverlap": 17,
+      "existingMockOverlap": 20,
       "complete": true
     },
     {
@@ -747,17 +751,16 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "series": 2,
-        "directions": 8,
-        "ranking": 2,
-        "miscellaneous/data sufficiency": 17,
-        "blood relation": 5,
-        "critical reasoning": 8,
-        "syllogism": 5,
-        "seating": 5,
-        "coding": 4,
-        "input/output": 3,
-        "puzzles": 1
+        "critical reasoning": 6,
+        "ranking": 4,
+        "series": 6,
+        "syllogism": 4,
+        "directions": 3,
+        "puzzles": 9,
+        "miscellaneous/data sufficiency": 14,
+        "seating": 10,
+        "coding": 1,
+        "blood relation": 3
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -765,11 +768,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Medium": 17,
-        "Hard": 37,
-        "Easy": 6
+        "Hard": 33,
+        "Easy": 6,
+        "Medium": 21
       },
-      "existingMockOverlap": 17,
+      "existingMockOverlap": 18,
       "complete": true
     },
     {
@@ -795,15 +798,16 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "miscellaneous/data sufficiency": 16,
-        "syllogism": 8,
-        "directions": 3,
+        "alphanumeric series": 2,
         "critical reasoning": 6,
-        "series": 3,
+        "miscellaneous/data sufficiency": 20,
+        "directions": 3,
+        "series": 4,
         "blood relation": 3,
-        "seating": 10,
-        "puzzles": 10,
-        "input/output": 1
+        "syllogism": 4,
+        "seating": 9,
+        "puzzles": 5,
+        "ranking": 4
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -811,11 +815,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
+        "Easy": 6,
         "Hard": 36,
-        "Medium": 18,
-        "Easy": 6
+        "Medium": 18
       },
-      "existingMockOverlap": 15,
+      "existingMockOverlap": 16,
       "complete": true
     },
     {
@@ -841,14 +845,15 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "miscellaneous/data sufficiency": 30,
-        "seating": 5,
         "critical reasoning": 6,
-        "syllogism": 4,
-        "blood relation": 3,
+        "miscellaneous/data sufficiency": 20,
+        "series": 6,
         "directions": 4,
-        "series": 5,
-        "input/output": 3
+        "seating": 8,
+        "puzzles": 7,
+        "syllogism": 4,
+        "blood relation": 4,
+        "input/output": 1
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -856,11 +861,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Medium": 20,
-        "Hard": 34,
+        "Hard": 41,
+        "Medium": 13,
         "Easy": 6
       },
-      "existingMockOverlap": 16,
+      "existingMockOverlap": 17,
       "complete": true
     },
     {
@@ -886,16 +891,17 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "miscellaneous/data sufficiency": 12,
-        "syllogism": 7,
+        "series": 6,
+        "syllogism": 4,
         "puzzles": 8,
-        "ranking": 2,
-        "critical reasoning": 8,
-        "series": 3,
-        "seating": 10,
-        "coding": 1,
-        "blood relation": 5,
-        "directions": 4
+        "blood relation": 3,
+        "miscellaneous/data sufficiency": 11,
+        "critical reasoning": 6,
+        "directions": 8,
+        "seating": 8,
+        "ranking": 4,
+        "inequalities": 1,
+        "alphanumeric series": 1
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -904,8 +910,8 @@
       },
       "difficultyActual": {
         "Easy": 6,
-        "Medium": 18,
-        "Hard": 36
+        "Medium": 17,
+        "Hard": 37
       },
       "existingMockOverlap": 18,
       "complete": true
@@ -933,16 +939,17 @@
         "miscellaneous/data sufficiency": 4
       },
       "topicActual": {
-        "blood relation": 3,
-        "seating": 2,
-        "syllogism": 4,
-        "miscellaneous/data sufficiency": 25,
         "critical reasoning": 6,
-        "series": 2,
-        "ranking": 4,
+        "puzzles": 6,
+        "series": 5,
+        "alphanumeric series": 1,
+        "miscellaneous/data sufficiency": 17,
+        "syllogism": 5,
+        "blood relation": 5,
         "directions": 3,
-        "puzzles": 10,
-        "input/output": 1
+        "input/output": 1,
+        "ranking": 1,
+        "seating": 10
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -950,9 +957,9 @@
         "Hard": 0.55
       },
       "difficultyActual": {
+        "Hard": 36,
         "Easy": 6,
-        "Medium": 19,
-        "Hard": 35
+        "Medium": 18
       },
       "existingMockOverlap": 17,
       "complete": true
@@ -977,10 +984,9 @@
       },
       "topicActual": {
         "arithmetic": 28,
-        "geometry": 7,
-        "probability/permutation": 1,
-        "number system": 3,
-        "series": 1
+        "geometry": 6,
+        "series": 1,
+        "number system": 5
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -988,11 +994,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Easy": 18,
-        "Medium": 18,
+        "Medium": 17,
+        "Easy": 19,
         "Hard": 4
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 23,
       "complete": true
     },
     {
@@ -1015,10 +1021,11 @@
       },
       "topicActual": {
         "arithmetic": 28,
-        "geometry": 3,
-        "data sufficiency": 2,
-        "number system": 6,
-        "series": 1
+        "number system": 5,
+        "geometry": 4,
+        "series": 1,
+        "probability/permutation": 1,
+        "data sufficiency": 1
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -1026,8 +1033,8 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Medium": 18,
-        "Easy": 18,
+        "Easy": 19,
+        "Medium": 17,
         "Hard": 4
       },
       "existingMockOverlap": 22,
@@ -1052,10 +1059,10 @@
         "series": 1
       },
       "topicActual": {
-        "number system": 5,
+        "geometry": 5,
+        "number system": 6,
         "arithmetic": 27,
         "series": 1,
-        "geometry": 6,
         "data sufficiency": 1
       },
       "difficultyTarget": {
@@ -1064,11 +1071,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Easy": 20,
-        "Medium": 16,
-        "Hard": 4
+        "Hard": 4,
+        "Easy": 18,
+        "Medium": 18
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 23,
       "complete": true
     },
     {
@@ -1090,11 +1097,11 @@
         "series": 1
       },
       "topicActual": {
-        "arithmetic": 27,
+        "data sufficiency": 1,
         "number system": 5,
-        "algebra": 1,
+        "arithmetic": 29,
         "series": 1,
-        "geometry": 6
+        "geometry": 4
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -1102,11 +1109,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Easy": 19,
-        "Medium": 17,
-        "Hard": 4
+        "Hard": 4,
+        "Easy": 18,
+        "Medium": 18
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 23,
       "complete": true
     },
     {
@@ -1128,12 +1135,11 @@
         "series": 1
       },
       "topicActual": {
-        "arithmetic": 26,
-        "number system": 6,
+        "algebra": 1,
+        "arithmetic": 29,
         "geometry": 4,
-        "series": 1,
-        "data sufficiency": 2,
-        "algebra": 1
+        "number system": 5,
+        "series": 1
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -1142,10 +1148,10 @@
       },
       "difficultyActual": {
         "Hard": 4,
-        "Medium": 17,
-        "Easy": 19
+        "Medium": 18,
+        "Easy": 18
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 24,
       "complete": true
     },
     {
@@ -1167,13 +1173,13 @@
         "series": 1
       },
       "topicActual": {
-        "arithmetic": 28,
-        "number system": 5,
-        "probability/permutation": 1,
-        "data sufficiency": 1,
+        "series": 1,
+        "arithmetic": 27,
         "geometry": 3,
-        "algebra": 1,
-        "series": 1
+        "number system": 4,
+        "DI": 3,
+        "probability/permutation": 1,
+        "algebra": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -1181,11 +1187,11 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Medium": 19,
-        "Hard": 8,
-        "Easy": 13
+        "Easy": 14,
+        "Medium": 18,
+        "Hard": 8
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 24,
       "complete": true
     },
     {
@@ -1207,10 +1213,11 @@
         "series": 1
       },
       "topicActual": {
-        "series": 2,
         "arithmetic": 28,
-        "geometry": 5,
-        "number system": 5
+        "number system": 4,
+        "series": 3,
+        "data sufficiency": 2,
+        "geometry": 3
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -1218,11 +1225,11 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Easy": 12,
         "Medium": 20,
-        "Hard": 8
+        "Hard": 8,
+        "Easy": 12
       },
-      "existingMockOverlap": 24,
+      "existingMockOverlap": 22,
       "complete": true
     },
     {
@@ -1244,12 +1251,11 @@
         "series": 1
       },
       "topicActual": {
-        "number system": 3,
-        "probability/permutation": 2,
+        "arithmetic": 31,
         "geometry": 3,
-        "data sufficiency": 2,
-        "series": 2,
-        "arithmetic": 28
+        "data sufficiency": 1,
+        "number system": 4,
+        "series": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -1257,9 +1263,9 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Easy": 15,
+        "Medium": 20,
         "Hard": 8,
-        "Medium": 17
+        "Easy": 12
       },
       "existingMockOverlap": 22,
       "complete": true
@@ -1283,13 +1289,13 @@
         "series": 1
       },
       "topicActual": {
-        "arithmetic": 26,
+        "arithmetic": 28,
+        "number system": 4,
         "series": 1,
+        "probability/permutation": 2,
         "geometry": 3,
-        "DI": 2,
-        "number system": 6,
-        "data sufficiency": 1,
-        "algebra": 1
+        "algebra": 1,
+        "data sufficiency": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -1297,11 +1303,11 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Medium": 20,
-        "Easy": 12,
-        "Hard": 8
+        "Hard": 8,
+        "Easy": 13,
+        "Medium": 19
       },
-      "existingMockOverlap": 23,
+      "existingMockOverlap": 22,
       "complete": true
     },
     {
@@ -1323,12 +1329,13 @@
         "series": 1
       },
       "topicActual": {
-        "arithmetic": 27,
         "geometry": 3,
-        "number system": 5,
-        "data sufficiency": 1,
+        "arithmetic": 29,
+        "probability/permutation": 1,
         "series": 1,
-        "DI": 3
+        "number system": 3,
+        "data sufficiency": 2,
+        "algebra": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -1336,11 +1343,11 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Medium": 20,
-        "Easy": 12,
-        "Hard": 8
+        "Medium": 19,
+        "Hard": 8,
+        "Easy": 13
       },
-      "existingMockOverlap": 23,
+      "existingMockOverlap": 21,
       "complete": true
     },
     {
@@ -1363,10 +1370,11 @@
       },
       "topicActual": {
         "arithmetic": 30,
-        "series": 2,
+        "number system": 4,
         "geometry": 3,
-        "number system": 3,
-        "data sufficiency": 2
+        "data sufficiency": 1,
+        "algebra": 1,
+        "series": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -1375,10 +1383,10 @@
       },
       "difficultyActual": {
         "Hard": 14,
-        "Easy": 8,
-        "Medium": 18
+        "Medium": 19,
+        "Easy": 7
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 24,
       "complete": true
     },
     {
@@ -1400,13 +1408,12 @@
         "series": 1
       },
       "topicActual": {
-        "number system": 4,
-        "arithmetic": 27,
-        "probability/permutation": 2,
-        "series": 1,
-        "algebra": 1,
+        "probability/permutation": 1,
+        "arithmetic": 29,
         "data sufficiency": 2,
-        "geometry": 3
+        "geometry": 4,
+        "series": 1,
+        "number system": 3
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -1414,8 +1421,8 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Medium": 20,
         "Hard": 14,
+        "Medium": 20,
         "Easy": 6
       },
       "existingMockOverlap": 22,
@@ -1440,13 +1447,12 @@
         "series": 1
       },
       "topicActual": {
-        "number system": 3,
-        "arithmetic": 26,
+        "arithmetic": 27,
+        "data sufficiency": 2,
         "geometry": 3,
-        "probability/permutation": 1,
+        "number system": 5,
         "series": 1,
-        "DI": 5,
-        "data sufficiency": 1
+        "probability/permutation": 2
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -1454,11 +1460,11 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Easy": 8,
-        "Medium": 18,
-        "Hard": 14
+        "Medium": 17,
+        "Hard": 14,
+        "Easy": 9
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 20,
       "complete": true
     },
     {
@@ -1481,11 +1487,11 @@
       },
       "topicActual": {
         "arithmetic": 29,
-        "series": 1,
-        "probability/permutation": 1,
+        "number system": 3,
+        "geometry": 3,
         "data sufficiency": 2,
-        "number system": 4,
-        "geometry": 3
+        "probability/permutation": 2,
+        "series": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -1494,10 +1500,10 @@
       },
       "difficultyActual": {
         "Medium": 19,
-        "Easy": 7,
-        "Hard": 14
+        "Hard": 14,
+        "Easy": 7
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 21,
       "complete": true
     },
     {
@@ -1519,13 +1525,13 @@
         "series": 1
       },
       "topicActual": {
+        "arithmetic": 28,
+        "number system": 5,
         "geometry": 3,
-        "arithmetic": 27,
-        "number system": 4,
-        "data sufficiency": 2,
+        "series": 1,
         "algebra": 1,
-        "probability/permutation": 2,
-        "series": 1
+        "probability/permutation": 1,
+        "data sufficiency": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -1533,8 +1539,8 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Easy": 6,
-        "Medium": 20,
+        "Medium": 18,
+        "Easy": 8,
         "Hard": 14
       },
       "existingMockOverlap": 22,
@@ -1559,13 +1565,12 @@
         "series": 1
       },
       "topicActual": {
-        "number system": 4,
+        "number system": 3,
         "geometry": 3,
-        "arithmetic": 25,
-        "data sufficiency": 2,
+        "arithmetic": 30,
         "probability/permutation": 2,
-        "DI": 3,
-        "series": 1
+        "series": 1,
+        "data sufficiency": 1
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -1573,11 +1578,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Easy": 5,
-        "Hard": 22,
+        "Easy": 6,
+        "Hard": 21,
         "Medium": 13
       },
-      "existingMockOverlap": 21,
+      "existingMockOverlap": 22,
       "complete": true
     },
     {
@@ -1599,11 +1604,10 @@
         "series": 1
       },
       "topicActual": {
-        "arithmetic": 27,
-        "algebra": 2,
-        "number system": 3,
-        "geometry": 3,
+        "arithmetic": 29,
         "probability/permutation": 2,
+        "geometry": 3,
+        "number system": 3,
         "data sufficiency": 2,
         "series": 1
       },
@@ -1613,11 +1617,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Hard": 22,
-        "Medium": 11,
-        "Easy": 7
+        "Hard": 21,
+        "Medium": 13,
+        "Easy": 6
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 23,
       "complete": true
     },
     {
@@ -1639,13 +1643,13 @@
         "series": 1
       },
       "topicActual": {
-        "arithmetic": 26,
-        "geometry": 3,
-        "DI": 4,
-        "data sufficiency": 2,
-        "number system": 3,
+        "arithmetic": 29,
+        "algebra": 1,
+        "probability/permutation": 1,
         "series": 1,
-        "probability/permutation": 1
+        "number system": 3,
+        "geometry": 4,
+        "data sufficiency": 1
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -1653,9 +1657,9 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Easy": 6,
         "Hard": 22,
-        "Medium": 12
+        "Medium": 12,
+        "Easy": 6
       },
       "existingMockOverlap": 22,
       "complete": true
@@ -1679,13 +1683,12 @@
         "series": 1
       },
       "topicActual": {
-        "arithmetic": 27,
+        "data sufficiency": 2,
+        "arithmetic": 29,
         "geometry": 3,
         "number system": 3,
         "probability/permutation": 2,
-        "data sufficiency": 2,
-        "series": 1,
-        "algebra": 2
+        "series": 1
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -1694,10 +1697,10 @@
       },
       "difficultyActual": {
         "Hard": 22,
-        "Medium": 13,
-        "Easy": 5
+        "Medium": 11,
+        "Easy": 7
       },
-      "existingMockOverlap": 22,
+      "existingMockOverlap": 20,
       "complete": true
     },
     {
@@ -1719,13 +1722,12 @@
         "series": 1
       },
       "topicActual": {
-        "arithmetic": 26,
-        "data sufficiency": 1,
-        "number system": 3,
-        "geometry": 3,
-        "DI": 5,
+        "arithmetic": 29,
+        "data sufficiency": 2,
+        "number system": 4,
         "series": 1,
-        "probability/permutation": 1
+        "geometry": 3,
+        "algebra": 1
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -1733,11 +1735,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Medium": 12,
         "Hard": 22,
-        "Easy": 6
+        "Medium": 14,
+        "Easy": 4
       },
-      "existingMockOverlap": 23,
+      "existingMockOverlap": 20,
       "complete": true
     },
     {
@@ -1760,13 +1762,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "grammar": 4,
-        "fill blanks": 4,
+        "RC": 12,
+        "fill blanks": 3,
         "sentence correction": 4,
-        "vocabulary": 5,
-        "miscellaneous": 10,
-        "RC": 11,
-        "idioms": 2
+        "vocabulary": 4,
+        "grammar": 2,
+        "miscellaneous": 12,
+        "idioms": 3
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -1774,11 +1776,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Easy": 18,
-        "Medium": 11,
-        "Hard": 11
+        "Hard": 12,
+        "Medium": 10,
+        "Easy": 18
       },
-      "existingMockOverlap": 8,
+      "existingMockOverlap": 16,
       "complete": true
     },
     {
@@ -1801,13 +1803,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "fill blanks": 4,
-        "miscellaneous": 7,
-        "grammar": 5,
-        "idioms": 2,
         "RC": 14,
-        "vocabulary": 4,
-        "sentence correction": 4
+        "vocabulary": 6,
+        "miscellaneous": 9,
+        "sentence correction": 4,
+        "grammar": 2,
+        "fill blanks": 3,
+        "idioms": 2
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -1815,9 +1817,9 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Easy": 17,
-        "Medium": 9,
-        "Hard": 14
+        "Hard": 14,
+        "Easy": 18,
+        "Medium": 8
       },
       "existingMockOverlap": 17,
       "complete": true
@@ -1842,13 +1844,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "miscellaneous": 9,
-        "fill blanks": 5,
-        "RC": 10,
-        "idioms": 2,
-        "vocabulary": 7,
-        "sentence correction": 4,
-        "grammar": 3
+        "fill blanks": 4,
+        "grammar": 6,
+        "miscellaneous": 12,
+        "sentence correction": 6,
+        "vocabulary": 4,
+        "idioms": 4,
+        "RC": 4
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -1856,11 +1858,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Medium": 12,
-        "Hard": 10,
-        "Easy": 18
+        "Easy": 18,
+        "Medium": 18,
+        "Hard": 4
       },
-      "existingMockOverlap": 11,
+      "existingMockOverlap": 12,
       "complete": true
     },
     {
@@ -1884,13 +1886,12 @@
       },
       "topicActual": {
         "grammar": 5,
-        "fill blanks": 3,
-        "sentence correction": 6,
-        "para jumbles": 1,
-        "vocabulary": 4,
-        "RC": 11,
-        "miscellaneous": 6,
-        "idioms": 4
+        "vocabulary": 5,
+        "fill blanks": 4,
+        "RC": 9,
+        "miscellaneous": 9,
+        "sentence correction": 5,
+        "idioms": 3
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -1898,11 +1899,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Medium": 11,
+        "Medium": 13,
         "Easy": 18,
-        "Hard": 11
+        "Hard": 9
       },
-      "existingMockOverlap": 13,
+      "existingMockOverlap": 14,
       "complete": true
     },
     {
@@ -1925,13 +1926,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "RC": 10,
-        "fill blanks": 4,
-        "sentence correction": 7,
-        "idioms": 3,
-        "miscellaneous": 7,
+        "vocabulary": 5,
+        "sentence correction": 4,
+        "idioms": 4,
+        "miscellaneous": 11,
+        "fill blanks": 7,
         "grammar": 5,
-        "vocabulary": 4
+        "RC": 4
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -1939,11 +1940,11 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Hard": 10,
+        "Medium": 18,
         "Easy": 18,
-        "Medium": 12
+        "Hard": 4
       },
-      "existingMockOverlap": 13,
+      "existingMockOverlap": 16,
       "complete": true
     },
     {
@@ -1966,14 +1967,12 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "fill blanks": 3,
+        "vocabulary": 5,
+        "fill blanks": 4,
         "sentence correction": 6,
-        "miscellaneous": 12,
-        "RC": 8,
-        "grammar": 3,
-        "idioms": 3,
-        "para jumbles": 1,
-        "vocabulary": 4
+        "miscellaneous": 10,
+        "RC": 11,
+        "idioms": 4
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -1981,11 +1980,11 @@
         "Hard": 0.2
       },
       "difficultyActual": {
+        "Easy": 12,
         "Medium": 17,
-        "Hard": 11,
-        "Easy": 12
+        "Hard": 11
       },
-      "existingMockOverlap": 12,
+      "existingMockOverlap": 14,
       "complete": true
     },
     {
@@ -2008,14 +2007,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "miscellaneous": 8,
+        "sentence correction": 6,
+        "miscellaneous": 13,
+        "idioms": 3,
+        "grammar": 6,
         "vocabulary": 5,
-        "para jumbles": 1,
         "fill blanks": 3,
-        "grammar": 2,
-        "RC": 11,
-        "sentence correction": 7,
-        "idioms": 3
+        "RC": 4
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -2024,10 +2022,10 @@
       },
       "difficultyActual": {
         "Easy": 12,
-        "Medium": 17,
-        "Hard": 11
+        "Medium": 20,
+        "Hard": 8
       },
-      "existingMockOverlap": 14,
+      "existingMockOverlap": 17,
       "complete": true
     },
     {
@@ -2050,13 +2048,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
+        "miscellaneous": 11,
         "sentence correction": 6,
-        "RC": 11,
-        "miscellaneous": 8,
-        "fill blanks": 5,
-        "vocabulary": 4,
-        "idioms": 4,
-        "grammar": 2
+        "idioms": 3,
+        "fill blanks": 3,
+        "RC": 9,
+        "grammar": 3,
+        "vocabulary": 5
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -2065,8 +2063,8 @@
       },
       "difficultyActual": {
         "Easy": 12,
-        "Medium": 17,
-        "Hard": 11
+        "Medium": 19,
+        "Hard": 9
       },
       "existingMockOverlap": 15,
       "complete": true
@@ -2091,12 +2089,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
+        "miscellaneous": 13,
+        "grammar": 2,
+        "fill blanks": 3,
+        "idioms": 5,
+        "sentence correction": 4,
         "RC": 9,
-        "miscellaneous": 7,
-        "sentence correction": 10,
-        "idioms": 3,
-        "fill blanks": 6,
-        "vocabulary": 5
+        "vocabulary": 4
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -2104,9 +2103,9 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Hard": 9,
+        "Medium": 19,
         "Easy": 12,
-        "Medium": 19
+        "Hard": 9
       },
       "existingMockOverlap": 15,
       "complete": true
@@ -2131,12 +2130,12 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "miscellaneous": 9,
-        "fill blanks": 4,
-        "vocabulary": 6,
-        "sentence correction": 6,
-        "RC": 12,
-        "idioms": 3
+        "miscellaneous": 11,
+        "vocabulary": 5,
+        "sentence correction": 5,
+        "fill blanks": 5,
+        "RC": 10,
+        "idioms": 4
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -2144,9 +2143,9 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Medium": 16,
+        "Medium": 18,
         "Easy": 12,
-        "Hard": 12
+        "Hard": 10
       },
       "existingMockOverlap": 14,
       "complete": true
@@ -2171,14 +2170,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "sentence correction": 8,
-        "vocabulary": 5,
-        "miscellaneous": 5,
-        "grammar": 2,
-        "idioms": 3,
-        "RC": 13,
+        "miscellaneous": 10,
+        "RC": 12,
+        "para jumbles": 2,
         "fill blanks": 3,
-        "para jumbles": 1
+        "sentence correction": 5,
+        "vocabulary": 4,
+        "idioms": 4
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -2187,10 +2185,10 @@
       },
       "difficultyActual": {
         "Medium": 20,
-        "Easy": 6,
-        "Hard": 14
+        "Hard": 14,
+        "Easy": 6
       },
-      "existingMockOverlap": 13,
+      "existingMockOverlap": 15,
       "complete": true
     },
     {
@@ -2213,14 +2211,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
+        "vocabulary": 4,
+        "idioms": 3,
+        "miscellaneous": 10,
+        "fill blanks": 4,
         "sentence correction": 5,
-        "vocabulary": 5,
-        "miscellaneous": 7,
-        "fill blanks": 3,
-        "para jumbles": 2,
-        "grammar": 1,
-        "RC": 13,
-        "idioms": 4
+        "grammar": 2,
+        "RC": 12
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -2228,11 +2225,11 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Medium": 20,
         "Easy": 6,
+        "Medium": 20,
         "Hard": 14
       },
-      "existingMockOverlap": 14,
+      "existingMockOverlap": 16,
       "complete": true
     },
     {
@@ -2255,14 +2252,14 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "miscellaneous": 9,
-        "grammar": 4,
-        "idioms": 2,
-        "fill blanks": 3,
-        "sentence correction": 5,
         "RC": 12,
+        "miscellaneous": 12,
+        "para jumbles": 1,
+        "grammar": 2,
+        "sentence correction": 4,
         "vocabulary": 4,
-        "para jumbles": 1
+        "fill blanks": 3,
+        "idioms": 2
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -2270,11 +2267,11 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Medium": 20,
+        "Hard": 14,
         "Easy": 6,
-        "Hard": 14
+        "Medium": 20
       },
-      "existingMockOverlap": 12,
+      "existingMockOverlap": 15,
       "complete": true
     },
     {
@@ -2298,13 +2295,13 @@
       },
       "topicActual": {
         "vocabulary": 4,
-        "sentence correction": 7,
-        "miscellaneous": 7,
+        "fill blanks": 4,
+        "miscellaneous": 9,
         "idioms": 3,
         "grammar": 1,
-        "fill blanks": 3,
-        "para jumbles": 3,
-        "RC": 12
+        "sentence correction": 6,
+        "RC": 12,
+        "para jumbles": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -2339,13 +2336,14 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "idioms": 4,
+        "grammar": 2,
         "sentence correction": 6,
-        "vocabulary": 4,
-        "RC": 11,
         "miscellaneous": 9,
-        "grammar": 3,
-        "fill blanks": 3
+        "vocabulary": 4,
+        "fill blanks": 3,
+        "idioms": 3,
+        "para jumbles": 1,
+        "RC": 12
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -2357,7 +2355,7 @@
         "Easy": 6,
         "Hard": 14
       },
-      "existingMockOverlap": 11,
+      "existingMockOverlap": 15,
       "complete": true
     },
     {
@@ -2380,13 +2378,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "miscellaneous": 5,
-        "RC": 20,
-        "vocabulary": 4,
-        "para jumbles": 2,
+        "RC": 14,
         "fill blanks": 3,
+        "miscellaneous": 7,
         "sentence correction": 4,
-        "idioms": 2
+        "vocabulary": 4,
+        "idioms": 2,
+        "grammar": 6
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -2394,11 +2392,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Easy": 4,
-        "Hard": 22,
-        "Medium": 14
+        "Hard": 20,
+        "Medium": 13,
+        "Easy": 7
       },
-      "existingMockOverlap": 18,
+      "existingMockOverlap": 16,
       "complete": true
     },
     {
@@ -2421,14 +2419,13 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "vocabulary": 4,
+        "RC": 15,
+        "para jumbles": 4,
         "sentence correction": 4,
-        "miscellaneous": 6,
+        "vocabulary": 4,
         "fill blanks": 3,
-        "RC": 18,
-        "idioms": 2,
-        "grammar": 2,
-        "para jumbles": 1
+        "miscellaneous": 7,
+        "idioms": 3
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -2436,11 +2433,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Easy": 4,
-        "Medium": 14,
-        "Hard": 22
+        "Hard": 20,
+        "Medium": 13,
+        "Easy": 7
       },
-      "existingMockOverlap": 13,
+      "existingMockOverlap": 18,
       "complete": true
     },
     {
@@ -2464,13 +2461,11 @@
       },
       "topicActual": {
         "vocabulary": 4,
-        "fill blanks": 3,
-        "grammar": 2,
-        "RC": 17,
         "idioms": 2,
+        "miscellaneous": 13,
         "sentence correction": 4,
-        "para jumbles": 3,
-        "miscellaneous": 5
+        "RC": 14,
+        "fill blanks": 3
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -2479,10 +2474,10 @@
       },
       "difficultyActual": {
         "Medium": 14,
-        "Hard": 22,
-        "Easy": 4
+        "Easy": 4,
+        "Hard": 22
       },
-      "existingMockOverlap": 18,
+      "existingMockOverlap": 11,
       "complete": true
     },
     {
@@ -2505,11 +2500,12 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "sentence correction": 4,
-        "RC": 17,
-        "fill blanks": 3,
+        "RC": 12,
         "miscellaneous": 9,
-        "idioms": 3,
+        "sentence correction": 7,
+        "grammar": 1,
+        "fill blanks": 3,
+        "idioms": 4,
         "vocabulary": 4
       },
       "difficultyTarget": {
@@ -2518,11 +2514,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
+        "Hard": 20,
         "Medium": 14,
-        "Hard": 22,
-        "Easy": 4
+        "Easy": 6
       },
-      "existingMockOverlap": 17,
+      "existingMockOverlap": 13,
       "complete": true
     },
     {
@@ -2545,13 +2541,14 @@
         "miscellaneous": 2
       },
       "topicActual": {
-        "vocabulary": 4,
+        "miscellaneous": 10,
+        "para jumbles": 1,
         "sentence correction": 4,
-        "RC": 18,
-        "fill blanks": 3,
-        "miscellaneous": 4,
+        "RC": 13,
+        "vocabulary": 4,
         "idioms": 2,
-        "grammar": 5
+        "grammar": 3,
+        "fill blanks": 3
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -2559,11 +2556,11 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Easy": 4,
         "Medium": 14,
-        "Hard": 22
+        "Hard": 21,
+        "Easy": 5
       },
-      "existingMockOverlap": 18,
+      "existingMockOverlap": 15,
       "complete": true
     },
     {
@@ -2584,10 +2581,10 @@
       },
       "topicActual": {
         "figure series": 5,
-        "analogy": 1,
-        "odd figure": 1,
-        "pairs": 2,
-        "missing figure": 1
+        "rotation/reflection": 1,
+        "missing figure": 1,
+        "analogy": 2,
+        "pairs": 1
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -2596,8 +2593,8 @@
       },
       "difficultyActual": {
         "Easy": 5,
-        "Hard": 1,
-        "Medium": 4
+        "Medium": 4,
+        "Hard": 1
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -2619,11 +2616,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "figure series": 6,
-        "analogy": 1,
-        "rotation/reflection": 1,
+        "figure series": 5,
         "pairs": 1,
-        "odd figure": 1
+        "missing figure": 1,
+        "odd figure": 1,
+        "analogy": 1,
+        "rotation/reflection": 1
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -2631,8 +2629,8 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Medium": 4,
         "Easy": 5,
+        "Medium": 4,
         "Hard": 1
       },
       "existingMockOverlap": 0,
@@ -2655,12 +2653,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "pairs": 1,
         "figure series": 5,
-        "rotation/reflection": 1,
         "analogy": 1,
-        "missing figure": 1,
-        "odd figure": 1
+        "rotation/reflection": 1,
+        "odd figure": 1,
+        "pairs": 1,
+        "missing figure": 1
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -2668,9 +2666,9 @@
         "Hard": 0.1
       },
       "difficultyActual": {
+        "Easy": 5,
         "Medium": 4,
-        "Hard": 1,
-        "Easy": 5
+        "Hard": 1
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -2692,12 +2690,11 @@
         "pairs": 1
       },
       "topicActual": {
-        "rotation/reflection": 1,
-        "pairs": 1,
         "figure series": 5,
-        "analogy": 1,
-        "missing figure": 1,
-        "odd figure": 1
+        "pairs": 1,
+        "odd figure": 1,
+        "missing figure": 2,
+        "rotation/reflection": 1
       },
       "difficultyTarget": {
         "Easy": 0.45,
@@ -2705,9 +2702,9 @@
         "Hard": 0.1
       },
       "difficultyActual": {
-        "Hard": 1,
+        "Easy": 5,
         "Medium": 4,
-        "Easy": 5
+        "Hard": 1
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -2730,9 +2727,10 @@
       },
       "topicActual": {
         "figure series": 5,
-        "rotation/reflection": 1,
+        "pairs": 1,
         "odd figure": 1,
-        "pairs": 2,
+        "rotation/reflection": 1,
+        "analogy": 1,
         "missing figure": 1
       },
       "difficultyTarget": {
@@ -2766,10 +2764,10 @@
       },
       "topicActual": {
         "figure series": 5,
+        "missing figure": 1,
         "rotation/reflection": 1,
         "analogy": 2,
-        "pairs": 1,
-        "odd figure": 1
+        "pairs": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -2801,11 +2799,11 @@
         "pairs": 1
       },
       "topicActual": {
-        "pairs": 1,
-        "rotation/reflection": 1,
         "odd figure": 1,
+        "figure series": 4,
+        "pairs": 1,
+        "rotation/reflection": 2,
         "analogy": 1,
-        "figure series": 5,
         "missing figure": 1
       },
       "difficultyTarget": {
@@ -2815,8 +2813,8 @@
       },
       "difficultyActual": {
         "Medium": 5,
-        "Hard": 2,
-        "Easy": 3
+        "Easy": 4,
+        "Hard": 1
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -2838,12 +2836,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "analogy": 1,
-        "rotation/reflection": 1,
+        "odd figure": 1,
+        "figure series": 4,
         "pairs": 1,
-        "figure series": 5,
-        "missing figure": 1,
-        "odd figure": 1
+        "analogy": 1,
+        "missing figure": 2,
+        "rotation/reflection": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -2851,9 +2849,9 @@
         "Hard": 0.2
       },
       "difficultyActual": {
-        "Hard": 2,
+        "Easy": 3,
         "Medium": 5,
-        "Easy": 3
+        "Hard": 2
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -2875,12 +2873,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "figure series": 5,
-        "analogy": 1,
-        "rotation/reflection": 1,
+        "missing figure": 1,
         "odd figure": 1,
-        "pairs": 1,
-        "missing figure": 1
+        "pairs": 2,
+        "figure series": 4,
+        "analogy": 1,
+        "rotation/reflection": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -2889,8 +2887,8 @@
       },
       "difficultyActual": {
         "Medium": 5,
-        "Hard": 2,
-        "Easy": 3
+        "Easy": 3,
+        "Hard": 2
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -2912,10 +2910,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "pairs": 3,
-        "figure series": 4,
-        "analogy": 2,
-        "rotation/reflection": 1
+        "figure series": 5,
+        "pairs": 1,
+        "odd figure": 1,
+        "missing figure": 1,
+        "rotation/reflection": 1,
+        "analogy": 1
       },
       "difficultyTarget": {
         "Easy": 0.3,
@@ -2947,12 +2947,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "figure series": 5,
-        "rotation/reflection": 1,
         "missing figure": 1,
+        "figure series": 5,
+        "analogy": 1,
+        "rotation/reflection": 1,
         "pairs": 1,
-        "odd figure": 1,
-        "analogy": 1
+        "odd figure": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -2960,9 +2960,9 @@
         "Hard": 0.35
       },
       "difficultyActual": {
+        "Medium": 5,
         "Hard": 3,
-        "Easy": 2,
-        "Medium": 5
+        "Easy": 2
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -2984,10 +2984,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "analogy": 2,
-        "figure series": 5,
+        "rotation/reflection": 2,
+        "figure series": 3,
         "odd figure": 1,
-        "pairs": 2
+        "pairs": 2,
+        "analogy": 1,
+        "missing figure": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -3019,12 +3021,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "pairs": 1,
         "figure series": 5,
+        "analogy": 1,
         "odd figure": 1,
-        "missing figure": 1,
         "rotation/reflection": 1,
-        "analogy": 1
+        "pairs": 1,
+        "missing figure": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -3033,8 +3035,8 @@
       },
       "difficultyActual": {
         "Medium": 5,
-        "Easy": 2,
-        "Hard": 3
+        "Hard": 3,
+        "Easy": 2
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -3056,11 +3058,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "figure series": 5,
-        "analogy": 2,
-        "pairs": 1,
+        "figure series": 4,
+        "pairs": 2,
         "odd figure": 1,
-        "rotation/reflection": 1
+        "analogy": 1,
+        "rotation/reflection": 1,
+        "missing figure": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -3068,9 +3071,9 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Easy": 2,
         "Hard": 3,
-        "Medium": 5
+        "Medium": 5,
+        "Easy": 2
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -3092,12 +3095,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "pairs": 1,
+        "figure series": 4,
+        "analogy": 1,
         "missing figure": 1,
-        "figure series": 5,
         "odd figure": 1,
-        "rotation/reflection": 1,
-        "analogy": 1
+        "rotation/reflection": 2,
+        "pairs": 1
       },
       "difficultyTarget": {
         "Easy": 0.15,
@@ -3105,8 +3108,8 @@
         "Hard": 0.35
       },
       "difficultyActual": {
-        "Hard": 3,
         "Medium": 5,
+        "Hard": 3,
         "Easy": 2
       },
       "existingMockOverlap": 0,
@@ -3129,9 +3132,10 @@
         "pairs": 1
       },
       "topicActual": {
-        "analogy": 2,
-        "figure series": 5,
-        "rotation/reflection": 1,
+        "rotation/reflection": 2,
+        "missing figure": 1,
+        "figure series": 4,
+        "analogy": 1,
         "pairs": 1,
         "odd figure": 1
       },
@@ -3142,8 +3146,8 @@
       },
       "difficultyActual": {
         "Hard": 5,
-        "Medium": 4,
-        "Easy": 1
+        "Easy": 2,
+        "Medium": 3
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -3165,11 +3169,11 @@
         "pairs": 1
       },
       "topicActual": {
-        "odd figure": 1,
-        "analogy": 2,
         "figure series": 5,
+        "rotation/reflection": 1,
         "pairs": 1,
-        "rotation/reflection": 1
+        "analogy": 2,
+        "missing figure": 1
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -3177,8 +3181,8 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Medium": 3,
         "Hard": 5,
+        "Medium": 3,
         "Easy": 2
       },
       "existingMockOverlap": 0,
@@ -3201,10 +3205,11 @@
         "pairs": 1
       },
       "topicActual": {
-        "figure series": 5,
+        "rotation/reflection": 1,
+        "figure series": 4,
         "missing figure": 1,
-        "odd figure": 1,
         "analogy": 1,
+        "odd figure": 1,
         "pairs": 2
       },
       "difficultyTarget": {
@@ -3213,9 +3218,9 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Hard": 6,
-        "Medium": 3,
-        "Easy": 1
+        "Hard": 5,
+        "Easy": 2,
+        "Medium": 3
       },
       "existingMockOverlap": 0,
       "complete": true
@@ -3237,11 +3242,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "figure series": 5,
-        "pairs": 2,
+        "pairs": 1,
+        "figure series": 4,
+        "rotation/reflection": 2,
         "odd figure": 1,
-        "analogy": 1,
-        "missing figure": 1
+        "missing figure": 1,
+        "analogy": 1
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -3249,8 +3255,8 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Hard": 6,
-        "Medium": 3,
+        "Medium": 4,
+        "Hard": 5,
         "Easy": 1
       },
       "existingMockOverlap": 0,
@@ -3273,12 +3279,12 @@
         "pairs": 1
       },
       "topicActual": {
-        "analogy": 2,
-        "figure series": 4,
-        "pairs": 1,
-        "rotation/reflection": 1,
+        "analogy": 1,
+        "missing figure": 1,
+        "rotation/reflection": 2,
         "odd figure": 1,
-        "missing figure": 1
+        "figure series": 4,
+        "pairs": 1
       },
       "difficultyTarget": {
         "Easy": 0.1,
@@ -3286,9 +3292,9 @@
         "Hard": 0.55
       },
       "difficultyActual": {
-        "Hard": 6,
+        "Hard": 5,
         "Medium": 3,
-        "Easy": 1
+        "Easy": 2
       },
       "existingMockOverlap": 0,
       "complete": true

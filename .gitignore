@@ -2,3 +2,5 @@
 
 /public/
 .vercel/
+
+/.local-backups/

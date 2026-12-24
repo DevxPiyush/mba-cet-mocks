@@ -8,7 +8,9 @@ import assert from 'node:assert/strict'
 
 const dir=mkdtempSync(tmpdir()+'/cet-browser-')
 writeFileSync(dir+'/test.env','GROQ_API_KEY=test-only')
+let calls=0
 const app=server(async (_,opts)=>{
+  calls++
   const prompt=JSON.parse(opts.body).messages[1].content
   return Response.json({choices:[{message:{content:prompt.includes('Weak')?'Test drill':'Test solution'}}]})
 },dir+'/test.env')
@@ -77,18 +79,160 @@ async function reload(){
   await delay(250)
   await wait('!!document.querySelector(".mockgrid")')
 }
+async function exerciseBank(){
+  const tests=await js('[...Object.keys(sectionalTests), ...papers.manifest.mocks.map(m=>String(m.id)), "practice"]')
+  let count=0
+  for(const id of tests){
+    const practice=id==='practice'
+    const sectional=id.includes('-')
+    if(sectional){
+      await nav('sectionals')
+      await click('[data-section="'+id.slice(0,2).toUpperCase()+'"]')
+    } else if(practice) await nav('practice')
+    if(!practice) await start(id)
+    else await wait('!!document.querySelector("[data-action=practice-choose]")')
+    const n=await js(`(()=>{
+      const id=${JSON.stringify(id)}, practice=id==='practice'
+      const qs=(sectionalTests[id] || papers[practice?id:'mock-'+id.padStart(2,'0')]).questions
+      for(const [i,q] of qs.entries()){
+        const root=document.querySelector('.question-content') || document
+        const fail=msg=>{throw Error(id+' Q'+(i+1)+' '+msg)}
+        const normalize=s=>s.replace(/\\s+/g,' ').trim()
+        const text=document.createElement('div')
+        text.innerHTML=examText.html(q.prompt)
+        if(normalize(root.querySelector('.question-text')?.textContent||'')!==normalize(text.textContent))fail('stem')
+        if(q.contextText&&!root.parentElement.querySelector('.context-text'))fail('missing context')
+        const options=[...root.querySelectorAll('[data-option]')]
+        if(options.map(b=>b.dataset.option).join('')!==q.options)fail('options')
+        for(const btn of options){
+          const value=btn.querySelector('.choice-value')
+          if(!value?.textContent.trim()&&!value?.querySelector('img'))fail('blank option')
+        }
+        options.find(b=>b.dataset.option===q.answer).click()
+        const selected=document.querySelector('[data-option="'+q.answer+'"]')
+        if(!selected.matches('.selected,.good,[aria-checked=true]'))fail('selection')
+        if(i+1<qs.length){
+          const next=document.querySelector('[data-action="'+(practice?'practice-go':'go')+'"][data-idx="'+(i+1)+'"]')
+          if(!next)fail('navigation')
+          next.click()
+        }
+      }
+      return qs.length
+    })()`)
+    if(!practice){
+      await submit()
+      assert.ok(await js(`Object.keys(${store}.attempts["${id}"].answers).length===${n}`),id)
+      await action('review')
+      await wait('!!document.querySelector(".resultline")')
+      await js(`(()=>{
+        for(let i=0;i<${n};i++){
+          if(i)document.querySelector('[data-action=go][data-idx="'+i+'"]').click()
+          if(!document.querySelector('.resultline.good'))throw Error("Review ${id} "+(i+1))
+        }
+      })()`)
+    }
+    count+=n
+    console.log('PASS',id,n,'running total',count)
+    // Isolate tests in the temporary Chrome profile.
+    await js('localStorage.clear()')
+    await reload()
+  }
+  assert.equal(count,6256)
+  assert.deepEqual(errors,[])
+}
 try{
   const {targetId}=await command('Target.createTarget',{url:'about:blank'})
   sessionId=(await command('Target.attachToTarget',{targetId,flatten:true})).sessionId
   await command('Runtime.enable')
   await command('Page.navigate',{url})
   await wait('!!document.querySelector(".mockgrid")')
+  if(process.argv.includes('--all')) await exerciseBank()
+  await js(`localStorage.setItem("cet150-mocklab-verified-v4",JSON.stringify({
+    attempts:{"va-01":{idx:17},"2":{answers:{},flags:{},visited:{},pausedAt:1,idx:0}},
+    retries:{"va-01/old":{done:true},"2/old":{done:true}},practiceAnswers:{example:"B"}
+  }))`)
+  await reload()
+  assert.equal(await js(store+'.beforeSectionalRevision3.attempts["va-01"].idx'),17)
+  assert.equal(await js(store+'.attempts["2"].pausedAt'),1)
+  assert.equal(await js(store+'.retries["2/old"].done'),true)
+  assert.equal(await js(store+'.practiceAnswers.example'),'B')
+  console.log('PASS sectional archive and unrelated history preservation')
+  const loaded = await js(`(async()=>{
+    const paths = new Set()
+    for (const test of [...Object.values(papers), ...Object.values(sectionalTests)])
+      for (const q of test.questions || [])
+        for (const f of [...q.figures || [], ...Object.values(q.choiceFigures || {})])
+          paths.add((f.endsWith('.svg')?'add_on/sectional-data/':'dist/')+f)
+    const pending = [...paths]
+    await Promise.all(Array.from({length:10},async()=>{
+      while(pending.length) {
+        const img = new Image()
+        img.src = pending.pop()
+        await img.decode()
+        if(!img.naturalWidth || !img.naturalHeight) throw Error(img.src)
+      }
+    }))
+    return paths.size
+  })()`)
+  console.log('PASS browser decoded '+loaded+' distinct figures')
   await nav('sectionals')
   for(const s of ['QA','VA','LR','AR']){
     await click('[data-section="'+s+'"]')
     assert.equal(await js('document.querySelectorAll(".mockcard").length'),20)
   }
   console.log('PASS 80 sectional cards')
+  await click('[data-section=LR]')
+  await start('lr-01')
+  for (const [number,letter,expected] of [
+    [6,'B','30 m east'],[11,'A','In a bustling city square'],[26,'B','NBSLFS'],
+    [31,'C','Fahim-Tennis'],[34,'E','Fiscal'],[37,'E','Sister']
+  ]) {
+    await click('[data-idx="'+(number-1)+'"]')
+    const shown=await js(`document.querySelector('[data-option="${letter}"] .choice-value').textContent`)
+    assert.equal(shown,expected)
+    if(number===11) await has('The forest is outside the city')
+    if(number===26) await has('NBSLTF')
+    if(number===31) await has('Chintu does not play tennis')
+  }
+  await click('[data-idx="31"]')
+  await wait('document.querySelectorAll(".data-table tbody tr").length===4')
+  console.log('PASS LR-01 question text, choices, missing clues and number grid')
+  await action('leave')
+  await wait('!document.fullscreenElement')
+  await nav('sectionals')
+  await click('[data-section=VA]')
+  await start('va-01')
+  const stems=new Set()
+  for(let i=0;i<8;i++){
+    await click('[data-idx="'+i+'"]')
+    const passage=await js('document.querySelector(".reading .context-text").textContent')
+    const stem=await js('document.querySelector(".reading .question-text").textContent')
+    assert.ok(passage.endsWith('real solutions.') && passage.includes('\n\n'))
+    assert.doesNotMatch(passage,/Question No|Explanation:/)
+    assert.ok(!stem.includes('The need for regulation to protect the environment gets'))
+    stems.add(stem)
+    if(i===2) assert.match(stem,/ending the stalemate/)
+  }
+  assert.equal(stems.size,8)
+  await click('[data-idx="25"]')
+  const reading = await js('document.querySelector(".context-text").textContent')
+  assert.ok(reading.includes('follows:\n\nMost diseases'))
+  assert.doesNotMatch(reading,/be low|ecacious|dicult|quar t| +[.,:]/)
+  await action('switch-layout')
+  await wait('document.body.classList.contains("classic-exam")')
+  await action('switch-layout')
+  for(const [id,index] of [['va-04',11],['va-05',11],['va-14',37]]){
+    const q='sectionalTests["'+id+'"].questions['+index+']'
+    assert.equal(await js('('+q+'.prompt.match(/<b>/g)||[]).length'),4)
+    if(index===37) assert.equal(await js(q+'.choiceTexts.A'),'full')
+  }
+  await wait('sectionalTests["va-04"].questions[25].contextText.includes("smoke detectors should be installed")')
+  assert.equal(await js('sectionalTests["va-20"].questions[6].prompt'),'With which of the following statements would the author disagree the most?')
+  console.log('PASS revision 3 shared passage, distinct stems, layout switching and PDF cleanup')
+  await action('leave')
+  await wait('!document.fullscreenElement')
+  await nav('sectionals')
+  await click('[data-section=AR]')
   await start('ar-01')
   await wait('document.querySelector(".exam-diagram")?.naturalWidth>0')
   await click('[data-option=A]')
@@ -105,6 +249,9 @@ try{
   await has('0/1 correct')
   await action('run-ai')
   await has('Test drill')
+  await action('run-ai')
+  await has('Test drill')
+  assert.equal(calls,1)
   console.log('PASS fullscreen, answer, flag, pause, reload, resume, submission, analysis and stubbed coach')
   await nav('revision')
   await click('[data-option=A]')
@@ -119,7 +266,7 @@ try{
   await click('[data-id=ar-01]')
   await has('0/1 correct')
   await action('review')
-  await click('[data-idx="3"]')
+  await click('[data-idx="6"]')
   await wait('document.querySelector(".option-image")?.naturalWidth>0')
   console.log('PASS revision persistence, original score, history and SVG choices')
   await action('result')
@@ -136,6 +283,16 @@ try{
   await nav('sectionals')
   await click('[data-section=QA]')
   await start('qa-01')
+  for(const n of [13,24,25,28,32,34]){
+    await click('[data-idx="'+(n-1)+'"]')
+    const text=await js('document.querySelector(".question-text").textContent')
+    assert.doesNotMatch(text,/π/)
+    if(n===25) assert.match(text,/12.5%/)
+    if(n===34) assert.match(text,/10%/)
+    assert.equal(await js('Array.from(document.querySelectorAll(".choice-value")).filter(el=>el.textContent.includes("\\n")).length'),0)
+  }
+  await click('[data-idx="14"]')
+  await wait('!!document.querySelector(".reading .context .data-table tbody tr")')
   await js('Date.now=()=>new Date().getTime()+3600000')
   await has('Time expired')
   await wait(store+'.attempts["qa-01"].auto===true')
