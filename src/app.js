@@ -1413,22 +1413,28 @@
       }
     }
     const readableMath = value => value
-      .replace(/\\(?:pi|times|cdot|div|approx|leq|le|geq|ge|neq|ne|pm)(?![A-Za-z])/g, command => ({
+      .replace(/\\(?:subseteq|supseteq|notin|emptyset|forall|exists|implies|therefore|because|subset|supset|cup|cap|land|lor|neg|pi|times|cdot|div|approx|leq|le|geq|ge|neq|ne|pm|lfloor|rfloor|lceil|rceil|sum|prod|in|mid|vert|rightarrow|to|sqrt)(?![A-Za-z])/g, command => ({
         "\\pi":"π", "\\times":"×", "\\cdot":"·", "\\div":"÷", "\\approx":"≈",
-        "\\leq":"≤", "\\le":"≤", "\\geq":"≥", "\\ge":"≥", "\\neq":"≠", "\\ne":"≠", "\\pm":"±"
+        "\\leq":"≤", "\\le":"≤", "\\geq":"≥", "\\ge":"≥", "\\neq":"≠", "\\ne":"≠", "\\pm":"±",
+        "\\lfloor":"⌊", "\\rfloor":"⌋", "\\lceil":"⌈", "\\rceil":"⌉", "\\sum":"∑", "\\prod":"∏",
+        "\\subset":"⊂", "\\subseteq":"⊆", "\\supset":"⊃", "\\supseteq":"⊇", "\\cup":"∪", "\\cap":"∩",
+        "\\emptyset":"∅", "\\forall":"∀", "\\exists":"∃", "\\implies":"⇒", "\\therefore":"∴", "\\because":"∵",
+        "\\land":"∧", "\\lor":"∨", "\\neg":"¬", "\\in":"∈", "\\notin":"∉", "\\mid":"|", "\\vert":"|",
+        "\\rightarrow":"→", "\\to":"→", "\\sqrt":"√"
       })[command] || command)
       .replace(/\\(?:text|mathrm|mathbf|mathit|operatorname)\{([^{}]*)\}/g, "$1")
       .replace(/\\(?:left|right|big|Big|bigg|Bigg)\b/g, "")
       .replace(/\\(?:,|;|!|quad|qquad)(?![A-Za-z])/g, " ")
       .replace(/\\\{/g, "{").replace(/\\\}/g, "}")
       .replace(/\\[()[\]]/g, "").replace(/\$\$?/g, "")
+      .replace(/\\(?!frac\b)([A-Za-z]+)/g, "$1")
       .replace(/(?<=\d)pi\b/g, "π").replace(/\bapprox\b/gi, "≈")
       .replace(/\^\s*\{?2\}?/g, "²").replace(/\^\s*\{?3\}?/g, "³")
-      .replace(/(?<![\d.])\s+(\d{1,2}[.)])\s+(?=[A-Z])/g, "\n$1 ")
       .replace(/\s+(?=(?:Runner\s+[A-C]|(?:Radius|Time|Distance|Speed|Calculation|Comparison|Option\s+Evaluation)\s*[:(]))/g, "\n")
       .replace(/\s*([=×÷+])\s*/g, " $1 ").replace(/[ \t]{2,}/g, " ").trim();
     const mathHtml = value => esc(readableMath(value))
       .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, '<span class="math-fraction"><span>$1</span><span>$2</span></span>')
+      .replace(/\^\{([^{}]+)\}|\^([A-Za-z0-9]+)/g, (_, grouped, plain) => '<sup>' + (grouped || plain) + '</sup>')
       .replace(/_\{([A-Za-z0-9]+)\}|_([A-Za-z0-9])/g, (_, grouped, single) => '<sub>' + (grouped || single) + '</sub>');
     const bodyMarkup = body => readableMath(body).split("\n").map(line => {
       const value = line.trim();
@@ -1455,11 +1461,24 @@
     const block = (title, body, kind) => body ? '<section class="explanation-section explanation-' + kind + '"><h4>' + title + '</h4><div class="explanation-body">' + renderBody(body) + '</div></section>' : '';
     const choices = options.length ? '<section class="explanation-section explanation-options"><h4>Why each option</h4><ul>' + options.map(item => '<li><strong>Option ' + item.letter + ':</strong> ' + mathHtml(item.body) + '</li>').join('') + '</ul></section>' : '';
     if (isQuant && (trick || full || options.length)) {
-      return block('Quick trick', trick, 'trick') + block('Full solution', full, 'full') + choices;
+      const calculation = [trick, full].filter(Boolean).join("\n");
+      return block('Quick trick', calculation, 'trick') + choices;
     }
     if (!isQuant && options.length) {
-      const intro = optionStart ? source.slice(0, optionStart.index).trim() : "";
-      return (intro ? '<div class="explanation-copy">' + renderBody(intro) + '</div>' : '') + choices;
+      let intro = optionStart ? source.slice(0, optionStart.index).trim() : "";
+      intro = intro.replace(/quick\s*trick\s*:[\s\S]*?(?=full\s*solution\s*:|why\s*each\s*option\s*:|$)/i, "")
+        .replace(/(?:full\s*solution|quick\s*trick|why\s*each\s*option)\s*:/gi, "").trim();
+      const introSentences = intro.split(/(?<=[.!?])\s+/).filter(Boolean).slice(0, 2);
+      const introWords = introSentences.join(" ").split(/\s+/);
+      intro = introWords.length > 45 ? introWords.slice(0, 45).join(" ").replace(/[,;:]$/, "") + "…" : introSentences.join(" ");
+      const shortChoices = options.map(item => {
+        const first = item.body.split(/(?<=[.!?])\s+/).filter(Boolean)[0] || item.body;
+        const words = first.split(/\s+/);
+        const reason = words.length > 18 ? words.slice(0, 18).join(" ").replace(/[,;:]$/, "") + "…" : first;
+        return '<li><strong>Option ' + item.letter + ':</strong> ' + mathHtml(reason) + '</li>';
+      });
+      const choiceList = shortChoices.length ? '<section class="explanation-section explanation-options"><h4>Why each option</h4><ul>' + shortChoices.join("") + '</ul></section>' : "";
+      return (intro ? '<div class="explanation-copy">' + renderBody(intro) + '</div>' : '') + choiceList;
     }
     return '<div class="explanation-copy">' + escaped + '</div>';
   }
@@ -1470,6 +1489,7 @@
       .map(line => line.replace(/^\s*[-*•]\s*/, "").replace(/^\s*#{1,6}\s*/, ""))
       .join("\n").replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "($1)/($2)")
       .replace(/\$([^$]+)\$/g, "$1").replace(/\*\*/g, "")
+      .replace(/(^|\W)\*([^*\n]+)\*(?=\W|$)/g, "$1$2")
       .replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim();
     clean = clean.replace(/^\s*(?:explanation|solution)\s*:\s*/i, "");
     if (!clean) return "";
@@ -1492,11 +1512,85 @@
     const mentionsEveryOption = letters.length > 1 && letters.every(letter =>
       new RegExp(`(?:^|\\b)(?:option\\s+)?${letter}(?:\\b|\\s*[:.)])`, "i").test(cleaned)
     );
-    const hasQuantSections = q.s !== "QA" || /quick\s*trick\s*[:—-]/i.test(cleaned) && /full\s*solution\s*[:—-]/i.test(cleaned);
-    return mentionsEveryOption && hasQuantSections ? cleaned : "";
+    const hasQuantSections = q.s !== "QA" || /quick\s*trick\s*[:—-]/i.test(cleaned);
+    const conciseReasoning = !["LR", "VA", "AR"].includes(q.s) || cleaned.split(/\s+/).length <= 150;
+    return mentionsEveryOption && hasQuantSections && conciseReasoning ? cleaned : "";
+  }
+
+  function explanationComplete(text, q) {
+    const labels = Object.keys(q.choiceTexts || {});
+    const start = text.search(/why\s*each\s*option\s*[:—-]/i);
+    const choicesText = start >= 0 ? text.slice(start) : text;
+    const found = new Set([...choicesText.matchAll(/(?:option\s*)?([A-E])\s*[:.)—-]/gi)].map(match => match[1].toUpperCase()));
+    if (!labels.length || !labels.every(label => found.has(label))) return false;
+    return q.s !== "QA" || /quick\s*trick\s*[:—-]/i.test(text);
+  }
+
+  async function explanationFigureImages(q) {
+    if (q.s !== "AR") return [];
+    const refs = [
+      ...(q.figures || []).map((path, i) => ({label: `Problem figure ${i + 1}`, path})),
+      ...Object.entries(q.choiceFigures || {}).map(([letter, path]) => ({label: `Answer choice ${letter}`, path}))
+    ].filter(item => item.path && (svg(item.path) || /^figures\/fig-\d{3}-\d+\.webp$/.test(item.path))).slice(0, 8);
+    const output = [];
+    for (const item of refs) {
+      try {
+        const image = new Image();
+        image.decoding = "async";
+        image.src = svg(item.path) || "dist/" + item.path;
+        await new Promise((resolve, reject) => {
+          image.onload = resolve;
+          image.onerror = () => reject(Error("Figure unavailable"));
+        });
+        const scale = Math.min(1, 640 / Math.max(image.naturalWidth, image.naturalHeight));
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.max(1, Math.round(image.naturalWidth * scale));
+        canvas.height = Math.max(1, Math.round(image.naturalHeight * scale));
+        const context = canvas.getContext("2d");
+        if (!context) continue;
+        context.fillStyle = "#fff";
+        context.fillRect(0, 0, canvas.width, canvas.height);
+        context.drawImage(image, 0, 0, canvas.width, canvas.height);
+        output.push({label: item.label, dataUrl: canvas.toDataURL("image/jpeg", 0.68)});
+        if (output.reduce((size, entry) => size + entry.dataUrl.length, 0) > 3000000) {
+          output.pop();
+          break;
+        }
+      } catch {}
+    }
+    return output;
   }
 
   const explanationCache = new Map();
+  let explanationDatabase;
+  function explanationStore() {
+    if (explanationDatabase) return explanationDatabase;
+    explanationDatabase = new Promise(resolve => {
+      if (!window.indexedDB) return resolve(null);
+      const request = indexedDB.open("cet150-explanation-cache-v2", 1);
+      request.onupgradeneeded = () => request.result.createObjectStore("items");
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => resolve(null);
+      request.onblocked = () => resolve(null);
+    });
+    return explanationDatabase;
+  }
+  async function readStoredExplanation(id) {
+    const db = await explanationStore();
+    if (!db) return "";
+    return new Promise(resolve => {
+      try {
+        const request = db.transaction("items", "readonly").objectStore("items").get(id);
+        request.onsuccess = () => resolve(typeof request.result === "string" ? request.result : "");
+        request.onerror = () => resolve("");
+      } catch { resolve(""); }
+    });
+  }
+  async function storeExplanation(id, text) {
+    const db = await explanationStore();
+    if (!db) return;
+    try { db.transaction("items", "readwrite").objectStore("items").put(text, id); } catch {}
+  }
   async function explainQuestion(btn) {
     const id = btn.dataset.question;
     const q = view === "practice"
@@ -1519,6 +1613,12 @@
       box.innerHTML = explanationMarkup(saved, q);
       return;
     }
+    const persisted = await readStoredExplanation(id);
+    if (persisted && explanationComplete(persisted, q)) {
+      explanationCache.set(id, persisted);
+      box.innerHTML = explanationMarkup(persisted, q);
+      return;
+    }
     btn.disabled = true;
     btn.textContent = "Showing explanation…";
     box.textContent = "Showing explanation…";
@@ -1527,8 +1627,12 @@
       const options = Object.entries(q.choiceTexts || {}).map(([letter, value]) => `${letter}: ${value}`).join("\n");
       const tables = [q.table, ...(q.tables || []), ...(q.extraTables || [])].filter(Boolean);
       const data = tables.length ? JSON.stringify(tables) : "None";
-      const prompt = `Write a clear, beginner-friendly explanation for THIS question only. Treat the question and context as the only facts. Do not import another problem or introduce values that are not given or derived. Verify every object and number against the question. If the keyed choice cannot be derived, say the key or question appears inconsistent; never fabricate a solution. For quantitative questions, use exactly "Quick trick:" (a genuine shortcut, or say "Use the full calculation below") and "Full solution:" (define quantities, give formula, substitute values, show intermediate arithmetic on separate lines, and state result). Use proper readable notation such as x², vₐ, fractions, ×, ÷, π and ≈; do not write raw LaTeX commands or flattened equation strings. When comparing cases or quantities, use a concise Markdown table with clear column headings if it makes the relationship easier to understand. Then add "Why each option:" and one separate bullet for every choice: "- Option A: ..." through the last option. For verbal and logical questions, skip trick/full-solution and explain the inference before the same option bullets. Keep it concise and accurate; flag a faulty key. Do not mention sources or datasets.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
-      const response = await requestCoach(JSON.stringify({prompt, model: "qwen/qwen3.8-27b", mode: "explanation"}), box);
+      const figures = await explanationFigureImages(q);
+      const figureNotes = figures.length
+        ? `Visuals attached in this order: ${figures.map((item, i) => `${i + 1} = ${item.label}`).join("; ")}. Inspect the actual shapes and compare their rotation, position, count, shading, and relationships. Do not say the figures are missing when images are attached.`
+        : q.s === "AR" ? "No figure image could be attached. If the visual data is not present in the text, state briefly that the diagram is unavailable; do not invent a pattern." : "";
+      const prompt = `Write a clear explanation for THIS question only. Treat the question and context as the only facts. Do not import another problem or introduce values that are not given or derived. Verify every object and number against the question. If the keyed choice cannot be derived, say the key or question appears inconsistent; never fabricate a solution. For quantitative questions, use exactly one section called "Quick trick:". Put the complete answer in that section: explain the fastest reliable method, then include the necessary formula, substitutions, intermediate calculations on separate lines, and final result. If no shortcut exists, say so briefly and show the full calculation under Quick trick. Do not create a separate "Full solution" section or another answer panel. Use readable notation such as x², vₐ, fractions, ×, ÷, π and ≈; do not write raw LaTeX commands or flatten equations. Use a concise Markdown table when it clarifies a comparison. For verbal, logical, and abstract reasoning, keep the explanation short: at most 3 concise sentences before the choices, then one short bullet per option. For abstract patterns, use the attached visual figures, state the visible change rule (rotation, count, position, shading, or shape relationship), and briefly show how the rule selects the answer. Never infer that figures are missing if attached. Avoid long introductions and repeated reasoning. Then add "Why each option:" and one separate bullet for EVERY choice: "- Option A: ..." through the last option. Flag faulty keys. Do not mention sources or datasets.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\n${figureNotes}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
+      const response = await requestCoach(JSON.stringify({prompt, model: "qwen/qwen3.8-27b", mode: "explanation", images: figures}), box);
       if (response.status === 429) {
         const wait = Math.max(1, response.seconds || 60);
         box.textContent = `Explanations are busy right now. Try again in about ${wait} seconds.`;
@@ -1536,11 +1640,12 @@
       }
       if (response.ok && response.text) {
         const explanation = briefExplanation(response.text);
-        if (explanation) {
+        if (explanation && explanationComplete(explanation, q)) {
           explanationCache.set(id, explanation);
+          await storeExplanation(id, explanation);
           box.innerHTML = explanationMarkup(explanation, q);
         } else {
-          box.textContent = "Explanation is unavailable right now. Tap Show explanation to try again.";
+          box.textContent = "The explanation didn’t finish all the options. Tap Show explanation to retry.";
         }
       } else {
         box.textContent = "Explanation service is unavailable right now. Tap Show explanation to retry.";
@@ -1576,11 +1681,11 @@
         if (wait <= 0) break;
         if (wait > 60000) return {status:429, seconds:Math.ceil(wait / 1000)};
         if (!box.isConnected) return {};
-        box.textContent = "Waiting to retry available explanation providers · " + Math.ceil(wait / 1000) + "s";
+        box.textContent = "Providing explanation…";
         await new Promise(resolve => setTimeout(resolve, Math.min(1000, wait)));
       }
       if (!box.isConnected) return {};
-      box.textContent = "Trying explanation providers: Groq → OpenAI → Gemini…";
+      box.textContent = "Providing explanation…";
       deferCoach(key, 3);
       const response = await cet.authorized("/api/coach", {
         method:"POST", redirect:"error", signal:AbortSignal.timeout(60000),
