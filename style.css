@@ -1020,6 +1020,56 @@ tr:last-child td {
     overflow-wrap: anywhere
 }
 
+.explanation-equation sub,
+.explanation-options sub {
+    font-size: .75em;
+    line-height: 0;
+    vertical-align: sub
+}
+
+.math-fraction {
+    display: inline-grid;
+    grid-template-rows: auto auto;
+    vertical-align: middle;
+    text-align: center;
+    line-height: 1.15;
+    margin: 0 3px
+}
+
+.math-fraction > span:first-child {
+    border-bottom: 1px solid currentColor;
+    padding: 0 3px 2px
+}
+
+.math-fraction > span:last-child {
+    padding: 2px 3px 0
+}
+
+.explanation-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 8px 0
+}
+
+.explanation-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background: #fff
+}
+
+.explanation-table th,
+.explanation-table td {
+    padding: 7px 9px;
+    text-align: left;
+    border: 1px solid var(--line)
+}
+
+.explanation-table th {
+    background: #eef3fa;
+    font-weight: 700
+}
+
 .explanation-options ul {
     margin: 0;
     padding-left: 21px

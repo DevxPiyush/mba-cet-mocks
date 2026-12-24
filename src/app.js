@@ -1413,31 +1413,53 @@
       }
     }
     const readableMath = value => value
-      .replace(/\\pi\b/g, "π").replace(/\\times\b/g, "×").replace(/\\cdot\b/g, "·")
-      .replace(/\\approx\b/g, "≈").replace(/\\leq?\b/g, "≤").replace(/\\geq?\b/g, "≥")
-      .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "($1)/($2)")
-      .replace(/\\text\{([^{}]*)\}/g, "$1").replace(/\\(?:left|right)\b/g, "")
+      .replace(/\\(?:pi|times|cdot|div|approx|leq|le|geq|ge|neq|ne|pm)(?![A-Za-z])/g, command => ({
+        "\\pi":"π", "\\times":"×", "\\cdot":"·", "\\div":"÷", "\\approx":"≈",
+        "\\leq":"≤", "\\le":"≤", "\\geq":"≥", "\\ge":"≥", "\\neq":"≠", "\\ne":"≠", "\\pm":"±"
+      })[command] || command)
+      .replace(/\\(?:text|mathrm|mathbf|mathit|operatorname)\{([^{}]*)\}/g, "$1")
+      .replace(/\\(?:left|right|big|Big|bigg|Bigg)\b/g, "")
+      .replace(/\\(?:,|;|!|quad|qquad)(?![A-Za-z])/g, " ")
+      .replace(/\\\{/g, "{").replace(/\\\}/g, "}")
       .replace(/\\[()[\]]/g, "").replace(/\$\$?/g, "")
       .replace(/(?<=\d)pi\b/g, "π").replace(/\bapprox\b/gi, "≈")
-      .replace(/(?<!\w)_\{?([A-Za-z])\}?/g, "$1")
+      .replace(/\^\s*\{?2\}?/g, "²").replace(/\^\s*\{?3\}?/g, "³")
       .replace(/(?<![\d.])\s+(\d{1,2}[.)])\s+(?=[A-Z])/g, "\n$1 ")
       .replace(/\s+(?=(?:Runner\s+[A-C]|(?:Radius|Time|Distance|Speed|Calculation|Comparison|Option\s+Evaluation)\s*[:(]))/g, "\n")
       .replace(/\s*([=×÷+])\s*/g, " $1 ").replace(/[ \t]{2,}/g, " ").trim();
+    const mathHtml = value => esc(readableMath(value))
+      .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, '<span class="math-fraction"><span>$1</span><span>$2</span></span>')
+      .replace(/_\{([A-Za-z0-9]+)\}|_([A-Za-z0-9])/g, (_, grouped, single) => '<sub>' + (grouped || single) + '</sub>');
     const bodyMarkup = body => readableMath(body).split("\n").map(line => {
       const value = line.trim();
       if (!value) return '';
+      if (/^\|.*\|$/.test(value)) return value;
       return /=/.test(value)
-        ? '<div class="explanation-equation">' + esc(value) + '</div>'
-        : '<p>' + esc(value) + '</p>';
-    }).join("");
-    const block = (title, body, kind) => body ? '<section class="explanation-section explanation-' + kind + '"><h4>' + title + '</h4><div class="explanation-body">' + bodyMarkup(body) + '</div></section>' : '';
-    const choices = options.length ? '<section class="explanation-section explanation-options"><h4>Why each option</h4><ul>' + options.map(item => '<li><strong>Option ' + item.letter + ':</strong> ' + esc(readableMath(item.body)) + '</li>').join('') + '</ul></section>' : '';
+        ? '<div class="explanation-equation">' + mathHtml(value) + '</div>'
+        : '<p>' + mathHtml(value) + '</p>';
+    });
+    const renderBody = body => {
+      const lines = bodyMarkup(body), output = [];
+      for (let i = 0; i < lines.length; i++) {
+        if (!/^\|.*\|$/.test(lines[i])) { output.push(lines[i]); continue; }
+        const rows = [];
+        while (i < lines.length && /^\|.*\|$/.test(lines[i])) rows.push(lines[i++]);
+        i--;
+        const cells = row => row.slice(1, -1).split("|").map(cell => cell.trim());
+        const parsed = rows.map(cells).filter(row => !row.every(cell => /^:?-{2,}:?$/.test(cell)));
+        if (!parsed.length) continue;
+        output.push('<div class="explanation-table-wrap"><table class="explanation-table"><thead><tr>' + parsed[0].map(cell => '<th>' + mathHtml(cell) + '</th>').join('') + '</tr></thead><tbody>' + parsed.slice(1).map(row => '<tr>' + row.map(cell => '<td>' + mathHtml(cell) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>');
+      }
+      return output.join("");
+    };
+    const block = (title, body, kind) => body ? '<section class="explanation-section explanation-' + kind + '"><h4>' + title + '</h4><div class="explanation-body">' + renderBody(body) + '</div></section>' : '';
+    const choices = options.length ? '<section class="explanation-section explanation-options"><h4>Why each option</h4><ul>' + options.map(item => '<li><strong>Option ' + item.letter + ':</strong> ' + mathHtml(item.body) + '</li>').join('') + '</ul></section>' : '';
     if (isQuant && (trick || full || options.length)) {
       return block('Quick trick', trick, 'trick') + block('Full solution', full, 'full') + choices;
     }
     if (!isQuant && options.length) {
       const intro = optionStart ? source.slice(0, optionStart.index).trim() : "";
-      return (intro ? '<div class="explanation-copy">' + esc(intro) + '</div>' : '') + choices;
+      return (intro ? '<div class="explanation-copy">' + renderBody(intro) + '</div>' : '') + choices;
     }
     return '<div class="explanation-copy">' + escaped + '</div>';
   }
@@ -1505,7 +1527,7 @@
       const options = Object.entries(q.choiceTexts || {}).map(([letter, value]) => `${letter}: ${value}`).join("\n");
       const tables = [q.table, ...(q.tables || []), ...(q.extraTables || [])].filter(Boolean);
       const data = tables.length ? JSON.stringify(tables) : "None";
-      const prompt = `Write a clear, beginner-friendly explanation for THIS question only. Treat the question and its context as the only source of facts. Do not import another problem, change the scenario, or introduce objects, measurements, times, distances, or values that are not given or directly calculated from the given values. Before answering, verify every named object and every number in your working against the question. If the keyed option cannot be derived from the supplied facts, say that the question or key appears inconsistent; never fabricate a solution to fit it. For quantitative questions, use exactly these sections: "Quick trick:" (a genuine shortcut that applies to these exact facts; otherwise say "Use the full calculation below"), then "Full solution:" (define quantities, state the relevant formula/equation, substitute the actual given numbers, show readable intermediate arithmetic on separate steps, and state the result). After those, add "Why each option:" and write exactly one separate bullet line for every choice in this format: "- Option A: ..." through the final option. Each bullet must say why that choice is correct or wrong using the actual choice text and question facts. For verbal and logical reasoning, skip trick/full-solution sections, give a short key inference, then use the same separate option bullets. Keep it concise but complete. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
+      const prompt = `Write a clear, beginner-friendly explanation for THIS question only. Treat the question and context as the only facts. Do not import another problem or introduce values that are not given or derived. Verify every object and number against the question. If the keyed choice cannot be derived, say the key or question appears inconsistent; never fabricate a solution. For quantitative questions, use exactly "Quick trick:" (a genuine shortcut, or say "Use the full calculation below") and "Full solution:" (define quantities, give formula, substitute values, show intermediate arithmetic on separate lines, and state result). Use proper readable notation such as x², vₐ, fractions, ×, ÷, π and ≈; do not write raw LaTeX commands or flattened equation strings. When comparing cases or quantities, use a concise Markdown table with clear column headings if it makes the relationship easier to understand. Then add "Why each option:" and one separate bullet for every choice: "- Option A: ..." through the last option. For verbal and logical questions, skip trick/full-solution and explain the inference before the same option bullets. Keep it concise and accurate; flag a faulty key. Do not mention sources or datasets.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
       const response = await requestCoach(JSON.stringify({prompt, model: "qwen/qwen3.8-27b", mode: "explanation"}), box);
       if (response.status === 429) {
         const wait = Math.max(1, response.seconds || 60);
