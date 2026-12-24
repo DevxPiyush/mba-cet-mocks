@@ -150,6 +150,9 @@ globalThis.examText = (() => {
 
   function prepare(q) {
     if (q.explanation) q.explanation = explanation(q.explanation);
+    if (q.id === "Actual-MH-CET-2017-q191") {
+      q.explanation = "The two groups contain 91% (at most four) and 36% (at least three) of students. Their ratios give boys = 91×5/8 + 36×5/9 = 76.875 and girls = 91×3/8 + 36×4/9 = 50.125. So boys are about 53% more.";
+    }
     for (const [key, value] of Object.entries(q.choiceTexts || {})) {
       if (typeof value === "string") {
         const text = normalize(value);

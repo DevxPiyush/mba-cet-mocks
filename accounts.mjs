@@ -219,7 +219,10 @@ export async function dispatch(route,headers,raw,env,services={}){
     if(!account)return fail(401,'Sign in again to continue.')
     if(route==='coach'){
       if(!(await account.entitlement()).premium)return denied
-      return await coach(body,env.GROQ_API_KEY?.trim(),(status,text='',delay)=>[status,text,delay],services.request)
+      return await coach(body,env.GROQ_API_KEY?.trim(),(status,text='',delay)=>[status,text,delay],services.request,{
+        openai:env.OPENAI_API_KEY?.trim(),
+        gemini:env.GEMINI_API_KEY?.trim()
+      })
     }
     if(route==='account'&&!['profile','save','bank','admin','leaderboard'].includes(body.action))return invalid
     return await account.handle(route==='account'?body.action:route,body,services.paymentClient)

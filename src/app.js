@@ -1388,8 +1388,7 @@
       esc(q.id) + '">Show explanation</button><div class="explanation-output" aria-live="polite"></div>';
   }
 
-  function briefExplanation(text, q) {
-    const key = answer(q), choice = key && q.choiceTexts?.[key];
+  function briefExplanation(text) {
     let clean = (text || "").replace(/\r/g, "").split("\n")
       .filter(line => !/source option labels may differ|coaching solution|^\s*(?:source|answer key|key|omissions)\s*:/i.test(line))
       .map(line => line.replace(/^\s*(?:[-*•]|\d+[.)])\s*/, "").replace(/^\s*#{1,6}\s*/, ""))
@@ -1397,19 +1396,11 @@
       .replace(/\$([^$]+)\$/g, "$1").replace(/\*\*/g, "")
       .replace(/\s+/g, " ").trim();
     clean = clean.replace(/^\s*(?:explanation|solution)\s*:\s*/i, "");
-    if (!clean) {
-      if (!key) return "A concise explanation is not available for this question yet.";
-      const reason = {
-        QA: "Substituting the given values and simplifying leads to this result.",
-        LR: "This is the only option consistent with all the stated relationships.",
-        AR: "Applying the same visual pattern or rule leads to this option.",
-        VA: "This choice best fits the meaning and grammar of the sentence.",
-      }[q.s] || "This is the option that satisfies the conditions in the question.";
-      return `Option ${key}${choice ? ` (${choice})` : ""}. ${reason}`;
-    }
+    if (!clean) return "";
     const sentences = clean.split(/(?<=[.!?])\s+(?=[A-Z])/).filter(Boolean);
     clean = sentences.slice(0, 2).join(" ").trim();
     const words = clean.split(/\s+/);
+    if (words.length < 5) return "";
     return words.length > 45 ? words.slice(0, 45).join(" ").replace(/[,:;]$/, "") + "…" : clean;
   }
 
@@ -1422,10 +1413,7 @@
     if (lines.length > 14) return "";
     const sourceLabelsMayDiffer = /source option labels may differ/i.test(text);
     const body = lines.filter(line => !sourceLabelsMayDiffer || !/(?:option|answer)\s*[a-e]\b|solution\s*\[[a-e]\]/i.test(line)).join("\n");
-    const concise = briefExplanation(body, q);
-    return concise && !/best satisfies the conditions stated|not available for this question yet/i.test(concise)
-      ? concise
-      : "";
+    return briefExplanation(body);
   }
 
   const explanationCache = new Map();
@@ -1467,14 +1455,20 @@
         return;
       }
       if (response.ok && response.text) {
-        const explanation = briefExplanation(response.text, q);
-        if (explanation) explanationCache.set(id, explanation);
-        box.textContent = explanation;
+        const explanation = briefExplanation(response.text);
+        if (explanation) {
+          explanationCache.set(id, explanation);
+          box.textContent = explanation;
+        } else {
+          box.textContent = "A clear explanation wasn’t returned. Tap Show explanation to try again.";
+        }
       } else {
-        box.textContent = briefExplanation("", q);
+        box.textContent = "Explanation service is unavailable right now. Tap Show explanation to retry.";
       }
-    } catch {
-      box.textContent = briefExplanation("", q);
+    } catch (error) {
+      box.textContent = location.protocol === "file:"
+        ? "Open the app through its server to generate an explanation."
+        : "Couldn’t generate an explanation. Tap Show explanation to retry.";
     } finally {
       btn.disabled = false;
       btn.textContent = "Show explanation";
