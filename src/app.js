@@ -1389,26 +1389,66 @@
   }
 
   function explanationMarkup(text, q) {
-    const escaped = esc(text);
+    const source = (text || "").replace(/\r/g, "").trim();
+    const escaped = esc(source);
     const isQuant = q?.s === "QA";
-    if (!isQuant) return '<div class="explanation-copy">' + escaped + '</div>';
-    const trickMatch = text.match(/(?:quick\s*trick|shortcut|fast\s*method)\s*[:—-]\s*([\s\S]*?)(?=\b(?:full\s*solution|detailed\s*solution|step[- ]by[- ]step)\s*[:—-]|$)/i);
-    const fullMatch = text.match(/(?:full\s*solution|detailed\s*solution|step[- ]by[- ]step)\s*[:—-]\s*([\s\S]*?)(?=\b(?:option\s*A|A\s*[:.)])|$)/i);
-    const optionsMatch = text.match(/((?:(?:option\s*)?[A-E]\s*[:.)—-].*?)(?=\s+(?:option\s*)?[A-E]\s*[:.)—-]|$))+/i);
-    if (!trickMatch && !fullMatch) return '<div class="explanation-copy">' + escaped + '</div>';
-    const block = (title, body, kind) => body ? '<section class="explanation-section explanation-' + kind + '"><h4>' + title + '</h4><p>' + esc(body.trim()) + '</p></section>' : '';
-    let options = optionsMatch?.[1] || '';
-    if (options) options = options.replace(/\s+(?=(?:option\s*)?[A-E]\s*[:.)—-])/gi, '\n');
-    return block('Quick trick', trickMatch?.[1], 'trick') + block('Full solution', fullMatch?.[1] || (!trickMatch ? text : ''), 'full') + (options ? '<section class="explanation-section explanation-options"><h4>Why each option</h4><p>' + esc(options) + '</p></section>' : '');
+    const sectionMatch = (label, nextLabels) => {
+      const next = nextLabels.join("|");
+      const re = new RegExp("(?:^|\\n|\\s)(?:#+\\s*)?" + label + "\\s*[:—-]\\s*([\\s\\S]*?)(?=(?:\\n|\\s)(?:#+\\s*)?(?:" + next + ")\\s*[:—-]|$)", "i");
+      return source.match(re)?.[1]?.trim() || "";
+    };
+    const trick = sectionMatch("quick\\s*trick", ["full\\s*solution", "detailed\\s*solution", "step[- ]by[- ]step", "why\\s*each\\s*option", "option\\s*A", "A\\s*[:.)]"]);
+    const full = sectionMatch("(?:full\\s*solution|detailed\\s*solution|step[- ]by[- ]step)", ["why\\s*each\\s*option", "option\\s*A", "A\\s*[:.)]"]);
+    const optionStart = /(?:^|\n|\s)(?:why\s*each\s*option\s*[:—-]\s*)?(?:option\s*)?A\s*[:.)—-]/i.exec(source);
+    const optionText = optionStart ? source.slice(optionStart.index + (optionStart[0].startsWith(" ") ? 1 : 0)) : "";
+    const options = [];
+    if (optionText) {
+      const re = /(?:^|\n|\s)(?:option\s*)?([A-E])\s*[:.)—-]\s*/gi;
+      let match, matches = [];
+      while ((match = re.exec(optionText))) matches.push({letter: match[1].toUpperCase(), start: match.index + (match[0].startsWith(" ") ? 1 : 0), end: re.lastIndex});
+      for (let i = 0; i < matches.length; i++) {
+        const item = matches[i];
+        const body = optionText.slice(item.end, matches[i + 1]?.start ?? optionText.length).trim().replace(/^[\s:—-]+/, "");
+        if (body) options.push({letter: item.letter, body});
+      }
+    }
+    const readableMath = value => value
+      .replace(/\\pi\b/g, "π").replace(/\\times\b/g, "×").replace(/\\cdot\b/g, "·")
+      .replace(/\\approx\b/g, "≈").replace(/\\leq?\b/g, "≤").replace(/\\geq?\b/g, "≥")
+      .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "($1)/($2)")
+      .replace(/\\text\{([^{}]*)\}/g, "$1").replace(/\\(?:left|right)\b/g, "")
+      .replace(/\\[()[\]]/g, "").replace(/\$\$?/g, "")
+      .replace(/(?<=\d)pi\b/g, "π").replace(/\bapprox\b/gi, "≈")
+      .replace(/(?<!\w)_\{?([A-Za-z])\}?/g, "$1")
+      .replace(/(?<![\d.])\s+(\d{1,2}[.)])\s+(?=[A-Z])/g, "\n$1 ")
+      .replace(/\s+(?=(?:Runner\s+[A-C]|(?:Radius|Time|Distance|Speed|Calculation|Comparison|Option\s+Evaluation)\s*[:(]))/g, "\n")
+      .replace(/\s*([=×÷+])\s*/g, " $1 ").replace(/[ \t]{2,}/g, " ").trim();
+    const bodyMarkup = body => readableMath(body).split("\n").map(line => {
+      const value = line.trim();
+      if (!value) return '';
+      return /=/.test(value)
+        ? '<div class="explanation-equation">' + esc(value) + '</div>'
+        : '<p>' + esc(value) + '</p>';
+    }).join("");
+    const block = (title, body, kind) => body ? '<section class="explanation-section explanation-' + kind + '"><h4>' + title + '</h4><div class="explanation-body">' + bodyMarkup(body) + '</div></section>' : '';
+    const choices = options.length ? '<section class="explanation-section explanation-options"><h4>Why each option</h4><ul>' + options.map(item => '<li><strong>Option ' + item.letter + ':</strong> ' + esc(readableMath(item.body)) + '</li>').join('') + '</ul></section>' : '';
+    if (isQuant && (trick || full || options.length)) {
+      return block('Quick trick', trick, 'trick') + block('Full solution', full, 'full') + choices;
+    }
+    if (!isQuant && options.length) {
+      const intro = optionStart ? source.slice(0, optionStart.index).trim() : "";
+      return (intro ? '<div class="explanation-copy">' + esc(intro) + '</div>' : '') + choices;
+    }
+    return '<div class="explanation-copy">' + escaped + '</div>';
   }
 
   function briefExplanation(text) {
     let clean = (text || "").replace(/\r/g, "").split("\n")
       .filter(line => !/source option labels may differ|coaching solution|^\s*(?:source|answer key|key|omissions)\s*:/i.test(line))
       .map(line => line.replace(/^\s*[-*•]\s*/, "").replace(/^\s*#{1,6}\s*/, ""))
-      .join(" ").replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "$1/$2")
+      .join("\n").replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "($1)/($2)")
       .replace(/\$([^$]+)\$/g, "$1").replace(/\*\*/g, "")
-      .replace(/\s+/g, " ").trim();
+      .replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim();
     clean = clean.replace(/^\s*(?:explanation|solution)\s*:\s*/i, "");
     if (!clean) return "";
     const words = clean.split(/\s+/);
@@ -1458,14 +1498,14 @@
       return;
     }
     btn.disabled = true;
-    btn.textContent = "Generating explanation…";
-    box.textContent = "Working through the answer…";
+    btn.textContent = "Showing explanation…";
+    box.textContent = "Showing explanation…";
     try {
       if (location.protocol === "file:") throw new Error("Open the app through its server.");
       const options = Object.entries(q.choiceTexts || {}).map(([letter, value]) => `${letter}: ${value}`).join("\n");
       const tables = [q.table, ...(q.tables || []), ...(q.extraTables || [])].filter(Boolean);
       const data = tables.length ? JSON.stringify(tables) : "None";
-      const prompt = `Write a clear, beginner-friendly explanation for this multiple-choice question. For quantitative questions, structure the answer with exactly these sections: "Quick trick:" (the fastest reliable method, shortcut, or recognition tip; if no genuine shortcut exists, say "Use the full calculation below"), then "Full solution:" (the complete calculation with defined quantities, formula/equation, substitution, intermediate arithmetic, and result). After those, evaluate EVERY provided option A through E separately: state why the correct option is correct and why each other option is wrong, using actual option text and question facts. For numerical distractors, briefly show what value or operation makes each wrong; do not invent a mistake if it cannot be inferred. For verbal and logical reasoning, skip the trick/full-solution sections and explain the key inference or rule, then why each option fits or fails. Keep the explanation concise but complete, avoid unsupported claims, and flag any defensible alternate option or answer-key conflict. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes. Use the supplied data where needed.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
+      const prompt = `Write a clear, beginner-friendly explanation for THIS question only. Treat the question and its context as the only source of facts. Do not import another problem, change the scenario, or introduce objects, measurements, times, distances, or values that are not given or directly calculated from the given values. Before answering, verify every named object and every number in your working against the question. If the keyed option cannot be derived from the supplied facts, say that the question or key appears inconsistent; never fabricate a solution to fit it. For quantitative questions, use exactly these sections: "Quick trick:" (a genuine shortcut that applies to these exact facts; otherwise say "Use the full calculation below"), then "Full solution:" (define quantities, state the relevant formula/equation, substitute the actual given numbers, show readable intermediate arithmetic on separate steps, and state the result). After those, add "Why each option:" and write exactly one separate bullet line for every choice in this format: "- Option A: ..." through the final option. Each bullet must say why that choice is correct or wrong using the actual choice text and question facts. For verbal and logical reasoning, skip trick/full-solution sections, give a short key inference, then use the same separate option bullets. Keep it concise but complete. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
       const response = await requestCoach(JSON.stringify({prompt, model: "qwen/qwen3.8-27b", mode: "explanation"}), box);
       if (response.status === 429) {
         const wait = Math.max(1, response.seconds || 60);
@@ -1478,7 +1518,7 @@
           explanationCache.set(id, explanation);
           box.innerHTML = explanationMarkup(explanation, q);
         } else {
-          box.textContent = "A clear explanation wasn’t returned. Tap Show explanation to try again.";
+          box.textContent = "Explanation is unavailable right now. Tap Show explanation to try again.";
         }
       } else {
         box.textContent = "Explanation service is unavailable right now. Tap Show explanation to retry.";
@@ -1514,11 +1554,11 @@
         if (wait <= 0) break;
         if (wait > 60000) return {status:429, seconds:Math.ceil(wait / 1000)};
         if (!box.isConnected) return {};
-        box.textContent = "Waiting for Groq · continuing in " + Math.ceil(wait / 1000) + "s";
+        box.textContent = "Waiting to retry available explanation providers · " + Math.ceil(wait / 1000) + "s";
         await new Promise(resolve => setTimeout(resolve, Math.min(1000, wait)));
       }
       if (!box.isConnected) return {};
-      box.textContent = "Waiting for Groq’s response…";
+      box.textContent = "Trying explanation providers: Groq → OpenAI → Gemini…";
       deferCoach(key, 3);
       const response = await cet.authorized("/api/coach", {
         method:"POST", redirect:"error", signal:AbortSignal.timeout(60000),
@@ -1539,7 +1579,7 @@
     const key = "cet-coach-v1:" + (JSON.parse(body).model || "qwen/qwen3.8-27b");
     const run = () => sendCoach(body, key, box);
     const job = (queues.get(key) || Promise.resolve()).then(async () => {
-      box.textContent = "Queued for Groq…";
+      box.textContent = "Queued for explanation…";
       if (!navigator.locks) return run();
       return navigator.locks.request(key, run);
     });

@@ -1006,6 +1006,38 @@ tr:last-child td {
     white-space: pre-wrap
 }
 
+.explanation-body p {
+    margin: 5px 0
+}
+
+.explanation-equation {
+    margin: 5px 0;
+    padding: 6px 9px;
+    border-left: 3px solid #cbd5e1;
+    border-radius: 4px;
+    background: #ffffffb8;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere
+}
+
+.explanation-options ul {
+    margin: 0;
+    padding-left: 21px
+}
+
+.explanation-options li {
+    padding-left: 2px;
+    margin: 6px 0
+}
+
+.explanation-options li {
+    white-space: pre-line
+}
+
+.explanation-options li:last-child {
+    margin-bottom: 0
+}
+
 .explanation-trick {
     background: #fff8e8
 }
