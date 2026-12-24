@@ -2672,3 +2672,99 @@ nav button { white-space: nowrap }
     height: auto;
     object-fit: contain;
 }
+
+/* Study desk and test library */
+.study,.library {color:#302525;--pen:2.5px solid #302525;--hand:"Comic Sans MS","Chalkboard SE","Comic Neue",cursive}
+.study {min-height:max(100svh,650px);position:relative;background:#fff5e6 url(study.svg) center/100% 100% no-repeat;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:clamp(26px,5vh,60px);padding-bottom:5vh}
+.deskbar {display:flex;align-items:center;gap:16px;width:100%}
+.study .deskbar {position:absolute;top:0;left:0;padding:22px 3vw}
+.deskbar strong {display:flex;align-items:center;gap:10px;font:900 23px var(--heading);letter-spacing:-1px}
+.deskbar i,.libintro i {display:grid;place-items:center;background:#ff806c;width:44px;height:44px;border:var(--pen);border-radius:13px;font:normal 30px sans-serif;transform:rotate(-7deg)}
+.learner,.backdesk,.journal,.libtabs button {background:#fffdf7;border:var(--pen);box-shadow:3px 4px #302525;border-radius:13px;display:flex;align-items:center;gap:10px;color:inherit;font-weight:800;padding:7px 14px}
+.learner {margin-left:auto;max-width:55%;overflow-wrap:anywhere}
+.learner i {width:28px;height:28px;border-radius:50%;font:bold 15px var(--font);border-width:1.5px;flex:none}
+.greeting {text-align:center;max-width:54%;overflow-wrap:anywhere}
+.greeting h1 {font:700 clamp(32px,3.7vw,76px)/1.3 var(--hand);letter-spacing:-.045em;margin:0;color:#302525}
+.greeting em {font-style:normal;position:relative;display:inline-block;max-width:100%}
+.greeting em:after {content:"";position:absolute;inset:94% 0 auto;height:10px;border-top:5px solid #f37960;border-radius:50%;transform:rotate(-2deg)}
+.greeting p {margin:18px 0 0;font-size:clamp(16px,1.25vw,23px);color:#715548;font-weight:600}
+.study-tiles {display:grid;width:min(66vw,1140px,128vh);grid-template-columns:repeat(4,1fr);gap:2%}
+.study-tiles button {
+    position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    aspect-ratio:1;min-width:0;padding:5% 2%;gap:3%;background:var(--tile);color:#302525;
+    border:3px solid currentColor;border-radius:clamp(20px,2vw,36px);
+    box-shadow:inset 0 5px #ffffff47,4px 6px #302525;
+    transition:transform .18s,box-shadow .18s
+}
+.study-tiles button::after {
+    content:"↗";position:absolute;right:7%;top:7%;display:grid;place-items:center;
+    width:14%;aspect-ratio:1;background:#fffaf0;border:2px solid;border-radius:50%;
+    font: bold clamp(13px,1.2vw,21px)/1 system-ui
+}
+.study-tiles svg {
+    width:45%;fill:#fffaf0;stroke:#332629;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;
+    filter:drop-shadow(1px 3px 0 #56352e38);transition:transform .2s
+}
+.study-tiles b {font:800 min(2.05vw,36px,4vh)/1.3 var(--heading);letter-spacing:-.04em}
+.study-tiles small {font-size:clamp(12px,1vw,17px);font-weight:700}
+.study-tiles button:is(:hover,:focus-visible) {transform:translateY(-5px);box-shadow:inset 0 5px #ffffff47,4px 10px #302525}
+.study-tiles button:is(:hover,:focus-visible) svg {transform:rotate(-7deg) scale(1.08)}
+.study-tiles button:active {transform:translate(3px,4px);box-shadow:1px 2px #302525}
+.journal {padding:12px 20px;font-size:17px}
+.journal svg {width:24px;fill:none;stroke:#302525;stroke-width:3;stroke-linecap:round}
+.journal span,.backdesk {font-size:22px}
+.journal:hover,.learner:hover,.backdesk:hover,.libtabs button:hover {background:#ffedbc}
+.library {padding:20px 2vw 40px;max-width:2000px;margin:auto}
+.library h1,.library h2 {margin:0;letter-spacing:-.04em}
+.library h1 {font-size:34px}
+.libpanel {padding:18px;background:white;border:var(--pen);box-shadow:4px 5px #302525;border-radius:18px;margin:18px 0 26px}
+.libintro,.librow,.libtabs {display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.libintro i {width:65px;height:60px;background:#8cd1ac;font-size:38px}
+.libintro .modes {margin:0 0 0 auto;background:#fff;border:var(--pen)}
+.library .modes button[aria-pressed=false] {color:inherit;background:white}
+.librow {justify-content:space-between;margin-bottom:20px}
+.libtabs button {display:block;min-width:100px;box-shadow:none;line-height:1.2;font-size:14px}
+.libtabs strong {color:#20835f;font-size:23px}
+.libtabs button[aria-pressed=true] {background:#ff7666;box-shadow:3px 3px #302525}
+.libtabs button[aria-pressed=true] strong {color:inherit}
+.library .mockgrid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+body:not(.classic-exam) .library .mockcard {padding:16px;box-shadow:2px 3px #302525;border-radius:13px;gap:12px;max-width:440px;width:100%;display:flex;flex-direction:column}
+.library .mocktop {align-items:center;flex-wrap:wrap;gap:5px}
+.library small {font-size:13px;color:#745f58}
+.library dl {margin:0 0 6px}
+.library dl div {display:flex;justify-content:space-between;border-bottom:1px dashed #ded6cd;padding:5px 0;font-size:14px}
+.library dd {font-weight:bold;margin:0}
+.library .mockcard .full:after {content:none}
+@media(max-width:800px){
+ .study {background-size:150% 100%;padding:100px 12px 110px;gap:24px;min-height:100svh}
+ .study .deskbar {padding:16px}
+ .greeting {max-width:95%}
+ .study-tiles {width:min(83vw,440px);grid-template-columns:1fr 1fr;gap:22px 16px}
+ .study-tiles button {aspect-ratio:1}
+ .study-tiles b {font-size:clamp(19px,5vw,26px)}
+ .study-tiles small {font-size:12px}
+ .study-tiles svg {width:45%}
+ .deskbar strong {font-size:18px}
+ .deskbar {gap:8px}
+ .learner {padding:6px 9px;gap:6px;font-size:14px}
+ .library {padding:14px}
+ .library h1 {font-size:23px}
+ .libintro i {display:none}
+ .libpanel {padding:12px}
+ .libtabs {display:grid;width:100%;grid-template-columns:repeat(3,1fr);gap:8px}
+ .libtabs button {min-width:0;padding:6px 1px;font-size:13px}
+ .library .chips {flex-wrap:wrap}
+ .libintro .modes {margin:0}
+}
+
+.name-card {
+    width:min(90%,430px);display:grid;gap:16px;padding:clamp(22px,4vw,42px);
+    background:#fffdf7;border:var(--pen);border-radius:26px;box-shadow:5px 6px #302525;
+    text-align:center
+}
+.name-card strong {justify-self:center;background:#ffcf69;padding:4px 14px;border:2px solid;border-radius:12px;transform:rotate(-3deg)}
+.name-card h1 {margin:0;font:700 clamp(24px,3vw,32px)/1.3 var(--hand)}
+.name-card input {width:100%;min-width:0;padding:14px;border:var(--pen);border-radius:12px;font:inherit;color:inherit;background:white}
+.name-card input:focus {outline:3px solid #ffab89;outline-offset:2px}
+.name-card small {color:#70574a}
+.name-card button {padding:14px}

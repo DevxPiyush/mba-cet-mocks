@@ -1,7 +1,9 @@
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store')
   res.setHeader('Content-Type', 'text/plain; charset=utf-8')
-  const reply = (status, text = '') => {
+  const reply = (status, text = '', delay) => {
+    if (status === 429) res.setHeader('Retry-After', text)
+    if (delay) res.setHeader('X-Coach-Wait', delay)
     res.statusCode = status
     res.end(text)
   }

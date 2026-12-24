@@ -27,6 +27,6 @@ try{
    assert.equal(selected,model)
  }
  assert.equal((await post(origin,'unknown')).status,400)
- for(status of [401,413,429,502])assert.equal((await post()).status,status)
+ for(status of [401,413,502,429])assert.equal((await post()).status,status)
  console.log('Coach integration checks passed')
 }finally{app.close();unlinkSync(file);rmdirSync(dir)}

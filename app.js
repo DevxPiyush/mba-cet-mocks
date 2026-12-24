@@ -49,7 +49,7 @@
     store.sectionalRevision = 3;
   }
   let meta,
-    view = "dashboard",
+    view = "study",
     filter = "all",
     current = null,
     questions = [],
@@ -166,7 +166,7 @@
   }
   function header(active) {
     return (
-      '<header><div class="head"><button class="brand" data-action="home"><span class="brandmark">C</span><span class="brandtext">CET 150<small>Mock Lab</small></span></button><nav>' +
+      '<header><div class="head"><button class="brand" data-action="nav" data-view="study"><span class="brandmark">C</span><span class="brandtext">CET 150<small>Mock Lab</small></span></button><nav>' +
       [
         ["dashboard", "Mock tests"],
         ["sectionals", "Sectionals"],
@@ -205,21 +205,94 @@
   }
 
   let subject = "LR";
-  function catalog() {
-    const tests = Object.values(sectionalTests).filter(t=>t.subject===subject);
-    return header("sectionals")+`<main class="page"><div class="eyebrow">80 timed tests · 3,000 questions</div>
-      <h1>Sectional tests</h1><div class="chips">${sections.map(s=>
-        `<button class="${subject===s?'active':''}" data-action="subject" data-section="${s}">${names[s]}</button>`).join("")}</div>
-      <div class="sectionhead"><h2>${names[subject]}</h2><b>${tests.filter(t=>attempt(t.id)?.finished).length} / ${tests.length} completed</b></div>
-      <div class="mockgrid">${tests.map(t=>{
-        const a = attempt(t.id);
-        return `<article class="mockcard"><div class="mocktop"><b>${testName(t.id)}</b><span class="pill">${esc(t.level)}</span></div>
-          <p>${t.questionCount} questions · ${t.minutes} minutes</p>
-          <div class="sub">${a ? counts(a).answered+" answered" : "Ready to start"}</div>
-          <button class="full ${a?.finished?'secondary':'primary'}" data-id="${t.id}" data-action="${a?.finished?'result':a?'resume':'start'}">${a?.finished?'View results':a?'Resume':'Start test'}</button></article>`;
-      }).join("")}</div></main>`;
+  function askName() {
+    app.innerHTML = `<main class="study">
+      <form class="name-card">
+        <strong>✎ CET 150</strong>
+        <h1><label for="display-name">What’s your name?</label></h1>
+        <input id="display-name" type="text" autocomplete="off" maxlength="18" required placeholder="Your name" aria-describedby="name-note">
+        <small id="name-note">Saved on this device. You can change it anytime.</small>
+        <button class="primary" type="submit" disabled>Enter study desk →</button>
+      </form>
+    </main>`;
+    const form = app.querySelector(".name-card");
+    const input = form.querySelector("input");
+    input.addEventListener("input", () => {
+      form.querySelector("button").disabled = !input.value.trim();
+    });
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      const name = input.value.trim();
+      if (!name) return;
+      store.displayName = name;
+      save();
+      setView("study");
+    });
+    input.focus({preventScroll:true});
   }
 
+  const learner = () => esc(store.displayName);
+  const profile = () => `<button class="learner" data-action="rename" title="Edit display name"><i>${esc(Array.from(store.displayName)[0])}</i>${learner()} <span>⌄</span></button>`;
+  const drawings = [
+    // Stopwatch
+    '<g transform="rotate(-12 50 50)"><path d="M45 26V13h10v13M68 30l9-10 7 7-10 10"/><rect x="37" y="6" width="26" height="11" rx="4" fill="#ffcb56"/><circle cx="50" cy="56" r="36"/><circle cx="50" cy="56" r="28" fill="#ffe1d9"/><path d="M50 34v5m22 17h-5M28 56h5m17 22v-5M50 56l13-12"/><circle cx="50" cy="56" r="4" fill="#ff624f"/></g>',
+    // Four sections
+    '<g transform="rotate(9 50 50)"><rect x="10" y="13" width="34" height="34" rx="10"/><circle cx="70" cy="30" r="17" fill="#ff856e"/><path d="M23 58q4-7 9 0l13 23q3 6-4 6H14q-7 0-4-6Z" fill="#8bd5b3"/><rect x="54" y="54" width="33" height="33" rx="10"/><path d="M27 23v14m-7-7h14m29 40 5 5 10-11"/></g>',
+    // Bullseye
+    '<circle cx="45" cy="55" r="39"/><circle cx="45" cy="55" r="29" fill="#ff816d"/><circle cx="45" cy="55" r="18"/><circle cx="45" cy="55" r="7" fill="#ff816d"/><path d="M45 55 82 18"/><path fill="#ffdb6c" d="m69 31 1-13L84 5v11h11L82 30Z"/>',
+    // Spark of insight
+    '<g transform="rotate(12 50 50)"><path fill="#ffde6f" d="M30 54a28 28 0 1 1 40 0l-8 14H38Z"/><path d="M39 68h22v13l-6 7H45l-6-7Zm1 8h20M46 68l-6-28 10 9 10-9-6 28M6 36h7m74 0h7M13 9l7 8m60 0 7-8M11 64l8-6m62 0 8 6"/><path stroke="white" stroke-width="6" d="M32 32q2-8 10-11"/></g>'
+  ];
+  function study() {
+    const done = list => list.filter(t=>attempt(t.id)?.finished).length;
+    const tiles = [
+      ["dashboard","Mocks",done(meta.mocks)+" / "+meta.mocks.length+" completed","#ff806c"],
+      ["sectionals","Sectionals",done(Object.values(sectionalTests))+" / "+Object.keys(sectionalTests).length+" completed","#ffcf69"],
+      ["practice","Practice",Object.keys(store.practiceAnswers).length+" / "+papers.practice.questions.length+" tried","#83c9a5"],
+      ["revision","Revision",mistakes().filter(r=>!r.done).length+" to revisit","#b8a4ed"]
+    ];
+    return `<main class="study">
+      <div class="deskbar"><strong><i>✎</i> CET 150</strong>${profile()}</div>
+      <div class="greeting"><h1>Welcome back, <em>${learner()}!</em></h1>
+      <p>What would you like to study today?</p></div>
+      <div class="study-tiles">${tiles.map(([v,label,stat,color],i)=>`
+        <button data-action="nav" data-view="${v}" style="--tile:${color}">
+          <svg viewBox="0 0 100 100" aria-hidden="true">${drawings[i]}</svg><b>${label}</b>
+          <small>${stat}</small>
+        </button>`).join("")}</div>
+      <button class="journal" data-action="nav" data-view="history"><svg viewBox="0 0 28 24" aria-hidden="true"><path d="M3 2v19h23M8 16v-5m7 5V6m7 10V2"/></svg> My performance <span>→</span></button>
+    </main>`;
+  }
+
+  const backToDesk = '<button class="backdesk" data-action="nav" data-view="study" aria-label="Back to study desk">←</button>';
+  function library(full) {
+    const groups = [null,...sections].map(s=>s ? Object.values(sectionalTests).filter(t=>t.subject===s) : meta.mocks);
+    const currentGroup = full ? 0 : sections.indexOf(subject)+1;
+    const tests = groups[currentGroup];
+    const visible = tests.filter(t=>{
+      const a=attempt(t.id);
+      return filter==="all" || (filter==="new"&&!a) || (filter==="active"&&a&&!a.finished) || (filter==="done"&&a?.finished);
+    });
+    return `<main class="library">
+      <div class="deskbar">${backToDesk}<h1>${full?"Mocks":"Sectionals"}</h1>${profile()}</div>
+      <section class="libpanel libintro"><i>✎</i><div><h2>MAH MBA CET 2027</h2>Review your answers and track progress after each test.</div>
+      <div class="modes">${["modern","classic"].map(m=>`<button data-action="prefer" data-mode="${m}" aria-pressed="${store.mode===m}">${m==="modern"?"Modern":"Classic"}</button>`).join("")}</div></section>
+      <section class="libpanel"><div class="librow"><div class="libtabs">${groups.map((list,i)=>{
+        const s=sections[i-1];
+        return `<button ${i?`data-action="subject" data-section="${s}"${i===1?' data-view="sectionals"':''}`:'data-action="nav" data-view="dashboard"'} aria-pressed="${i===currentGroup}"><strong>${list.filter(t=>attempt(t.id)?.finished).length}</strong> / ${list.length}<br>${i?short[s]:"Full length"}</button>`;
+      }).join("")}</div>
+      <div class="chips">${["All","New","In progress","Completed"].map((l,i)=>{
+        const k=["all","new","active","done"][i];
+        return `<button data-action="filter" data-filter="${k}" class="${filter===k?'active':''}">${l}</button>`;
+      }).join("")}</div></div>
+      <div class="mockgrid">${visible.map(t=>{
+        const a=attempt(t.id), total=full?150:t.questionCount;
+        return `<article class="mockcard"><div class="mocktop"><b>${full?"Full length "+pad(t.id):testName(t.id)}</b><small>${a?.finished?"✓ Completed":a?"In progress":full?(t.keyed===150?"Scored":"Partial key"):esc(t.level)}</small></div>
+        <dl>${[["Time",full?"2 hours":t.minutes+" min"],["Questions",total],...(full?sections.map(s=>[short[s],quotas[s]]):[["Section",short[subject]]])].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+        ${a?`<small>${counts(a).answered}/${total} answered · ${counts(a).flagged} marked</small>`:""}
+        <button class="full ${a?.finished?'secondary':'primary'}" data-id="${t.id}" data-action="${a?.finished?'result':a?'resume':'start'}">${a?.finished?'View results':a?'Resume':'▶ Start'}</button></article>`;
+      }).join("")||'<div class="empty">No tests in this category.</div>'}</div></section></main>`;
+  }
   function areaStats(a,qs) {
     const groups = new Map();
     for(const q of qs) {
@@ -289,134 +362,13 @@
     } else if(items.length) {
       body='<h2>All caught up</h2><button class="secondary" data-action="repeat">Practise these again</button>';
     }
-    app.innerHTML=header("revision")+`<main class="page"><h1>Revision</h1>
+    app.innerHTML=header("revision")+`<main class="page"><div class="deskbar">${backToDesk}<h1>Revision</h1></div>
       <p>Retry mistakes from completed tests and extra practice. A correct retry moves the question to mastered. Your scores stay unchanged.</p>
       <div class="chips">${["all",...sections].map(s=>`<button data-action="revision-section" data-section="${s}" class="${s===revisionSection?'active':''}">${short[s]||'All'} · ${all.filter(x=>!x.done && (s==="all"||x.q.s===s)).length}</button>`).join("")}</div>
       <div class="sectionhead"><h2>${queue.length} remaining</h2><b>${items.length-queue.length} mastered</b></div>
       <section class="panel revision">${body}</section></main>`;
   }
 
-  function dashboard() {
-    const attempts = meta.mocks.map(m=>attempt(m.id)).filter(Boolean),
-      done = attempts.filter((a) => a.finished).length,
-      active = attempts.filter((a) => !a.finished).length;
-    const visible = meta.mocks.filter(
-      (m) =>
-        filter === "all" ||
-        (filter === "new" && !attempt(m.id)) ||
-        (filter === "active" && attempt(m.id) && !attempt(m.id).finished) ||
-        (filter === "done" && attempt(m.id)?.finished),
-    );
-    return (
-      header("dashboard") +
-      '<main class="page"><section class="intro"><div><div class="eyebrow">MAH MBA CET / 2027</div><h1>Mock test lab<span>.</span></h1><p>150 questions &nbsp; / &nbsp; 120 minutes &nbsp; / &nbsp; 4 sections</p><div class="modes">' +
-      ["modern", "classic"]
-        .map(
-          (m) =>
-            '<button data-action="prefer" data-mode="' +
-            m +
-            '" aria-pressed="' +
-            (store.mode === m) +
-            '">' +
-            (m === "modern" ? "Modern" : "Classic") +
-            "</button>",
-        )
-        .join("") +
-      '</div></div><div class="pattern-card"><h3>2027 section distribution · 150 questions</h3>' +
-      sections
-        .map(
-          (s) =>
-            '<div class="pattern-line"><span class="name">' +
-            names[s] +
-            '</span><div class="bar"><i style="width:' +
-            (quotas[s] / 60) * 100 +
-            "%;background:" +
-            { LR: "#89a3ff", AR: "#bda2ff", QA: "#63d4b1", VA: "#f0c67e" }[s] +
-            '"></i></div><b>' +
-            quotas[s] +
-            "</b></div>",
-        )
-        .join("") +
-      '</div></section><div class="sectionhead"><div><h2>Mock tests</h2><p>' +
-      done +
-      " of " +
-      meta.maxMocks +
-      " completed · " +
-      active +
-      ' in progress</p></div><div class="chips">' +
-      [
-        ["all", "All"],
-        ["new", "New"],
-        ["active", "In progress"],
-        ["done", "Completed"],
-      ]
-        .map(
-          ([v, t]) =>
-            '<button data-action="filter" data-filter="' +
-            v +
-            '" class="' +
-            (filter === v ? "active" : "") +
-            '">' +
-            t +
-            "</button>",
-        )
-        .join("") +
-      '</div></div><div class="mockgrid">' +
-      (visible.length
-        ? visible
-            .map((m) => {
-              const a = attempt(m.id);
-              let st = a?.finished
-                ? "Completed"
-                : a
-                  ? "In progress"
-                  : "Not started";
-              let ct = a ? counts(a).answered : 0;
-              return (
-                '<article class="mockcard"><div class="mocktop"><div><div class="mocknum">Mock ' +
-                pad(m.id) +
-                '</div><div class="sub">' +
-                (m.keyed === 150
-                  ? "Fully keyed · scored mock"
-                  : "Partial key coverage · practice mock") +
-                '</div></div><span class="status ' +
-                (a?.finished ? "done" : a ? "active" : "") +
-                '">' +
-                st +
-                '</span></div><div class="mockstats"><span class="mini">LR 60</span><span class="mini">AR 10</span><span class="mini">QA 40</span><span class="mini">VA 40</span></div><div class="coverage"><span>Answered</span><div class="progress"><i style="width:' +
-                (ct / 150) * 100 +
-                '%"></i></div><b>' +
-                ct +
-                "/150</b></div>" +
-                (a
-                  ? '<div class="sub">' +
-                    ct +
-                    " answered · " +
-                    (a.finished
-                      ? "Review available"
-                      : counts(a).flagged + " marked") +
-                    "</div>"
-                  : "") +
-                '<button class="' +
-                (a?.finished ? "secondary" : "primary") +
-                ' full" data-action="' +
-                (a?.finished ? "result" : a ? "resume" : "start") +
-                '" data-id="' +
-                m.id +
-                '">' +
-                (a?.finished
-                  ? "View results"
-                  : a
-                    ? "Resume mock"
-                    : "Start mock") +
-                "</button></article>"
-              );
-            })
-            .join("")
-        : '<div class="empty">No mocks in this category.</div>') +
-      '</div><p class="footnote">All mocks use a 120-minute limit. Mocks 01–11 retain their previous assignments and progress; rebuilt mocks 12 onward use a new progress record. The earlier bank remains stored separately.</p></main>'
-    );
-  }
   for (const test of [...Object.values(papers), ...Object.values(sectionalTests)]) {
     test.questions?.forEach(examText.prepare);
   }
@@ -531,8 +483,10 @@
   }
   function render() {
     clearInterval(timer);
-    if (view === "dashboard") app.innerHTML = dashboard();
-    else if (view === "sectionals") app.innerHTML = catalog();
+    if (typeof store.displayName !== "string" || !store.displayName.trim()) return askName();
+    if (view === "study") app.innerHTML = study();
+    else if (view === "dashboard") app.innerHTML = library(true);
+    else if (view === "sectionals") app.innerHTML = library(false);
     else if (view === "revision") renderRevision();
     else if (view === "practice") renderPractice();
     else if (view === "history") history();
@@ -1337,36 +1291,61 @@
       JSON.stringify({prompt, contextText, table, tables, extraTables, choiceTexts, key:answer(q)});
   }
 
-  const reports = new Map();
-  let queue = Promise.resolve(), nextRequest = 0;
+  const reports = new Map(), queues = new Map(), deadlines = new Map();
+
+  function coachDeadline(key) {
+    let until = deadlines.get(key) || 0;
+    try { until = Math.max(until, Number(localStorage.getItem(key)) || 0); } catch {}
+    return until;
+  }
+
+  function deferCoach(key, seconds) {
+    const until = Math.max(coachDeadline(key), Date.now() + seconds * 1000);
+    deadlines.set(key, until);
+    try { localStorage.setItem(key, String(until)); } catch {}
+  }
+
+  async function sendCoach(body, key, box) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      while (true) {
+        const wait = coachDeadline(key) - Date.now();
+        if (wait <= 0) break;
+        if (wait > 60000) return {status:429, seconds:Math.ceil(wait / 1000)};
+        if (!box.isConnected) return {};
+        box.textContent = "Waiting for Groq · continuing in " + Math.ceil(wait / 1000) + "s";
+        await new Promise(resolve => setTimeout(resolve, Math.min(1000, wait)));
+      }
+      if (!box.isConnected) return {};
+      box.textContent = "Waiting for Groq’s response…";
+      deferCoach(key, 3);
+      const response = await fetch("/api/coach", {
+        method:"POST", redirect:"error", signal:AbortSignal.timeout(60000),
+        headers:{"Content-Type":"application/json"}, body
+      });
+      const text = await response.text();
+      const delay = Number(response.headers.get("X-Coach-Wait"));
+      if (delay > 0) deferCoach(key, delay);
+      if (response.status !== 429) return {status:response.status, ok:response.ok, text};
+      const seconds = Math.max(1, Math.ceil(Number(response.headers.get("Retry-After") || text) || 60));
+      deferCoach(key, seconds);
+      if (attempt || seconds > 60) return {status:429, seconds};
+    }
+  }
 
   function requestCoach(body, box) {
     if (reports.has(body)) return reports.get(body);
-    const job = queue.then(async () => {
-      for (let attempt = 0; attempt < 2; attempt++) {
-        const wait = nextRequest - Date.now();
-        if (wait > 30000) return {status:429, seconds:Math.ceil(wait / 1000)};
-        if (wait > 0) {
-          box.textContent = "Waiting for Groq · retrying in " + Math.ceil(wait / 1000) + "s";
-          await new Promise(resolve => setTimeout(resolve, wait));
-        }
-        nextRequest = Date.now() + 3000;
-        const response = await fetch("/api/coach", {
-          method:"POST", redirect:"error", signal:AbortSignal.timeout(60000),
-          headers:{"Content-Type":"application/json"}, body
-        });
-        const text = await response.text();
-        if (response.status !== 429) return {status:response.status, ok:response.ok, text};
-        const seconds = Math.max(1, Math.ceil(Number(response.headers.get("Retry-After") || text) || 60));
-        nextRequest = Date.now() + seconds * 1000;
-        if (seconds > 30 || attempt) return {status:429, seconds};
-      }
+    const key = "cet-coach-v1:" + (JSON.parse(body).model || "qwen/qwen3.8-27b");
+    const run = () => sendCoach(body, key, box);
+    const job = (queues.get(key) || Promise.resolve()).then(async () => {
+      box.textContent = "Queued for Groq…";
+      if (!navigator.locks) return run();
+      return navigator.locks.request(key, run);
     });
     reports.set(body, job);
-    queue = job.then(result => {
+    queues.set(key, job.then(result => {
       if (!result.ok || !result.text) reports.delete(body);
       if (reports.size > 50) reports.delete(reports.keys().next().value);
-    }, () => reports.delete(body));
+    }, () => reports.delete(body)));
     return job;
   }
 
@@ -1390,7 +1369,7 @@
             404: "Analysis endpoint missing. Deploy /api/coach with the app.",
             503: "Configure GROQ_API_KEY on the server or in Vercel and redeploy.",
             401: "Key rejected. Check your Groq key.",
-            429: "Groq is busy. Try again in " + response.seconds + "s.",
+            429: "Groq request paused. Try again at " + new Date(Date.now() + response.seconds * 1000).toLocaleString() + ".",
             413: "Mock too large. Try a shorter question or prompt.",
           }[response.status] ||
           "Groq request failed (" + response.status + "). Please retry.";
@@ -1436,9 +1415,15 @@
       id = sectionalTests[btn.dataset.id]?.id ?? Number(btn.dataset.id);
     try {
       switch (a) {
-                case "subject":
+                case "rename": {
+          const name = window.prompt("Display name on this device", store.displayName);
+          if(name?.trim()) { store.displayName=name.trim().slice(0,18); save(); render(); }
+          break;
+        }
+        case "subject":
           subject=btn.dataset.section;
-          render();
+          filter="all";
+          setView("sectionals");
           break;
         case "retry":
           if(feedback || !activeItem) break;
@@ -1490,6 +1475,7 @@
           feedback=null;
           if(btn.dataset.view==="revision") revisionSection="all";
           ++loadToken;
+          filter="all";
           setView(btn.dataset.view);
           break;
         case "filter":

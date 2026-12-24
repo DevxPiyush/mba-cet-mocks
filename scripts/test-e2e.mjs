@@ -11,6 +11,7 @@ writeFileSync(dir+'/test.env','GROQ_API_KEY=test-only')
 let calls=0
 const app=server(async (_,opts)=>{
   calls++
+  if(calls===1)return new Response("",{status:429,headers:{"Retry-After":"3"}})
   const prompt=JSON.parse(opts.body).messages[1].content
   return Response.json({choices:[{message:{content:prompt.includes('Weak')?'Test drill':'Test solution'}}]})
 },dir+'/test.env')
@@ -48,7 +49,7 @@ async function js(expression){
   return r.result.value
 }
 async function wait(expression){
-  for(let i=0;i<100;i++){
+  for(let i=0;i<300;i++){
     if(await js(expression))return
     await delay(50)
   }
@@ -77,6 +78,7 @@ async function submit(){
 async function reload(){
   await command('Page.reload')
   await delay(250)
+  await nav("dashboard")
   await wait('!!document.querySelector(".mockgrid")')
 }
 async function exerciseBank(){
@@ -88,7 +90,7 @@ async function exerciseBank(){
     if(sectional){
       await nav('sectionals')
       await click('[data-section="'+id.slice(0,2).toUpperCase()+'"]')
-    } else if(practice) await nav('practice')
+    } else if(practice) { await nav('study'); await nav('practice') }
     if(!practice) await start(id)
     else await wait('!!document.querySelector("[data-action=practice-choose]")')
     const n=await js(`(()=>{
@@ -134,7 +136,7 @@ async function exerciseBank(){
     count+=n
     console.log('PASS',id,n,'running total',count)
     // Isolate tests in the temporary Chrome profile.
-    await js('localStorage.clear()')
+    await js('localStorage.setItem("cet150-mocklab-verified-v4",JSON.stringify({displayName:"Ari"}))')
     await reload()
   }
   assert.equal(count,6256)
@@ -145,10 +147,34 @@ try{
   sessionId=(await command('Target.attachToTarget',{targetId,flatten:true})).sessionId
   await command('Runtime.enable')
   await command('Page.navigate',{url})
+  await wait('!!document.querySelector("#display-name")')
+  assert.equal(await js('document.querySelector("#display-name").value'),"")
+  assert.equal(await js('!!document.querySelector(".study-tiles, .learner")'),false)
+  for(const name of ["   ","  Ari  "]) {
+    await js(`(()=>{const field=document.querySelector("#display-name");field.value=${JSON.stringify(name)};field.dispatchEvent(new Event("input"))})()`)
+    assert.equal(await js('document.querySelector(".name-card button").disabled'),!name.trim())
+  }
+  await click(".name-card button")
+  await has("Welcome back, Ari!")
+  await command("Page.reload")
+  await delay(250)
+  await has("Welcome back, Ari!")
+  console.log("PASS empty name prompt, whitespace rejection and saved greeting")
+  await nav("dashboard")
   await wait('!!document.querySelector(".mockgrid")')
+  assert.equal(await js('document.querySelectorAll(".mockcard").length'),21)
+  for(const width of [390,1440]){
+    await command('Emulation.setDeviceMetricsOverride',{width,height:850,deviceScaleFactor:1,mobile:false})
+    for(const view of ['study','dashboard']){
+      await nav(view)
+      assert.ok(await js('document.documentElement.scrollWidth<=innerWidth'),view+' overflow at '+width)
+    }
+  }
+  await command('Emulation.clearDeviceMetricsOverride')
+  console.log('PASS study desk, 21 mocks and responsive navigation')
   if(process.argv.includes('--all')) await exerciseBank()
   await js(`localStorage.setItem("cet150-mocklab-verified-v4",JSON.stringify({
-    attempts:{"va-01":{idx:17},"2":{answers:{},flags:{},visited:{},pausedAt:1,idx:0}},
+    displayName:"Ari",attempts:{"va-01":{idx:17},"2":{answers:{},flags:{},visited:{},pausedAt:1,idx:0}},
     retries:{"va-01/old":{done:true},"2/old":{done:true}},practiceAnswers:{example:"B"}
   }))`)
   await reload()
@@ -248,10 +274,11 @@ try{
   await submit()
   await has('0/1 correct')
   await action('run-ai')
+  await has('continuing in')
   await has('Test drill')
   await action('run-ai')
   await has('Test drill')
-  assert.equal(calls,1)
+  assert.equal(calls,2)
   console.log('PASS fullscreen, answer, flag, pause, reload, resume, submission, analysis and stubbed coach')
   await nav('revision')
   await click('[data-option=A]')
@@ -260,8 +287,13 @@ try{
   await action('next-retry')
   await has('1 mastered')
   await reload()
+  await nav("study")
   await nav('revision')
   await has('1 mastered')
+  await click(".backdesk")
+  await wait('!!document.querySelector(".study-tiles")')
+  await nav("revision")
+  await has("1 mastered")
   await nav('history')
   await click('[data-id=ar-01]')
   await has('0/1 correct')

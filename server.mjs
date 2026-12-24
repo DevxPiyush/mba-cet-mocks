@@ -15,7 +15,7 @@ export function server(request=fetch, envFile=new URL('.env',import.meta.url)){
    const path=req.url.split('?')[0]
    if(path!=='/api/coach'){
      const file=path==='/'?'index.html':path.slice(1)
-     if(!/^((app|papers|sectionals|question-text)\.js|style\.css|index\.html|add_on\/sectional-data\/figures\/[a-f0-9]+\.svg|dist\/figures\/[\w-]+\.webp)$/.test(file))return reply(404)
+     if(!/^((app|papers|sectionals|question-text)\.js|study\.svg|style\.css|index\.html|add_on\/sectional-data\/figures\/[a-f0-9]+\.svg|dist\/figures\/[\w-]+\.webp)$/.test(file))return reply(404)
      try{
        const body=await readFile(new URL(file,import.meta.url))
        return reply(200,body,({svg:"image/svg+xml",js:'text/javascript',css:'text/css',html:'text/html',webp:'image/webp'})[file.split('.').pop()])
@@ -32,7 +32,11 @@ export function server(request=fetch, envFile=new URL('.env',import.meta.url)){
        if(data.length>100000)return reply(413)
      }
    }catch{return reply(400)}
-   return coach(data,token,reply,request)
+   return coach(data,token,(status,text,delay)=>{
+     if(status===429)res.setHeader('Retry-After',text)
+     if(delay)res.setHeader('X-Coach-Wait',delay)
+     reply(status,text)
+   },request)
 
  })
 }
