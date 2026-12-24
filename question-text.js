@@ -89,16 +89,28 @@ globalThis.examText = (() => {
   }
 
   function readingLayout(text) {
-    const formatted = prose(text).replace(
+    let formatted = prose(text).replace(
       /^((?:directions?[^\n]{0,45}?\s*)?read (?:the |this )?(?:following |short |given )?(?:passage|paragraph|extract|text)\b[^\n]{0,175}?(?:questions? (?:that )?follows?|following questions?|questions? (?:given )?below|based on (?:it|the passage)|carefully(?=[.:]))[.:]?)\s+(?=[A-Z"“‘'])/i,
       (all,heading,offset,input) => /^and\b/i.test(input.slice(all.length)) ? all : heading+"\n\n"
     );
+    // PDF line wraps inside prose are soft breaks, while explicit paragraphs and
+    // lettered/numbered statement lists remain separated for readable structure.
+    formatted = formatted
+      .replace(/(chronologically ordered\??)\s+(?=A\.)/i,"$1\n\n")
+      .replace(/([^\n])\n(?!\n)(?!(?:[A-E][.)]|[IVX]{1,4}[.)]|\d{1,2}[.)]|•)\s)/g,"$1 ");
     // Preserve the source paragraphs. Split long flattened prose at sentence boundaries.
     return formatted.split(/\n\s*\n/).map(block=>{
-      if(block.length<750) return block;
+      if(block.length<750 || (block.match(/(?:^|\n)[A-E][.)]\s/g)||[]).length>=3) return block;
       const lines=[];
       let paragraph="";
-      for(const sentence of block.split(/(?<=[.!?])\s+(?=[A-Z])/)){
+      const sentences=[];
+      for(const piece of block.split(/(?<=[.!?])\s+(?=[A-Z])/)){
+        const previous=sentences.at(-1)?.trimEnd()||"";
+        if(sentences.length && /\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St|Mt|No|vs|etc|Inc|Ltd|Co|a\.m|p\.m|[A-Z])\.$/i.test(previous))
+          sentences[sentences.length-1]+=" "+piece;
+        else sentences.push(piece);
+      }
+      for(const sentence of sentences){
         if(paragraph.length>410 || (paragraph.length>140 && /^(To take advantage|In any case|Even in outlandish|Number and probability|The philosopher|However,|For example,|In contrast,)/.test(sentence))){
           lines.push(paragraph);
           paragraph="";
