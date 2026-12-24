@@ -953,6 +953,39 @@ tr:last-child td {
     color: var(--ink)
 }
 
+.explanation-toggle {
+    display: inline-block;
+    margin-left: 12px;
+    cursor: pointer;
+    list-style: none;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: var(--ink);
+    background: white;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap
+}
+
+.explanation-toggle::-webkit-details-marker {
+    display: none
+}
+
+.explanation[open] .explanation-toggle {
+    margin-bottom: 8px
+}
+
+.explanation p {
+    margin: 0
+}
+
+.explanation-output {
+    margin-top: 8px;
+    max-width: 72ch;
+    line-height: 1.55
+}
+
 .result-summary {
     display: grid;
     grid-template-columns: repeat(4, 1fr);

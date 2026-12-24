@@ -109,7 +109,7 @@ async function boot(){
   window.addEventListener('online',flush)
   document.addEventListener('visibilitychange',()=>{if(document.hidden)flush()})
   const script=document.createElement('script')
-  script.src='/app.js?v=14'
+  script.src='/app.js?v=15'
   document.body.append(script)
 }
 boot().catch(error=>{

@@ -861,8 +861,8 @@
         (sel || "—") +
         " · Correct option: " +
         (k || "Not matched") +
-        "</div>" +
-        solution(q)
+        solution(q) +
+        "</div>"
       : "";
     app.innerHTML =
       '<header><div class="examhead"><button class="brand" data-action="' +
@@ -1331,7 +1331,17 @@
     const inline = value => esc(value)
       .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[\s(])\*([^*\s][^*\n]*?)\*(?=$|[\s.,;:!?)])/g, '$1<em>$2</em>');
-    return text.trim().split(/\r?\n/).map(line => {
+    let inOmissions = false;
+    return text.trim().split(/\r?\n/).filter(line => {
+      const value = line.trim().replace(/^\*\*(.*)\*\*$/, "$1");
+      if (/^#{1,6}\s+omissions\s*:?$/i.test(value) || /^omissions\s*:?$/i.test(value)) {
+        inOmissions = true;
+        return false;
+      }
+      if (inOmissions && /^#{1,6}\s+/.test(value)) inOmissions = false;
+      if (inOmissions) return false;
+      return !/^no\s+(?:ungraded areas were provided|daily schedule is generated|rank estimation is provided)\b/i.test(value);
+    }).map(line => {
       const value = line.trim();
       if (!value || /^[-*]{3,}$/.test(value)) return '';
       const heading = value.match(/^#{1,6}\s+(.+)/);
@@ -1342,40 +1352,102 @@
     }).join('');
   }
 
-  async function copyAI() {
-    const prompt = await coachingPrompt();
-    try {
-      await navigator.clipboard.writeText(prompt);
-      notify("Coaching prompt copied. Paste it into ChatGPT.");
-    } catch (e) {
-      download("CET150_AI_analysis_prompt.json", { prompt });
-      notify("AI coaching prompt exported.");
-    }
-  }
-  const worked = new Map();
   function solution(q) {
-    const text = q.explanation?.trim();
-    const fragment = !text || /(?:\b(?:are|the|is|and|of|to|hence|therefore)|[=,:+−])\s*$/i.test(text);
-    const label = "Solution";
-    return '<div class="reviewbox worked">' +
-      (text ? '<b>'+label+'</b><p>'+examText.html(text)+'</p>' : '') +
-      '</div>';
+    return '<button class="secondary explanation-toggle" data-action="explain" data-question="' +
+      esc(q.id) + '">Show explanation</button><div class="explanation-output" aria-live="polite"></div>';
   }
 
-  function readableSteps(text) {
-    return text.replace(/\\(?:d?frac)\{([^{}]+)\}\{([^{}]+)\}/g, (_, n, d) =>
-        [n,d].map(x => /^[\w.]+$/.test(x) ? x : '('+x+')').join('/'))
-      .replace(/\\(?:times|cdot)\b/g, '×')
-      .replace(/\\div\b/g, '÷')
-      .replace(/\\(?:text|boxed|mathrm)\{([^{}]+)\}/g, '$1')
-      .replace(/\$\$?([^$\n]+)\$\$?/g, '$1')
-      .replace(/\*\*([^*]+)\*\*/g, '$1')
-      .replace(/^#{1,6} +/gm, '');
+  function briefExplanation(text, q) {
+    const key = answer(q), choice = key && q.choiceTexts?.[key];
+    let clean = (text || "").replace(/\r/g, "").split("\n")
+      .filter(line => !/source option labels may differ|coaching solution|^\s*(?:source|answer key|key|omissions)\s*:/i.test(line))
+      .map(line => line.replace(/^\s*(?:[-*•]|\d+[.)])\s*/, "").replace(/^\s*#{1,6}\s*/, ""))
+      .join(" ").replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "$1/$2")
+      .replace(/\$([^$]+)\$/g, "$1").replace(/\*\*/g, "")
+      .replace(/\s+/g, " ").trim();
+    clean = clean.replace(/^\s*(?:explanation|solution)\s*:\s*/i, "");
+    if (!clean) {
+      if (!key) return "A concise explanation is not available for this question yet.";
+      const reason = {
+        QA: "Substituting the given values and simplifying leads to this result.",
+        LR: "This is the only option consistent with all the stated relationships.",
+        AR: "Applying the same visual pattern or rule leads to this option.",
+        VA: "This choice best fits the meaning and grammar of the sentence.",
+      }[q.s] || "This is the option that satisfies the conditions in the question.";
+      return `Option ${key}${choice ? ` (${choice})` : ""}. ${reason}`;
+    }
+    const sentences = clean.split(/(?<=[.!?])\s+(?=[A-Z])/).filter(Boolean);
+    clean = sentences.slice(0, 2).join(" ").trim();
+    const words = clean.split(/\s+/);
+    return words.length > 45 ? words.slice(0, 45).join(" ").replace(/[,:;]$/, "") + "…" : clean;
   }
 
-  function stepPrompt(q) {
-    const {prompt, contextText, table, tables, extraTables, choiceTexts} = q;
-    return 'Solve this exam question independently. Provide a complete worked solution in plain text under 250 words. Use Unicode math and ordinary fractions such as 1/8. Avoid LaTeX and Markdown. Show the necessary calculations or supporting evidence, then state the option and answer. Check the supplied key. Flag inconsistencies or missing information instead of inventing facts.\n\nQuestion: ' + prompt + '\nContext: ' + (contextText || '') + '\nTable: ' + JSON.stringify(table || tables || extraTables || '') + '\nOptions: ' + JSON.stringify(choiceTexts || {}) + '\nAnswer key: ' + answer(q);
+  function savedExplanation(q) {
+    const text = (q.explanation || "").trim();
+    if (!text || text.length > 1000 || /inconsistency flag|treating the json as data|however, treating the json/i.test(text)) return "";
+    const lines = text.split(/\r?\n/).map(line => line.trim())
+      .filter(line => !/^(?:(?:q\d+\s*[–-]\s*)?solution\s*\[[a-e]\]|(?:correct\s+)?(?:answer|option)\s*[:(]?[a-e]\)?\s*[–:-]?|[a-e]\s*\([^)]{1,24}\))\s*$/i.test(line))
+      .filter(Boolean);
+    if (lines.length > 14) return "";
+    const sourceLabelsMayDiffer = /source option labels may differ/i.test(text);
+    const body = lines.filter(line => !sourceLabelsMayDiffer || !/(?:option|answer)\s*[a-e]\b|solution\s*\[[a-e]\]/i.test(line)).join("\n");
+    const concise = briefExplanation(body, q);
+    return concise && !/best satisfies the conditions stated|not available for this question yet/i.test(concise)
+      ? concise
+      : "";
+  }
+
+  const explanationCache = new Map();
+  async function explainQuestion(btn) {
+    const id = btn.dataset.question;
+    const q = view === "practice"
+      ? practiceList.find(item => item.id === id)
+      : view === "revision"
+        ? activeItem?.q
+        : view === "exam" && review
+          ? questions[idx]
+          : null;
+    if (!q || q.id !== id) return;
+    const box = btn.parentElement.querySelector(".explanation-output");
+    const cached = explanationCache.get(id);
+    if (cached) {
+      box.textContent = cached;
+      return;
+    }
+    const saved = savedExplanation(q);
+    if (saved) {
+      explanationCache.set(id, saved);
+      box.textContent = saved;
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = "Generating explanation…";
+    box.textContent = "Working through the answer…";
+    try {
+      if (location.protocol === "file:") throw new Error("Open the app through its server.");
+      const options = Object.entries(q.choiceTexts || {}).map(([letter, value]) => `${letter}: ${value}`).join("\n");
+      const tables = [q.table, ...(q.tables || []), ...(q.extraTables || [])].filter(Boolean);
+      const data = tables.length ? JSON.stringify(tables) : "None";
+      const prompt = `Explain the correct answer in the simplest words possible, as if teaching a beginner. Give the key reasoning in at most 2 short sentences and 45 words. Show one clear step when useful. Do not mention sources, answer-key labels, datasets, JSON, or coaching notes. Use the supplied data where needed.\n\nQuestion: ${q.prompt || ""}\nContext: ${q.contextText || ""}\nData: ${data}\nOptions:\n${options}\nCorrect option: ${answer(q) || "Unavailable"} ${q.choiceTexts?.[answer(q)] || ""}`;
+      const response = await requestCoach(JSON.stringify({prompt, model: "qwen/qwen3.8-27b", mode: "explanation"}), box);
+      if (response.status === 429) {
+        const wait = Math.max(1, response.seconds || 60);
+        box.textContent = `Explanations are busy right now. Try again in about ${wait} seconds.`;
+        return;
+      }
+      if (response.ok && response.text) {
+        const explanation = briefExplanation(response.text, q);
+        if (explanation) explanationCache.set(id, explanation);
+        box.textContent = explanation;
+      } else {
+        box.textContent = briefExplanation("", q);
+      }
+    } catch {
+      box.textContent = briefExplanation("", q);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "Show explanation";
+    }
   }
 
   const reports = new Map(), queues = new Map(), deadlines = new Map();
@@ -1436,19 +1508,19 @@
     return job;
   }
 
-  async function runAI(btn, question = null) {
+  async function runAI(btn) {
     if(!student.premium){notify("AI coaching is available with Premium.");return;}
-    const box = question ? btn.parentElement.querySelector(".steps") : document.querySelector("#ai-coaching");
+    const box = document.querySelector("#ai-coaching");
     if(location.protocol==="file:"){
       box.textContent="Start node server.mjs and open http://127.0.0.1:8080 for AI analysis.";
       return;
     }
-    const picker = question ? null : document.querySelector("#coach-model");
+    const picker = document.querySelector("#coach-model");
     if (picker) picker.disabled = true;
     btn.disabled = true;
-    box.textContent = question ? "Working through the question…" : "Analysing your test…";
+    box.textContent = "Analysing your test…";
     try {
-      const prompt = question ? stepPrompt(question) : await coachingPrompt();
+      const prompt = await coachingPrompt();
       if (!box.isConnected) return;
       const response = await requestCoach(JSON.stringify({prompt, model: picker?.value}), box);
       if (!response.ok) {
@@ -1464,9 +1536,7 @@
         return;
       }
       const report = response.text;
-      if (!question) return box.innerHTML = formatAnalysis(report);
-      box.textContent = report ? (question ? "AI solution · check against the key\n" : "") + (question ? readableSteps(report) : report) : "No report returned.";
-      if (question && report) worked.set(question.id, box.textContent);
+      box.innerHTML = report ? formatAnalysis(report) : "No report returned.";
     } catch {
       box.textContent = "Could not reach Groq. Check your connection and try again.";
     } finally {
@@ -1711,18 +1781,11 @@
             true,
           );
           break;
-        case "copy-ai":
-          await copyAI();
-          break;
-        case "steps": {
-          const q = view === "practice"
-            ? practiceList.find(item => item.id === btn.dataset.question && store.practiceAnswers[item.id])
-            : view === "revision" && feedback ? activeItem.q : view === "exam" && review ? questions[idx] : null;
-          if (q && q.id === btn.dataset.question) await runAI(btn, q);
-          break;
-        }
         case "run-ai":
           await runAI(btn);
+          break;
+        case "explain":
+          await explainQuestion(btn);
           break;
         case "export-result": {
           let qs = await data(id),
@@ -1733,7 +1796,6 @@
             finished: at.finished,
             answers: qs.map((q) => ({
               id: q.id,
-              source: q.file,
               question: q.q,
               selected: at.answers[q.id] || null,
               key: answer(q),
