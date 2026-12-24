@@ -1572,6 +1572,15 @@
   }
 
   const explanationCache = new Map();
+  let abstractExplanationDatabase;
+  function loadAbstractExplanations() {
+    if (!abstractExplanationDatabase) {
+      abstractExplanationDatabase = fetch("abstract-explanations.json")
+        .then(response => response.ok ? response.json() : {})
+        .catch(() => ({}));
+    }
+    return abstractExplanationDatabase;
+  }
   let explanationDatabase;
   function explanationStore() {
     if (explanationDatabase) return explanationDatabase;
@@ -1612,6 +1621,26 @@
           : null;
     if (!q || q.id !== id) return;
     const box = btn.parentElement.querySelector(".explanation-output");
+    if (q.s === "AR") {
+      btn.disabled = true;
+      btn.textContent = "Loading explanation…";
+      box.textContent = "Loading explanation…";
+      try {
+        const database = await loadAbstractExplanations();
+        const entry = database.questions?.[id];
+        if (!entry?.explanation) {
+          box.textContent = "No static explanation is available for this question.";
+        } else {
+          box.innerHTML = explanationMarkup(entry.explanation, q);
+        }
+      } catch {
+        box.textContent = "Could not load the static explanations. Refresh and try again.";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Show explanation";
+      }
+      return;
+    }
     const cached = explanationCache.get(id);
     if (cached) {
       box.innerHTML = explanationMarkup(cached, q);
